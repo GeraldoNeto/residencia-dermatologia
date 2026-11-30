@@ -3,13 +3,13 @@
   "processo": "PSU-GO 2027 (HC-UFG)",
   "hash": "381cfe915b495918eeefa48de98b9ea0ac192122",
   "docs": [],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://enare2026.conhecimento.fgv.br/": {
   "processo": "ENARE 2026/2027",
-  "hash": "dbffeebf58b950489d2d732b955eb322cfb3ad14",
+  "hash": "01648975a1d6a832823f0df72d8e8afdaf0ce3cc",
   "docs": [],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f": {
   "processo": "SES-DF 2027",
@@ -29,18 +29,19 @@
    "https://www.iades.com.br/inscricao/upload/1375/20261118164148502.pdf",
    "https://www.iades.com.br/inscricao/upload/1375/20260918151934900.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://emescam.br/candidato/residencia-medica/residencia-medica-editais/": {
   "processo": "Santa Casa de Vitória 2027",
-  "hash": "7163f58f7c79d5ca160169a6f907555cdd1ded84",
+  "hash": "7af234004bcde15030b1f47b2281fdc33f5289fc",
   "docs": [],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://cermam.com.br/acompanhamento-editais/": {
   "processo": "PSURM Amazonas 2027",
-  "hash": "02baf3d6759adc72baec918580b3bc73f8068a20",
+  "hash": "da0f7310875bfeb86ea8afb506f0e5303efcc7ad",
   "docs": [
+   "https://cermam.com.br/wp-content/uploads/2026/11/Resultado-definitivo-das-solicitacoes-de-isencao-de-taxa-de-inscricao.pdf",
    "https://cermam.com.br/wp-content/uploads/2026/11/RESULTADO-PRELIMINAR-DAS-SOLICITACOES-DE-ISENCAO-DA-TAXA-DE-INSCRICAO.docx.pdf",
    "https://cermam.com.br/wp-content/uploads/2026/11/ADENDO-No-002_2027.docx.pdf",
    "https://cermam.com.br/wp-content/uploads/2026/11/Errata-001_2027.docx.pdf",
@@ -50,19 +51,20 @@
    "https://cermam.com.br/wp-content/uploads/2026/10/EDITAL-001-2027-PSURM-AREMAM-versao-final.pdf",
    "https://cermam.com.br/wp-content/uploads/2026/11/Anexos-Edital-001-2027-PSURM-AREMAM-versao-final.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/": {
   "processo": "PSU-BA 2027",
-  "hash": "8650343dd55b7c7e58727e07a243f5e323caef28",
+  "hash": "4edbc0e6d60183442fc55d230669268ae3e771ba",
   "docs": [
    "https://strixeducacao.com.br/wp-content/uploads/2026/09/ABAEM_PSU_2027_Edital_Resumido_20260915.pdf",
-   "https://strixeducacao.com.br/wp-content/uploads/2026/10/ABAEM_PSU_2027_Minuta_Edital_20260930_Final.pdf",
-   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_I_20261117_1312.pdf",
-   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_II_20261118_1024.pdf",
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_PSU_2027_Edital_20261126_Republicado.pdf",
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_I_20261125_1450.pdf",
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_II_20261125_1450.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_III_20261118_1024.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_IV_20261117_1312.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/10/ABAEM_2027_ANEXO-V_Cronograma_Final_20261029.pdf",
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027_ANEXO-VI_Ordem-de-Escolha-da-Vaga-Instituicao_20261126.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/10/ABAEM_2027-RELACAO_PRELIMINAR_CANDIDATOS_ISENTOS_TAXA_INSCRICAO_20261015_1933.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/10/ABAEM_2027-RELACAO_DEFINITIVA_CANDIDATOS_ISENTOS_TAXA_INSCRICAO_20261021_1220.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/10/ABAEM_PSU_2027_Retificacao_Prazo_Inscricao.pdf",
@@ -73,9 +75,10 @@
    "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027-RELACAO_DEFINITIVA_INSCRICOES_HOMOLOGADAS_EPR_AA_20261117_1657.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027-RELACAO_DEFINITIVA_INSCRICOES_HOMOLOGADAS_ANOS_ADICIONAIS_20261117_1657.pdf",
    "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027-RELACAO_PRELIMINAR_APTOS_PRMFC_20261117_1803.pdf",
-   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027-RELACAO_DEFINITIVA_APTOS_PRMFC_20261123_1706.pdf"
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027-RELACAO_DEFINITIVA_APTOS_PRMFC_20261123_1706.pdf",
+   "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_PSU_2027_Comunicado-I_Vagas-Reservadas.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/": {
   "processo": "SES-GO 2027",
@@ -97,7 +100,7 @@
    "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/anexos/COMUNICADO_01_2026_MODELOS_E_PRORROGACAO_ISENCAO_COREME_SES_2027.pdf",
    "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/anexos/MODELOS_PARA_SOLICITACAO_DE_ISENCAO_COREME_SES_2027.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.facene.com.br/processo-seletivo/residencia-medica/": {
   "processo": "FAMENE 2027",
@@ -110,7 +113,7 @@
    "https://www.facene.com.br/wp-content/uploads/2026/10/3a-Retificacao-do-Edital-Cronograma.pdf",
    "https://www.facene.com.br/wp-content/uploads/2026/11/Orientacoes-e-Recursos-Residencia-2027.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.cesupa.br/pos-graduacao/residencia/clinica-medica": {
   "processo": "CESUPA 2027",
@@ -177,23 +180,24 @@
    "https://sistonline.cesupa.br//saibamais/Monitoria/Docs/2024ii/EDITAL%204.pdf",
    "https://sistonline.cesupa.br//saibamais/Monitoria/Docs/2024ii/EDITAL%2053.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=777": {
   "processo": "Santa Casa BH 2027",
   "hash": "d7ac8e1f2a492d9ed1d44a7150aa33e85f31f00a",
   "docs": [],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://prosel.uepa.br/rm2027/": {
   "processo": "PSU-PA 2027",
-  "hash": "dc7b040c814dc4d7bcba0dbe989dac9ca743df4f",
+  "hash": "ebb1e9f2de828b06dcd600f84ef40ae57bca9910",
   "docs": [
    "https://prosel.uepa.br/wp-content/uploads/edital1482026.pdf",
+   "https://prosel.uepa.br/wp-content/uploads/II-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf",
    "https://prosel.uepa.br/wp-content/uploads/I-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf",
    "https://prosel.uepa.br/wp-content/uploads/I-TERMO-ADITIVO-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med": {
   "processo": "SUS-PE 2027",
@@ -210,11 +214,11 @@
    "https://www.upenet.com.br/concursos/2027/27_RED_MED/Edital-e-Anexos/ANEXO%20I%20-%20CRONOGRAMA%20DE%20EXECU%C3%87%C3%83O%20M%C3%89DICA.pdf",
    "https://www.upenet.com.br/concursos/2027/27_RED_MED/Edital-e-Anexos/EDITAL%20RESID%C3%8ANCIA%20M%C3%89DICA-SUS-PE%202027%20-%20PUBLICA%C3%87%C3%83O.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://ucamp.org.br/web/residencia-medica": {
   "processo": "AMP 2026 · UNIOESTE",
-  "hash": "c5da42d493f85993d5cc7854db7455af62b27e68",
+  "hash": "37ebf854693e631430800e7cd04ded6138bc4162",
   "docs": [
    "https://ucamp.org.br/web/pdf/editais/edital-2018.pdf",
    "https://ucamp.org.br/web/pdf/editais/edital-2019.pdf",
@@ -224,9 +228,10 @@
    "https://ucamp.org.br/web/pdf/editais/edital-2023.pdf",
    "https://ucamp.org.br/web/pdf/editais/edital-2024.pdf",
    "https://ucamp.org.br/web/pdf/editais/edital-2025.pdf",
-   "https://ucamp.org.br/pdf/GABARITOS_OFICIAL_2026.pdf"
+   "https://ucamp.org.br/pdf/GABARITOS_OFICIAL_2026.pdf",
+   "https://ucamp.org.br/pdf/RESULTADO_GERAL_AMP_2026_RESIDENCIA_2027.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://sites.uel.br/proppg/residencias/": {
   "processo": "HU/UEL 2027",
@@ -777,12 +782,20 @@
  },
  "https://concursos.access.org.br/informacoes/181/": {
   "processo": "Instituto IMS 2027",
-  "hash": "c23186e9d2487c0c3546c7ab10fc2a240ecea30d",
+  "hash": "461118f81d9d059b5e676c0751cfb6b6c28f409f",
   "docs": [
    "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/b9df3440-c13f-405e-97b5-eb9cdcfe790b.pdf",
    "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/b9df3440-c13f-405e-97b5-eb9cdcfe790b.pdf",
    "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/f85eb63f-27ef-48ea-9db1-4c629c482312.pdf",
    "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/f85eb63f-27ef-48ea-9db1-4c629c482312.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf",
+   "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/9da9a8af-4f0f-47ca-918b-0290f50ef691.pdf",
+   "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/9da9a8af-4f0f-47ca-918b-0290f50ef691.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/43e54b99-7e66-4773-8e1b-b2baab926a27.pdf",
+   "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/43e54b99-7e66-4773-8e1b-b2baab926a27.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/1a1fef83-afd1-4215-ba0c-8739bb88c7cb.pdf",
+   "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/1a1fef83-afd1-4215-ba0c-8739bb88c7cb.pdf",
    "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/45f4014c-a550-4321-8df9-75923b85af7b.pdf",
    "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/45f4014c-a550-4321-8df9-75923b85af7b.pdf",
    "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/24e3617a-a6c0-4f24-987d-0b69ed8a03c5.pdf",
@@ -794,7 +807,7 @@
    "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/452ae6b5-7eb4-42f7-aaa3-a85391840ffc.pdf",
    "https://concursos.access.org.br/leitor-rybena?pdf=https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/452ae6b5-7eb4-42f7-aaa3-a85391840ffc.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://conhecimento.fgv.br/reshuem26": {
   "processo": "HUEM Mackenzie 2027",
@@ -804,12 +817,17 @@
    "https://conhecimento.fgv.br/sites/default/files/2026.06.24-aviso-de-privacidade-fgv-conhecimento.pdf",
    "https://conhecimento.fgv.br/sites/default/files/2026.01.27-aviso-de-cookies-fgv-conhecimento.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.amrigs.org.br/prova/": {
   "processo": "AMRIGS/ACM 2026",
-  "hash": "b57193b96b58e8a53994a701aaa2537dc647a48b",
+  "hash": "d1dc9b03d6a34c7a5b9dccba1d4fa355b838436c",
   "docs": [
+   "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_22-2026_ResultadoPreliminarProgramasdoGoverno-Rev2_6b09d61bc9d9e.pdf?idpub=511214",
+   "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111-Edital21-2026_NOME-OMITIDO_6b09d51765c08.pdf?idpub=511213",
+   "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111-Edital20-2026_NOME-OMITIDO_6b06dc9c6f84e.pdf?idpub=511155",
+   "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/__FundatecConcursos-AVISOCurrAculoOnline_26.11.2026_6b05e602eff95.pdf?idpub=511138",
+   "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_19-2026_Gabaritos_PreliminaresdasProvasTO-prA-requisito_6b05d1fd2d99f.pdf?idpub=511129",
    "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_18-2026_Gabaritos_PreliminaresdasProvasTO_acessodiretoeautoavaliaAAo_6b0493b3d871f.pdf?idpub=511101",
    "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/__FundatecConcursos-AVISOCurrAculoOnline__6b045590aa9e7.pdf?idpub=511090",
    "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111-Edital17-2026_Retificativo_6afe2424e471c.pdf?idpub=511034",
@@ -842,23 +860,23 @@
    "https://www.amrigs.org.br/wp-content/uploads/2024/06/Prova-2023.pdf",
    "https://www.amrigs.org.br/wp-content/uploads/2024/06/Gabarito-2023.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.vunesp.com.br/SESA2601": {
   "processo": "SUS-SP 2027",
-  "hash": "472cf6a8c436f153b0cd85f1a43056644e2ef789",
+  "hash": "7e3872da359a5718f2e8913ec11213780016277e",
   "docs": [
    "https://www.vunesp.com.br/AreaCandidato/Posicionar/SESA2601/RequerimentoArquivo"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.vunesp.com.br/FMHO2602": {
   "processo": "Unesp Botucatu 2027",
-  "hash": "8a36cbac70b859285b8fdfc53f7ea2d22d59972f",
+  "hash": "80448bbe0c3f1c78bb485aeeb3602352caddfbe0",
   "docs": [
    "https://www.vunesp.com.br/AreaCandidato/Posicionar/FMHO2602/RequerimentoArquivo"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.tekyou.com.br/puccampinas/selecao2027/": {
   "processo": "PUC-Campinas 2027",
@@ -877,10 +895,13 @@
  },
  "https://fundmed.org.br/evento/residencia-medica-ufcspa-2027/": {
   "processo": "UFCSPA/Santa Casa POA 2027",
-  "hash": "081943b49667190eda3a2ca7855b31c16d994596",
+  "hash": "c1a2c678d36ad620665415354dcdd97a94ef798d",
   "docs": [
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Edital-de-Abertura-das-Inscricoes-2.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/FAQ_Residencia_Medica-1-1.pdf",
+   "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-pontuacao-adicional_6.pdf",
+   "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Gabarito-e-resultado-definitivo-da-prova-objetiva-e-convocacao-para-analise-curricular.pdf",
+   "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-pontuacao-adicional_-5.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-pontuacao-adicional-4.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-pontuacao-adicional-3.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-2.pdf",
@@ -895,7 +916,7 @@
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Resultado-Preliminar-Solicitacao-de-Isencao.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-Medica-Atualizacao-do-edital.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://fundmed.org.br/residencias/": {
   "processo": "HCPA 2027",
@@ -973,19 +994,19 @@
    "https://fundmed.org.br/website/wp-content/uploads/2026/11/UFCSPA-Provas-Pre-Requisito.pdf",
    "https://fundmed.org.br/website/wp-content/uploads/2026/11/UFCSPA-MEDICA-Gabarito.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.vunesp.com.br/FMMA2602": {
   "processo": "FAMEMA 2027",
-  "hash": "5771eb009fd8fda96ed567ebd6f36a0a2cc2a86e",
+  "hash": "fff72412fdb3acdb1d67eb1f1acb86e4da0b6aed",
   "docs": [
    "https://www.vunesp.com.br/AreaCandidato/Posicionar/FMMA2602/RequerimentoArquivo"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?edital=3650&s=3": {
   "processo": "HCFMRP-USP 2027",
-  "hash": "7309e23b2380fcbc06ff6f146c93e574057d117b",
+  "hash": "3c0bcec01cadc5d59327b2543a9339c097638fe2",
   "docs": [
    "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=0",
    "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=1",
@@ -1007,21 +1028,25 @@
    "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=19",
    "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=14",
    "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?s=3&edital=3650&area=21",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143615.pdf",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026144154.pdf",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143856.pdf",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143734.pdf",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36501911202695255.pdf",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36501811202610859.pdf",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36502910202616945.pdf",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365026102026161631.pdf",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365021102026145249.pdf",
-   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36502292026174749.pdf",
-   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36502292026174617.docx",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650229202617470.docx",
    "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650239202610417.pdf",
-   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E3650229202617470.docx"
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36502292026174617.docx",
+   "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E36502292026174749.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.fuvest.br/residencia-medica/": {
   "processo": "FMUSP 2027",
-  "hash": "a14dd8fdfa9dd5653edd8b5d836089019114fed8",
+  "hash": "2a8ce005aa6c0cbf6d5ad5f7d49652d66bdaf70f",
   "docs": [
    "https://www.fuvest.br/wp-content/uploads/provao2026-resolucao.pdf",
    "https://www.fuvest.br/wp-content/uploads/provao2026_chamada_1.pdf",
@@ -1036,13 +1061,15 @@
    "https://www.fuvest.br/wp-content/uploads/rm2027-retificacao-2026-11-18.pdf",
    "https://www.fuvest.br/wp-content/uploads/rm2027-relacao-candidato-vaga.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://portal.fcm.unicamp.br/residencias-em-saude/residencia-medica/processo-seletivo-2027/": {
   "processo": "UNICAMP 2027",
-  "hash": "9017b02ed8da8aeb26aae34a86b2808a22ce6091",
+  "hash": "20ae674923127b4dde7419f6ac38799f6ea01834",
   "docs": [
    "https://portal.fcm.unicamp.br/centro-de-memoria-e-arquivo-cma/",
+   "https://intranet.fcm.unicamp.br/editais/storage/editais/ea4505c2bbfc1cbf2a7657d866ec2fab.pdf",
+   "https://intranet.fcm.unicamp.br/editais/storage/editais/34b1face06bd963c9f93e8e0712fa69e.pdf",
    "https://intranet.fcm.unicamp.br/editais/storage/editais/fd574ef9c20fd0bd4bac7602f3dae3e6.pdf",
    "https://intranet.fcm.unicamp.br/editais/storage/editais/0bc15f6e8ce05b075a3f73bfb038ecb5.pdf",
    "https://intranet.fcm.unicamp.br/editais/storage/editais/db4c699a3cc8ff3fd08660f79813689c.pdf",
@@ -1054,71 +1081,94 @@
    "https://portal.fcm.unicamp.br/wp-content/uploads/sites/58/2026/09/006-Edital-Especialidades-2027.pdf",
    "https://portal.fcm.unicamp.br/wp-content/uploads/sites/58/2026/09/002-Edital-Areas-de-Atuacao-2027.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.fauscs.org.br/post/sele%C3%A7%C3%A3o-p%C3%BAblica-para-resid%C3%AAncia-m%C3%A9dica-2027": {
   "processo": "FAUSCS 2027",
   "hash": "40df1dfaca247d7b8cd0f30fe37b61aeb460b979",
   "docs": [],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/": {
   "processo": "FAMERP 2027",
-  "hash": "3ad0d8b308ee66ead0a4d453ef50bf0b4e188bba",
+  "hash": "8ac8890e88374c529734e538b3ef1cdebbef57bd",
   "docs": [
-   "https://www.famerp.br/wp-content/plugins/download-attachments/css/frontend.css?ver=1.4.1",
    "https://www.famerp.br/images/documentos2017/COREME/COREME-Regimento-interno.pdf",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=32049",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=32047",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=32048",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=32007",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=32003",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31976",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31977",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31978",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31979",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31825",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31614",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31616",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31589",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31590",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31584",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31585",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31582",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31454",
-   "https://www.famerp.br/wp-content/plugins/download-attachments/includes/download.php?id=31453",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Acesso-Direto-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/US-em-GO-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/TMO-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Psiquiatria-da-Infancia-e-Adolescencia-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Pneumologia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Neurologia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Neonatologia-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/MFC-Gestao-e-Preceptoria-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Paliativa-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Intensiva-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Medicina-Fetal-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Mastologia-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Hemodinamica-e-Cardiologia-Intenvensionista-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Especialidade-Clinica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Especialidade-Cirurgica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Endoscopia-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Endocrinologia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Emergencia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Ecodoppler-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Cirurgia-da-Mao-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Cirurgia-Cranio-Maxilo-Facial.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Cardiologia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Angiorradio-Endovascular-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Alergia-e-Imunologia-Pediatrica-Gabarito.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Relacao-Candidato-Vaga-por-Programa-de-Residencia-Medica_2027.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-_ESPECIALIDADES.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-ACESSO-DIRETO.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Anaise-Recurso-Pontuacao-Adicional-Programas-de-Acesso-Direto.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/11/Analise-do-Recurso-sobre-condicoes-Especiais-para-realizacao-a-prova-Acesso-Direto.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/10/Resultado-pedido-de-condicoes-Especiais-para-realizacao-a-prova-Acesso-Direto_2027.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/10/Resultado-pedido-de-condicoes-Especiais-para-realizacao-a-prova-Programas-de-Especiacialidades-Clinicas-Cirurgicas-e-Areas-de-Atuacao.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/10/Resultado-Pontuacao-Adicional-Programas-de-Acesso-Direto.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/10/Resultado-Pontuacao-Adicional-Programas-de-Especiacialidades-Clinicas-Cirurgicas-e-Areas-de-Atuacao.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/10/Retificacao_Edital-032_2026_-Residencia-Medica-2027_FAMERP_Erro-digitacao_Planilha-Avaliacao-Curricular.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/RESULTADO-RECURSO-CONTRA-O-INDEFERIMENTO-ISENCAO-DE-TAXA.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/RESULTADO-RECURSO-CONTRA-O-INDEFERIMENTO-REDUCAO-DE-TAXA.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/Retificacao-RESULTADO-DA-ANALISE-DO-PEDIDO-DE-ISENCAO-DA-TAXA-INSCRICAO_2027.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/Retificacao-RESULTADO-DA-ANALISE-DO-PEDIDO-DE-REDUCAO-DE-TAXA-INSCRICAO_2027-1.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/RESULTADO-DA-ANALISE-DO-PEDIDO-DE-ISENCAO-DA-TAXA-INSCRICAO_2027.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/RESULTADO-DA-ANALISE-DO-PEDIDO-DE-REDUCAO-DE-TAXA-INSCRICAO_2027.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/Retificacao_Edital-033_2026_-Residencia-Medica-2027_FAMERP_Cirurgia-da-Mao_Especialidades.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/Publicacao-EDITAL-G.D.G.-No-033-DE-26-DE-AGOSTO-DE-2026.pdf",
+   "https://www.famerp.br/wp-content/uploads/2026/09/Publicacao-Edital-G.D.G.-no-032-de-26-de-agosto-de-2026.pdf",
    "https://www.famerp.br/wp-content/uploads/2026/01/CALENDARIO-2026-VERSAO16-12-OFICIAL.pdf?utm_source=Rodape&amp;utm_medium=sessao-rodape-gestao-academica&amp;utm_campaign=Calendario+Escolar",
    "https://www.famerp.br/index.php/crami/arquivos-e-transparencia/",
    "https://www.famerp.br/index.php/diretoria-de-administracao/c-a-d-a-comissao-de-avaliacao-de-documentos-e-acesso/1-sistema-de-arquivos-do-estado-de-sao-paulo-saesp/",
    "https://www.famerp.br/index.php/diretoria-de-administracao/c-a-d-a-comissao-de-avaliacao-de-documentos-e-acesso/1-1-arquivo-nacional/",
    "https://www.famerp.br/index.php/diretoria-de-administracao/c-a-d-a-comissao-de-avaliacao-de-documentos-e-acesso/7-4-composicao-da-comissao-de-avaliacao-de-arquivos-famerp/"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.vunesp.com.br/HSLI2601": {
   "processo": "Sírio-Libanês 2027",
-  "hash": "b76e3a310385758e15d79571902d7e294209733c",
+  "hash": "0732246bb71f915670ac2c9c4de7da496a087fc9",
   "docs": [
    "https://www.vunesp.com.br/AreaCandidato/Posicionar/HSLI2601/RequerimentoArquivo"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.vunesp.com.br/UFSP2602": {
   "processo": "UNIFESP 2027",
-  "hash": "0ef7c3f86587c2b6a6f42b313d5b7798e94d4a04",
+  "hash": "e89f97cd274513b371591c460e1bec4145e8bfab",
   "docs": [
    "https://www.vunesp.com.br/AreaCandidato/Posicionar/UFSP2602/RequerimentoArquivo"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.nucvest.com.br/pucsp/residencia-medica/2027/abad/index.html": {
   "processo": "PUC-SP 2027",
-  "hash": "b89f8d6e8617a140c78b0ea4535f2c581468b3ea",
+  "hash": "286429349fba84c29a11a395ea623fb5592f9c9e",
   "docs": [
+   "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/chamadas/xxx.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/convocados-para-2-fase-Residencia-PUC2027-Area-Basica.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/ABAD-Notas-dos-Candidatos-Presentes-na-Prova-Objetiva-PUCSP-RESIDENCIA-2027.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/ABAD-RM-PUCSP-27-publicacao.pdf",
-   "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/chamadas/xxx.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/relacao_candidato_vaga_ResidenciaABAD2027.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/xxx.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2027/abad/Programas-Oferecidos-RM-ABAD-2027.pdf",
@@ -1147,11 +1197,11 @@
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2022/provas-e-gabaritos/AREAS-BASICAS-ACESSO-DIRETO-75Q-ResidenciaPuc-2022-A4-r1.pdf",
    "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2022/provas-e-gabaritos/Gabarito-Area-Basica-e-Acesso-DiretoV4.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.avancasp.org.br/informacoes/283/": {
   "processo": "IAMSPE 2027",
-  "hash": "5f9a9d8fe1a46469ee26601c18e3f74805b34a7d",
+  "hash": "c65edae40c30a200eac1d34f0a0d63715a17149c",
   "docs": [
    "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/3c4a1c9b-cdc7-41e1-bc9d-8beb8599d121.pdf",
    "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/ed1d38d4-0945-4fce-9f64-ade76b369249.pdf",
@@ -1177,14 +1227,19 @@
    "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/48304357-86fe-4515-975b-cea465d6ce24.pdf",
    "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/5df2f4a6-5fdf-404c-96f9-ab014ef84e8a.pdf",
    "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/cc850ceb-9d81-439d-a407-7a816580122e.pdf",
-   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/609ebe1c-e1b6-45dd-a67f-0c09220f7dfb.pdf"
+   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/609ebe1c-e1b6-45dd-a67f-0c09220f7dfb.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/bf797eba-03e6-486e-9c86-7f182782d78f.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/87e2d2a5-2a30-44eb-aa4b-6f1a5d23e1a1.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/63c52b9a-06de-4e20-823d-9642d057e8ca.pdf",
+   "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/e78f3c25-ebee-44f0-9786-7ccc3b2bf3cb.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  },
  "https://www.concursosfcc.com.br/concursos/scmsp126/index.html": {
   "processo": "Santa Casa SP 2027",
-  "hash": "ec8fc93500497d3280e831f330b06f159548d4cc",
+  "hash": "a58118a2d6b6da8ea7dd71dc307f31bc574554d6",
   "docs": [
+   "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/edital_de_convocacao_prova_objetiva_upload_bonificacao_residencia_medica_scmsp126.pdf",
    "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/comunicado_vagas_reservadas_provas_e_condicoes_especificas_apos_recurso_scmsp126.pdf",
    "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/provas_e_condicoes_especificas_apos_recursos_scmsp126.pdf",
    "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/scmsp126_candidatos_negros_indigenas_apos_recursos.pdf",
@@ -1194,6 +1249,6 @@
    "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/retificacao_01.pdf",
    "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/edital_de_abertura_21_09_26_publicar_2.pdf"
   ],
-  "visto": "2026-11-23"
+  "visto": "2026-11-30"
  }
 }

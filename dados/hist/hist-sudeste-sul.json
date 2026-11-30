@@ -2,6 +2,20 @@
  "frente": "sudeste-sul",
  "coletado_em": "2026-11-21",
  "historico": {
+  "ims-rj": [
+    {
+      "ano_ingresso": 2027,
+      "vagas": 5,
+      "inscritos": 163,
+      "candidatos_por_vaga": 32.6,
+      "nota_corte": null,
+      "nota_corte_escala": null,
+      "nota_corte_etapa": null,
+      "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf",
+      "selo": "oficial",
+      "obs": "\"Total de candidatos por vaga\", Access/Instituto IMS, 24/11/2026: Dermatologia (cargo 01) 5 vagas, 163 inscritos, 32,60 candidatos por vaga (publicado). Anos anteriores não coletados."
+    }
+  ],
   "hst-saopedrodealcantara-amrigs": [
    {
     "ano_ingresso": 2024,

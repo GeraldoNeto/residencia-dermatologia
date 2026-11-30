@@ -80,20 +80,5 @@
   "avisos_dominio": {
     "cermam.com.br": "o site oficial da CERMAM (Manaus) exibia propaganda de apostas injetada em 21/11/2026, sinal de invasão. Abra com cuidado, não clique em anúncios e não baixe nada além do PDF do edital."
   },
-  "previstos": [
-    {
-      "processo": "PSU-AL 2027",
-      "cidade": "Maceió",
-      "uf": "AL",
-      "inscricao_inicio": "2026-11-26",
-      "inscricao_fim": "2027-01-06",
-      "prova": "2027-01-24",
-      "taxa_reais": 650,
-      "dermatologia": "não confirmada: o quadro de vagas sai com o edital completo, previsto para 26/11/2026; a edição 2026 não teve Dermatologia",
-      "fonte": "https://med.estrategia.com/portal/noticias/psu-al-2027-edital-resumido-para-residencia-medica-traz-datas-do-processo-seletivo/",
-      "selo": "secundaria",
-      "conferido_em": "2026-11-23",
-      "obs": "Datas do edital resumido da ALAEM, publicadas por cursinho; o documento oficial não foi localizado."
-    }
-  ]
+  "previstos": []
 }

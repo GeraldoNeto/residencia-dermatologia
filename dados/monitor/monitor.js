@@ -10,6 +10,14 @@ const ajustes = fs.existsSync(D('ajustes.json')) ? ler(D('ajustes.json')) : {};
 const EST = path.join(AQUI, 'estado.json');
 const estado = fs.existsSync(EST) ? ler(EST) : {};
 const hojeISO = new Date().toISOString().slice(0, 10);
+// nomes de candidatos nunca entram no repositório (público): some também de endereços e títulos de documentos
+const NOMES = (() => { const p = D('privado/nomes-omitir.json'); return fs.existsSync(p) ? ler(p) : []; })();
+const sem = x => x.normalize('NFD').replace(/[̀-ͯ]/g, '');
+const RX_NOMES = NOMES.flatMap(n => { const a = sem(n).trim(); const j = a.toUpperCase().replace(/[^A-Z]/g, '');
+  const ac = {a: '[aáàâã]', e: '[eéê]', i: '[ií]', o: '[oóôõ]', u: '[uúü]', c: '[cç]'};
+  return [new RegExp(a.toLowerCase().split(/\s+/).map(w => w.replace(/[aeiouc]/g, l => ac[l])).join('(?:[\\s_+-]|%20)*'), 'gi'), ...(j.length >= 10 ? [new RegExp(j, 'gi')] : [])]; });
+const semNome = x => x == null ? x : RX_NOMES.reduce((t, r) => t.replace(r, 'NOME-OMITIDO'), x);
+const temNome = x => /NOME-OMITIDO/.test(x || '');
 
 // alvos: página de cada processo (uma por grupo) + extras manuais (ex.: editais que ainda vão sair)
 const alvos = new Map();
@@ -39,8 +47,10 @@ async function visita(a) {
     const tipo = r.headers.get('content-type') || '';
     const buf = Buffer.from(await r.arrayBuffer());
     if (!/html|text/i.test(tipo)) return {hash: crypto.createHash('sha1').update(buf).digest('hex'), docs: [], tipo};
-    const h = buf.toString('utf8');
-    return {hash: crypto.createHash('sha1').update(texto(h)).digest('hex'), docs: [...new Set(docs(h, r.url))], titulos: titulos(h, r.url), tipo};
+    const cs = (tipo.match(/charset=([w-]+)/i) || buf.slice(0, 2000).toString('latin1').match(/charset=["']?([w-]+)/i) || [])[1] || 'utf-8';
+    let h; try { h = new TextDecoder(cs.toLowerCase()).decode(buf); } catch { h = buf.toString('utf8'); }
+    const tt = titulos(h, r.url), ts = {}; for (const [u, x] of Object.entries(tt)) ts[semNome(u)] = semNome(x);
+    return {hash: crypto.createHash('sha1').update(texto(h)).digest('hex'), docs: [...new Set(docs(h, r.url).map(semNome))], titulos: ts, tipo};
   } catch (e) { return {erro: e.name === 'AbortError' ? 'tempo esgotado' : e.message}; }
   finally { clearTimeout(t); }
 }
@@ -67,7 +77,7 @@ async function visita(a) {
   // comunicados: cada documento novo vira um registro com data, processo, título e endereço (guardados por 180 dias)
   const COM = path.join(AQUI, 'comunicados.json');
   let com = fs.existsSync(COM) ? ler(COM) : [];
-  for (const m of rel.mudaram) for (const u of m.docs_novos) if (!com.some(c => c.url === u)) com.push({data: hojeISO, processo: m.processo, programas: m.programas, pagina: m.url, url: u, titulo: (titulosPorUrl[m.url] || {})[u] || null});
+  for (const m of rel.mudaram) for (const u of m.docs_novos) if (!temNome(u) && !com.some(c => c.url === u)) com.push({data: hojeISO, processo: m.processo, programas: m.programas, pagina: m.url, url: u, titulo: (titulosPorUrl[m.url] || {})[u] || null});
   const lim = new Date(hojeISO); lim.setDate(lim.getDate() - 180);
   com = com.filter(c => new Date(c.data) >= lim);
   fs.writeFileSync(COM, JSON.stringify(com, null, 1));

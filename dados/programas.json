@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-23",
+ "gerado_em": "2026-11-30",
  "programas": [
   {
    "id": "enare-ufal",
@@ -3296,7 +3296,7 @@
      "obs": "O documento oficial diz 'Vagas Disponíveis: 5' para Região Metropolitana de Belém, Dermatologia; o registro anterior (Estratégia MED) falava em 3 vagas e 93 inscritos, 31 c/v. Os 5 primeiros têm bonificação PRMGFC (94,60; 92,40; 90,20; 90,20; 89,10). A lista não separa cotas."
     }
    ],
-   "observacoes": "Quadro 1 do Edital 148/2026 (Região Metropolitana de Belém): Dermatologia tem 5 vagas, todas na coluna UEPA/BEL (D=5, R=0 para Forças Armadas), contempladas pelo QualificaSaúde. FHCGV, FSCMPA (Santa Casa), HOL, HMUE e SESMA não ofertam Dermatologia, e não há Dermatologia em Santarém ou Marabá. O edital não informa o hospital/serviço do PRM. Edital publicado em 29/10/2026; pagamento da taxa até 27/11/2026; início em 01/03/2027. Histórico 2026: as 3 vagas da UEPA Belém foram conferidas no Edital 116/2025 (https://prosel.uepa.br/wp-content/uploads/edital1162025.pdf, oficial). Inscritos e candidatos/vaga (ampla concorrência) vêm de matéria do Estratégia MED que reproduz um PDF de demanda, por isso o selo é secundária. I Errata ao Edital 148/2026 (18/11/2026, https://prosel.uepa.br/wp-content/uploads/I-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf): das 5 vagas de Dermatologia (UEPA/Belém), só 3 são contempladas pelo Programa QualificaSaúde; o total de vagas não mudou. serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 5 no 1º ano, 5 no 2º, 5 no 3º (página SBD modificada em 2024-05-24)",
+   "observacoes": "Quadro 1 do Edital 148/2026 (Região Metropolitana de Belém): Dermatologia tem 5 vagas, todas na coluna UEPA/BEL (D=5, R=0 para Forças Armadas), contempladas pelo QualificaSaúde. FHCGV, FSCMPA (Santa Casa), HOL, HMUE e SESMA não ofertam Dermatologia, e não há Dermatologia em Santarém ou Marabá. O edital não informa o hospital/serviço do PRM. Edital publicado em 29/10/2026; pagamento da taxa até 04/12/2026 (II Errata ao Edital 148/2026, 26/11/2026, https://prosel.uepa.br/wp-content/uploads/II-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf; antes 27/11/2026); início em 01/03/2027. Histórico 2026: as 3 vagas da UEPA Belém foram conferidas no Edital 116/2025 (https://prosel.uepa.br/wp-content/uploads/edital1162025.pdf, oficial). Inscritos e candidatos/vaga (ampla concorrência) vêm de matéria do Estratégia MED que reproduz um PDF de demanda, por isso o selo é secundária. I Errata ao Edital 148/2026 (18/11/2026, https://prosel.uepa.br/wp-content/uploads/I-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf): das 5 vagas de Dermatologia (UEPA/Belém), só 3 são contempladas pelo Programa QualificaSaúde; o total de vagas não mudou. serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 5 no 1º ano, 5 no 2º, 5 no 3º (página SBD modificada em 2024-05-24)",
    "aviso": null,
    "vagas_cnrm": null,
    "vagas_cnrm_fonte": null,
@@ -6382,7 +6382,20 @@
     "fonte": "https://concursos.access.org.br/informacoes/181/",
     "selo": "oficial"
    },
-   "historico": [],
+   "historico": [
+    {
+     "ano_ingresso": 2027,
+     "vagas": 5,
+     "inscritos": 163,
+     "candidatos_por_vaga": 32.6,
+     "nota_corte": null,
+     "nota_corte_escala": null,
+     "nota_corte_etapa": null,
+     "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf",
+     "selo": "oficial",
+     "obs": "\"Total de candidatos por vaga\", Access/Instituto IMS, 24/11/2026: Dermatologia (cargo 01) 5 vagas, 163 inscritos, 32,60 candidatos por vaga (publicado). Anos anteriores não coletados."
+    }
+   ],
    "observacoes": "PISTA CONFIRMADA: o edital declara Programa de Residência Médica em Dermatologia credenciado pela CNRM (Processo nº 2024-1474, aprovado em 23/01/2025), acesso direto, 3 anos, 5 vagas com bolsa da Lei 6.932/1981 (R$ 4.106,09). Dessas, 1 vaga é para PcD e 1 para pretos/pardos. Inscrições originais de 16/09 a 05/11/2026, prorrogadas até 12/11/2026 pela Retificação I (05/11/2026); pagamento até 13/11/2026. As datas de resultado e matrícula vêm do Anexo III, que no PDF tem tabela desalinhada; 26/01/2027 para o resultado final coincide com o Estratégia MED. Hospital ou serviço onde o programa ocorre e endereço não aparecem no edital. Provável programa novo (aprovado em 2025), sem histórico localizado.",
    "aviso": null,
    "vagas_cnrm": null,
@@ -10883,7 +10896,7 @@
   "[n-ne-co] HU-UFPI (Teresina-PI), Dermatologia 2 vagas: só ENARE 2026/2027, fora desta frente (fonte: https://enare2026.conhecimento.fgv.br/data/vagas/all.json (mapa de vagas oficial FGV/HU Brasil, atualizado em 2026-11-19))",
   "[n-ne-co] Hospital Dr. Carlos Macieira/SES-MA (São Luís-MA), Dermatologia 2 vagas: só ENARE 2026/2027, fora desta frente; nenhum processo estadual próprio SES-MA/EMSERH 2027 localizado (fonte: https://enare2026.conhecimento.fgv.br/data/vagas/all.json (mapa de vagas oficial FGV/HU Brasil, atualizado em 2026-11-19))",
   "[n-ne-co] HU-UFMA/HUUFMA (São Luís-MA): participa do ENARE 2026/2027 mas sem vaga de Dermatologia no mapa de vagas; nenhum processo próprio de Dermatologia localizado — confirmar se o programa existe/está ativo",
-  "[n-ne-co] PSU-AL 2027 (ALAEM/Strix): só o edital resumido saiu (11/11/2026; inscrições 26/11/2026-06/01/2027, prova 24/01/2027, taxa R$ 650); edital completo com quadro de vagas previsto para 26/11/2026 — conferir se haverá Dermatologia (a edição 2026 não teve, segundo Estratégia MED: https://med.estrategia.com/portal/noticias/psu-al-2026-confira-a-concorrencia-do-seletivo-de-residencia-medica/)",
+  "[n-ne-co] PSU-AL 2027 (ALAEM/Strix): edital completo publicado em 26/11/2026 (https://strixeducacao.com.br/wp-content/uploads/2026/11/ALAEM_PSU_2027_Edital_20261126_II.pdf). O Anexo I oficial (relação de especialidades, 13/11/2026: https://strixeducacao.com.br/wp-content/uploads/2026/11/ALAEM_20271-ANEXO_I_20261113_1223.pdf) NÃO oferta Dermatologia; inscrições 26/11/2026-06/01/2027, prova 24/01/2027 em Maceió, taxa R$ 650. Sem programa de Dermatologia em Alagoas por processo próprio neste ciclo; saiu da lista de previstos em 30/11/2026.",
   "[n-ne-co] Piauí: edital SESAPI/ESP-PI nº 12/2026 (2027.1, 26 vagas) sem Dermatologia (PDF lido: https://www.grupomedcof.com.br/blog/wp-content/uploads/2026/10/Edital-SESAPI-2027.pdf); UESPI/NUCEPE (HGV/HILP) 2025/2026 sem Dermatologia e edital 2026/2027 não localizado; Grupo Med Imagem 2027 (Teresina) sem detalhamento de programas conferido",
   "[n-ne-co] Sem Dermatologia nos editais 2027 conferidos via agregador (Estratégia MED): Santa Casa de Maceió (Consesp), FBHC Aracaju (Selecting), HUSE Aracaju, Hospital Primavera Aracaju, SMS-JP, UNIPÊ, UERN (Mossoró/Pau dos Ferros), Hospital São Domingos (São Luís)",
   "[n-ne-co] Editais 2027 não localizados: SES-PB/ESP-PB (COREME estadual), SESAP-RN, FHS/FUNESA-SE, CEUMA e UNDB (MA) — nenhum indício de programa de Dermatologia próprio",
@@ -13554,6 +13567,28 @@
     }
    ],
    "fonte": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/48304357-86fe-4515-975b-cea465d6ce24.pdf"
+  },
+  {
+   "id": "ims-rj",
+   "grupo": "Instituto IMS 2027",
+   "data": "2026-11-30",
+   "tipo": "alterado",
+   "campos": [
+    "série histórica"
+   ],
+   "det": [
+    {
+     "campo": "inscritos (ingresso 2027)",
+     "antes": null,
+     "depois": 163
+    },
+    {
+     "campo": "candidatos por vaga (ingresso 2027)",
+     "antes": null,
+     "depois": 32.6
+    }
+   ],
+   "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf"
   }
  ],
  "comunicados": [
@@ -13694,33 +13729,361 @@
    "pagina": "https://fundmed.org.br/evento/residencia-medica-ufcspa-2027/",
    "url": "https://fundmed.org.br/website/wp-content/uploads/2026/08/UFCSPA-MEDICA-Cumprimento-Decisao-Judicial-pontuacao-adicional-4.pdf",
    "titulo": "4º Cumprimento de Liminar"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Acesso-Direto-Gabarito.pdf",
+   "titulo": "Acesso Direto-Gabarito"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Relacao-Candidato-Vaga-por-Programa-de-Residencia-Medica_2027.pdf",
+   "titulo": "Relação candidatos/vaga por Programa de Residência Médica"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-_ESPECIALIDADES.pdf",
+   "titulo": "Comunicado: Orientações Gerais para a realização da prova Objetiva - ESPECIALIDADES"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Comunicado_-Datas-e-Horarios-das-Provas-ACESSO-DIRETO.pdf",
+   "titulo": "Comunicado: Orientações Gerais para a realização da prova Objetiva - ACESSO DIRETO"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Anaise-Recurso-Pontuacao-Adicional-Programas-de-Acesso-Direto.pdf",
+   "titulo": "Análise Recurso Pontuação Adicional - Programas de Acesso Direto"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "FAMERP 2027",
+   "programas": [
+    "famerp-rio-preto"
+   ],
+   "pagina": "https://www.famerp.br/index.php/diretoria-de-pos-graduacao/coreme/processo-seletivo-coreme-2027-acesso-direto-e-especialidades/",
+   "url": "https://www.famerp.br/wp-content/uploads/2026/11/Analise-do-Recurso-sobre-condicoes-Especiais-para-realizacao-a-prova-Acesso-Direto.pdf",
+   "titulo": "Análise do Recurso sobre condições Especiais para realização a prova - Acesso Direto"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf",
+   "titulo": "TOTAL DE CANDIDATOS POR VAGA 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/9da9a8af-4f0f-47ca-918b-0290f50ef691.pdf",
+   "titulo": "RESULTADO DEFINITIVO DAS INSCRIÇÕES - ATENDIMENTO ESPECIAL 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/43e54b99-7e66-4773-8e1b-b2baab926a27.pdf",
+   "titulo": "RESULTADO DEFINITIVO DAS INSCRIÇÕES - VAGAS RESERVADAS 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/1a1fef83-afd1-4215-ba0c-8739bb88c7cb.pdf",
+   "titulo": "RESULTADO DEFINITIVO DAS INSCRIÇÕES 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_PSU_2027_Edital_20261126_Republicado.pdf",
+   "titulo": "2. EDITAL - Republicado em 25/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_I_20261125_1450.pdf",
+   "titulo": "2.1 - ANEXO I - RELAÇÃO DE ESPECIALIDADES OFERECIDAS - Atualizado 25/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_20271-ANEXO_II_20261125_1450.pdf",
+   "titulo": "2.2 - ANEXO II - ACESSO DIRETO - QUADRO DE VAGAS POR INSTITUIÇÃO - Atualizado 25/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_2027_ANEXO-VI_Ordem-de-Escolha-da-Vaga-Instituicao_20261126.pdf",
+   "titulo": "2.6 - ANEXO VI - ORDEM DE ESCOLHA DA VAGA-INSTITUIÇÃO - 25/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/11/ABAEM_PSU_2027_Comunicado-I_Vagas-Reservadas.pdf",
+   "titulo": "10. COMUNICADO I - VAGAS RESERVADAS - 25/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_22-2026_ResultadoPreliminarProgramasdoGoverno-Rev2_6b09d61bc9d9e.pdf?idpub=511214",
+   "titulo": "Edital n° 22/2026 - Divulgação dos Pedidos Deferidos dos Documentos de Participação do Programa do Governo"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/__FundatecConcursos-AVISOCurrAculoOnline_26.11.2026_6b05e602eff95.pdf?idpub=511138",
+   "titulo": "AVISO! Currículo Online"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_19-2026_Gabaritos_PreliminaresdasProvasTO-prA-requisito_6b05d1fd2d99f.pdf?idpub=511129",
+   "titulo": "Edital nº 19/2026 - Divulgação dos Gabaritos Preliminares das Provas Teórico-Objetivas - Pré-Requisito"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "HCFMRP-USP 2027",
+   "programas": [
+    "hcfmrp-usp-ribeirao"
+   ],
+   "pagina": "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?edital=3650&s=3",
+   "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143615.pdf",
+   "titulo": "Relação candidatos classificados Acesso Direto (R1) Publicado em: 27/11/2026 15:00:00"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "HCFMRP-USP 2027",
+   "programas": [
+    "hcfmrp-usp-ribeirao"
+   ],
+   "pagina": "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?edital=3650&s=3",
+   "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026144154.pdf",
+   "titulo": "Passo a passo upload de currículo Acesso Direto (R1) Publicado em: 27/11/2026 15:00:00"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "HCFMRP-USP 2027",
+   "programas": [
+    "hcfmrp-usp-ribeirao"
+   ],
+   "pagina": "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?edital=3650&s=3",
+   "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143856.pdf",
+   "titulo": "Resumo de Currículo Acesso Direto (R1) Publicado em: 27/11/2026 15:00:00"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "HCFMRP-USP 2027",
+   "programas": [
+    "hcfmrp-usp-ribeirao"
+   ],
+   "pagina": "https://extranet.hcrp.usp.br/novorh/ListaArquivos.aspx?edital=3650&s=3",
+   "url": "https://extranet.hcrp.usp.br/novorh/arquivos/3650/E365027112026143734.pdf",
+   "titulo": "Resultado recursos gabarito Acesso Direto (R1) Publicado em: 27/11/2026 15:00:00"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/bf797eba-03e6-486e-9c86-7f182782d78f.pdf",
+   "titulo": "RETIFICAÇÃO DO RESULTADO PRELIMINAR DAS SOLICITAÇÕES DO USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/87e2d2a5-2a30-44eb-aa4b-6f1a5d23e1a1.pdf",
+   "titulo": "PERÍODO DE RECURSO CONTRA A RETIFICAÇÃO DO RESULTADO PRELIMINAR DAS SOLICITAÇÕES DO USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL 24/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/63c52b9a-06de-4e20-823d-9642d057e8ca.pdf",
+   "titulo": "RESULTADO DOS RECURSOS CONTRA A RETIFICAÇÃO DO RESULTADO PRELIMINAR DAS SOLICITAÇÕES DO USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL 27/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/e78f3c25-ebee-44f0-9786-7ccc3b2bf3cb.pdf",
+   "titulo": "RESULTADO DEFINITIVO RETIFICADO DAS SOLICITAÇÕES DO USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL 27/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "UNICAMP 2027",
+   "programas": [
+    "unicamp-campinas"
+   ],
+   "pagina": "https://portal.fcm.unicamp.br/residencias-em-saude/residencia-medica/processo-seletivo-2027/",
+   "url": "https://intranet.fcm.unicamp.br/editais/storage/editais/ea4505c2bbfc1cbf2a7657d866ec2fab.pdf",
+   "titulo": "Resultado de interposição de recursos Especialidades de Acesso Direto"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "UNICAMP 2027",
+   "programas": [
+    "unicamp-campinas"
+   ],
+   "pagina": "https://portal.fcm.unicamp.br/residencias-em-saude/residencia-medica/processo-seletivo-2027/",
+   "url": "https://intranet.fcm.unicamp.br/editais/storage/editais/34b1face06bd963c9f93e8e0712fa69e.pdf",
+   "titulo": "Resultado de interposição de recursos Especialidades, Áreas de Atuação"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSURM Amazonas 2027",
+   "programas": [
+    "fmt-hvd-am-psurm",
+    "fuham-am-psurm"
+   ],
+   "pagina": "https://cermam.com.br/acompanhamento-editais/",
+   "url": "https://cermam.com.br/wp-content/uploads/2026/11/Resultado-definitivo-das-solicitacoes-de-isencao-de-taxa-de-inscricao.pdf",
+   "titulo": "Resultado definitivo das solicitações de isenção de taxa de inscrição 26/11/2026"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "PSU-PA 2027",
+   "programas": [
+    "uepa-pa-psu"
+   ],
+   "pagina": "https://prosel.uepa.br/rm2027/",
+   "url": "https://prosel.uepa.br/wp-content/uploads/II-ERRATA-AO-EDITAL-No-148-2026-%E2%80%93-UEPA.pdf",
+   "titulo": "II Errata ao Edital nº 148/2026 – UEPA"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "AMP 2026 · UNIOESTE",
+   "programas": [
+    "huop-unioeste-cascavel-amp",
+    "hnsg-curitiba-amp",
+    "santacasa-curitiba-amp",
+    "hdspr-piraquara-amp"
+   ],
+   "pagina": "https://ucamp.org.br/web/residencia-medica",
+   "url": "https://ucamp.org.br/pdf/RESULTADO_GERAL_AMP_2026_RESIDENCIA_2027.pdf",
+   "titulo": "Resultado geral AMP 2026 (residência 2027)"
+  },
+  {
+   "data": "2026-11-30",
+   "processo": "Santa Casa SP 2027",
+   "programas": [
+    "scmsp-sp"
+   ],
+   "pagina": "https://www.concursosfcc.com.br/concursos/scmsp126/index.html",
+   "url": "https://www.concursosfcc.com.br/rybena/web/index.html?file=https://www.concursosfcc.com.br/concursos/scmsp126/edital_de_convocacao_prova_objetiva_upload_bonificacao_residencia_medica_scmsp126.pdf",
+   "titulo": "Edital de Convocação para as Provas"
   }
  ],
  "monitor": {
-  "data": "2026-11-23",
+  "data": "2026-11-30",
   "visitados": 35,
   "erros": [
-   "HNMD (Marinha) 2027",
    "HU/UEL 2027",
-   "UERJ 2027"
+   "HNMD (Marinha) 2027",
+   "UERJ 2027",
+   "PUC-Campinas 2027"
   ]
  },
- "previstos": [
-  {
-   "processo": "PSU-AL 2027",
-   "cidade": "Maceió",
-   "uf": "AL",
-   "inscricao_inicio": "2026-11-26",
-   "inscricao_fim": "2027-01-06",
-   "prova": "2027-01-24",
-   "taxa_reais": 650,
-   "dermatologia": "não confirmada: o quadro de vagas sai com o edital completo, previsto para 26/11/2026; a edição 2026 não teve Dermatologia",
-   "fonte": "https://med.estrategia.com/portal/noticias/psu-al-2027-edital-resumido-para-residencia-medica-traz-datas-do-processo-seletivo/",
-   "selo": "secundaria",
-   "conferido_em": "2026-11-23",
-   "obs": "Datas do edital resumido da ALAEM, publicadas por cursinho; o documento oficial não foi localizado."
-  }
- ],
+ "previstos": [],
  "fontes_extra": [],
  "processos_gerais": [
   {
