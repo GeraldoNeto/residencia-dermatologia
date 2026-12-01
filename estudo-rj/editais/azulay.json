@@ -1,0 +1,148 @@
+{
+ "inst": "azulay",
+ "fonte": "https://santacasadermatoazulay.com.br/wp-content/uploads/2026/11/Edital-2027-brasileiros.docx",
+ "fontes_anteriores": [
+  "https://santacasadermatoazulay.com.br/wp-content/uploads/2020/11/edital-dermato-2021DEFINITIVO.pdf",
+  "https://santacasadermatoazulay.com.br/wp-content/uploads/2021/10/editaldermat2022-modificado-21-10-2021._.pdf",
+  "https://santacasadermatoazulay.com.br/wp-content/uploads/2022/09/Edital-2023-Dermatologia-1.pdf",
+  "https://santacasadermatoazulay.com.br/wp-content/uploads/2023/12/Edital-IDPRDA-EDITAL-2024.pdf",
+  "https://santacasadermatoazulay.com.br/wp-content/uploads/2024/10/Edital-brasileiros.pdf",
+  "https://ccec.puc-rio.br/informativo/edital-dermatologia-2026.1-ajustado-simplificado.pdf"
+ ],
+ "ano_edital": 2027,
+ "disciplinas": [
+  {
+   "nome": "Dermatologia",
+   "temas": [
+    "Estrutura e fisiologia da pele",
+    "Lesões elementares",
+    "Discromias",
+    "Doenças eritematoescamosas",
+    "Eczemas",
+    "Buloses",
+    "Dermatoses papulosas",
+    "Hipodermites",
+    "Púrpuras e vasculites",
+    "Pruridos, prurigos, urticária",
+    "Doenças granulomatosas",
+    "Dermatoviroses",
+    "Dermatoses de origem bacteriana",
+    "Dermatoses de origem fúngica",
+    "Dermatoses causadas por protozoários",
+    "Dermatozoonoses",
+    "DST",
+    "Hanseníase",
+    "Oncologia dermatológica",
+    "Dermatoses autoimunes",
+    "Farmacodermias",
+    "Genodermatoses",
+    "Doenças metabólicas",
+    "Acne e doenças afins",
+    "Noções básicas de imunologia cutânea"
+   ],
+   "bibliografia": [
+    "Dermatologia Azulay. 9ª ed. Grupo Gen, 2025."
+   ]
+  },
+  {
+   "nome": "Clínica Médica",
+   "temas": [
+    "Cardiologia",
+    "Gastroenterologia",
+    "Pneumologia",
+    "Endocrinologia",
+    "Hematologia",
+    "Nefrologia",
+    "Neurologia",
+    "Reumatologia",
+    "Farmacologia clínica",
+    "DIP (Infectologia)"
+   ],
+   "bibliografia": [
+    "Harrison's Principles of Internal Medicine. 22ª ed. McGraw Hill, 2025. (Kasper DL et al.)",
+    "Goldman-Cecil Medicina Interna. 27ª ed. Elsevier, 2023. (Lee Goldman; Kathleen A. Cooney)",
+    "Oxford Textbook of Medicine. 6ª ed. Oxford University Press, 2020. (John Firth, Christopher Conlon, Timothy Cox)"
+   ]
+  }
+ ],
+ "formato_por_ano": [
+  {
+   "ano": 2021,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 22/01/2021. Peso 2 Clínica Médica, peso 1 Dermatologia (máx. 75 pontos); mínimo de 18 acertos; até 25 brasileiros para a análise curricular. Bibliografia: Azulay 7ª ed. (2017), Cecil 24ª ed., Harrison 20ª ed. Curso com chancela PUC-Rio. Nota de corte para entrevista: 43."
+  },
+  {
+   "ano": 2022,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 21/01/2022. Mesmos pesos (máx. 75); mínimo de 18 acertos. Bibliografia: Azulay 8ª ed. (2022), Cecil 25ª ed., Harrison 20ª ed. Nota de corte: 44. Houve 2ª seleção em 03/2022 para uma vaga de estrangeiro."
+  },
+  {
+   "ano": 2023,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 13/01/2023. Mesmos pesos (máx. 75); mínimo de 20 acertos. Bibliografia: Azulay 8ª ed., Goldman-Cecil 26ª ed., Harrison 21ª ed. Gabarito 2023 não recuperado."
+  },
+  {
+   "ano": 2024,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 12/01/2024. Mesmos pesos (máx. 75); mínimo de 18 acertos. Bibliografia passa a incluir o Oxford Textbook of Medicine 6ª ed."
+  },
+  {
+   "ano": 2025,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 17/01/2025. Mesmos pesos (máx. 75); edital separado para brasileiros e estrangeiros; até 25 candidatos para a análise curricular (25 pontos). Nota de corte: 44."
+  },
+  {
+   "ano": 2026,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": null,
+   "observacao": "Edital do IDPRDA para 2026 não localizado (só o edital resumido da PUC-Rio, sem formato da prova). 25+25 confirmado pelo gabarito oficial (publicado em 16/01/2026); pesos e duração não confirmados. Nota de corte 49 (resumo de busca da página antiga)."
+  },
+  {
+   "ano": 2027,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 15/01/2027, 8:00–10:30. 25 Clínica Médica (peso 2) + 25 Dermatologia (peso 1) = 75 pontos; 2ª etapa: análise curricular (25 pontos) para os 25 melhores. Sem recursos. Chancela passa da PUC-Rio para o Instituto Carlos Chagas (ICC). Bibliografia: Azulay 9ª ed. (2025), Harrison 22ª ed., Goldman-Cecil 27ª ed., Oxford 6ª ed."
+  }
+ ],
+ "observacao": "O conteúdo programático (25 temas de Dermatologia e 10 de Clínica Médica) é o mesmo em todos os editais de 2021 a 2027; muda só a bibliografia. Não há Inglês. O Instituto publica apenas o gabarito; provas antigas não são divulgadas."
+}

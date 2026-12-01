@@ -1,0 +1,112 @@
+{
+  "inst": "pgrj",
+  "fonte": "https://sbdrj.org.br/wp-content/uploads/2026/10/EDITAL-PGRJ-2027.pdf",
+  "ano_edital": 2027,
+  "disciplinas": [
+    {
+      "nome": "Dermatologia",
+      "temas": [
+        "Estrutura e fisiologia da pele",
+        "Lesões elementares da pele",
+        "Discromias",
+        "Dermatoses eritemato-escamosas",
+        "Eczemas",
+        "Buloses",
+        "Dermatoses papulosas",
+        "Hipodermites",
+        "Púrpuras e vasculites",
+        "Pruridos, prurigos, urticária",
+        "Doenças granulomatosas",
+        "Dermatoviroses",
+        "Dermatoses de origem bacterianas",
+        "Dermatoses de origem fúngicas",
+        "Dermatoses causadas por protozoários",
+        "Dermatozoonoses",
+        "Doenças Sexualmente Transmissíveis",
+        "Hanseníase",
+        "Oncologia dermatológica",
+        "Dermatoses auto-imunes",
+        "Farmacodermias",
+        "Genodermatoses",
+        "Doenças metabólicas",
+        "Acne e doenças afins",
+        "Noções básicas de imunologia cutânea",
+        "Imunobiológicos em Dermatologia"
+      ],
+      "bibliografia": [
+        "Dermatologia Azulay. 7ª Edição Atualizada e Revisada, Guanabara Koogan 2025.",
+        "Fundamentos da Dermatologia. Lupi O, Boleira M. Editora Gen 2014."
+      ]
+    },
+    {
+      "nome": "Clínica Médica",
+      "temas": [
+        "Cardiologia",
+        "Gastroenterologia",
+        "Pneumologia",
+        "Endocrinologia",
+        "Hematologia",
+        "Nefrologia",
+        "Neurologia",
+        "Reumatologia",
+        "Farmacologia clínica",
+        "DIP (Infectologia)"
+      ],
+      "bibliografia": [
+        "Medicina Interna; Cecil; 24ª edição, Ed. Elsevier; 2014.",
+        "Kasper, DL. et al. Harrison Medicina Interna. 18ª Edição. McGrawHill, 2012."
+      ]
+    }
+  ],
+  "formato_por_ano": [
+    {
+      "ano": 2021,
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 25/01/2021",
+      "observacao": "Edital da Prova de Admissão 2021 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2020/11/Edital-PGRJ-2021.pdf. Auditório do 12º andar da PGRJ. Mesmo peso para CM e Derma; prova eliminatória, até 20 classificados para análise curricular presencial no mesmo dia; nota final = prova + currículo. Estrangeiros não residentes: só a prova, mínimo 18 acertos. Gabarito divulgado em até 24 h apenas na secretaria do Serviço; sem recursos. Programa com 25 temas de Derma (sem Imunobiológicos); bibliografia Azulay 6ª ed. 2015, Lupi & Boleira 2014, Cecil 24ª ed., Harrison 18ª ed. Prova e gabarito não encontrados online."
+    },
+    {
+      "ano": 2022,
+      "questoes": null,
+      "por_disciplina": {},
+      "duracao": null,
+      "observacao": "Edital, prova e gabarito de 2022 não encontrados (nem na SBD-RJ nem na lista de editais da MnemoCurso). Formato provavelmente igual ao de 2021 e 2023, mas não confirmado."
+    },
+    {
+      "ano": 2023,
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 14/01/2023",
+      "observacao": "Edital da Prova de Admissão 2023 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2022/11/Edital-Policliìnica-2023.pdf. Auditório do 12º andar da PGRJ. Mesmas regras de 2021 (gabarito só na secretaria em até 24 h, sem recursos). Programa de 25 temas de Derma; mesma bibliografia de 2021. Prova e gabarito não encontrados online."
+    },
+    {
+      "ano": 2024,
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 15/01/2024",
+      "observacao": "Edital da Prova de Admissão 2024 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2023/12/EDITAL-PGRJ-2024.pdf. Auditório do 12º andar da PGRJ. Mesmas regras e programa de 2023. Prova e gabarito não encontrados online."
+    },
+    {
+      "ano": 2025,
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 20/01/2025",
+      "observacao": "Edital nº 86 de 28/11/2024 do Instituto Superior de Ciências da Saúde Carlos Chagas (ICC), curso 'Dermatologia – Prof. Omar Lupi' na PGRJ, 6 vagas: https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-86-2024-DERMATOLOGIA-OMAR.pdf. Prova no auditório do 12º andar da PGRJ; prova vale nota 10 com peso 2, currículo e entrevista peso 1 cada; aprovação com média final >= 7,0; desempate por Clínica Médica. Programa com 25 temas e mesma bibliografia de 2024. O edital próprio da PGRJ para 2025 (citado pela SBD-RJ, inscrições até 17/01/2025, taxa R$ 800/850) não foi localizado em PDF. Prova e gabarito não encontrados online."
+    },
+    {
+      "ano": 2026,
+      "questoes": null,
+      "por_disciplina": {},
+      "duracao": null,
+      "observacao": "Edital, prova e gabarito da seleção 2026 não localizados (a SBD-RJ anunciou o edital de 2026 em https://sbdrj.org.br/policlinica-lanca-edital-para-curso-de-pos-graduacao-em-dermatologia/, sem PDF anexado). Um resumo da IPM Educação atribui ao ciclo 2026 50 questões (25 CM + 25 Derma) e 11 vagas, o que contradiz todos os editais oficiais; não confirmado."
+    },
+    {
+      "ano": 2027,
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 29/01/2027",
+      "observacao": "Edital da Prova de Admissão 2027 (PGRJ), publicado pela SBD-RJ. Local muda para o auditório do 5º andar do Instituto Carlos Chagas (Av. Beira Mar, 406). Mesmo peso para CM e Derma; prova eliminatória, até 20 classificados para a análise curricular presencial no mesmo dia (13h30 às 19h); desempate por Clínica Médica; nota final = prova + currículo; sem recursos (o edital 2027 não repete a regra de divulgar o gabarito na secretaria em 24 h). Novidades: tema 26 'Imunobiológicos em Dermatologia' e Azulay 7ª edição (2025) no lugar da 6ª (2015)."
+    }
+  ]
+}

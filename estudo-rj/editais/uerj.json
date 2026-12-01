@@ -1,0 +1,243 @@
+{
+ "inst": "uerj",
+ "fonte": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf",
+ "fonte_pagina": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
+ "ano_edital": 2027,
+ "curso": "Curso de Especialização em Dermatologia (lato sensu) – FCM/UERJ, Serviço de Dermatologia do HUPE; inscrição CEPUERJ (projeto S00302). Não é a residência médica da UERJ.",
+ "observacao_disciplinas": "O Anexo I traz uma lista única de conteúdo e uma bibliografia única; a separação Clínica Médica × Dermatologia abaixo é nossa (Dermatologia = item 'doenças da pele' + Belda e Bolognia). Inglês sem conteúdo nem bibliografia no edital.",
+ "disciplinas": [
+  {
+   "nome": "Clínica Médica",
+   "temas": [
+    "Sinais e sintomas em Medicina Interna",
+    "Principais doenças cardíacas e vasculares",
+    "Principais doenças pulmonares e respiratórias",
+    "Principais doenças do aparelho digestivo",
+    "Principais doenças do trato geniturinário",
+    "Principais doenças neurológicas",
+    "Principais doenças do tecido conjuntivo",
+    "Principais doenças do aparelho locomotor",
+    "Principais doenças infecciosas e parasitárias",
+    "Distúrbios psiquiátricos em Medicina Interna",
+    "Terapêutica e farmacologia em Medicina Interna",
+    "Urgência em Medicina Interna",
+    "Pré e pós-operatório",
+    "Medicina baseada em evidências"
+   ],
+   "bibliografia": [
+    "AZEVEDO, Luciano CP de et al. Medicina intensiva: abordagem prática. 5ª ed. Santana de Parnaíba: Manole, 2022",
+    "BICKLEY LS. Bates Propedêutica Médica essencial. Guanabara-Koogan: Rio de Janeiro; 9.ed; 2023",
+    "DUNCAN, Bruce B et al. Medicina ambulatorial: condutas de atenção primária baseadas em evidências, 2v. 5ª ed. Porto Alegre: Artmed, 2022",
+    "GOLDMAN, Lee et al. Goldman-Cecil Medicina, 2v. 26ª ed. Guanabara-Koogan: Rio de Janeiro, 2022",
+    "JAMESON JL et al. Medicina interna de Harrison, 2v. [trad.] 20ª ed. Porto Alegre: AMGH Editora, 2020",
+    "OLIVEIRA, Clístenes Queiroz et al. Yellowbook: fluxos e condutas: Ambulatório – Saúde da família e condutas do dia a dia. 1ª ed. Salvador: Sanar, 2020",
+    "PAPADAKIS, Maxine A. et al. Current Medical Diagnosis & Treatment. McGraw Hill Education: New York, 2023",
+    "TALLO, Fernando et al. Tratado de Medicina de Urgência e emergência: da graduação à pós-graduação, 2v. 1ª ed. Rio de Janeiro: Atheneu, 2018",
+    "WING, Edward J et al. Cecil Medicina essencial. 10.ed. Rio de Janeiro: GEN, 2023"
+   ]
+  },
+  {
+   "nome": "Dermatologia",
+   "temas": [
+    "Principais doenças da pele e do tecido subcutâneo"
+   ],
+   "bibliografia": [
+    "BELDA WJ, DI CHIACCHIO N, CRIADO PR. Tratado de Dermatologia, 2v. Atheneu: Rio de Janeiro; 4.ed; 2023",
+    "BOLOGNIA, J et al. Dermatology, 2v. Elsevier: Amsterdam; 5.ed; 2024"
+   ]
+  },
+  {
+   "nome": "Inglês",
+   "temas": [
+    "Compreensão/tradução de texto médico em inglês (prova à parte, eliminatória, nota mínima 7,0, sem consulta)"
+   ],
+   "bibliografia": []
+  }
+ ],
+ "etapas_2027": "Prova escrita (eliminatória, mínimo 7,0, peso 50%); prova de inglês (eliminatória, mínimo 7,0, peso 20%); entrevista (mínimo 7,0, peso 20%); análise de currículo (peso 10%). Média final mínima 7,0. Só os 24 primeiros da prova escrita vão à entrevista.",
+ "conteudo_programatico_historico": "A lista de 15 temas do Anexo I é idêntica de 2020 a 2027.",
+ "bibliografia_por_ano": [
+  {
+   "anos": [
+    2020
+   ],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/15714150258493499fdf484eeeb011a5fb52cf33751b4e22f/884433540.pdf",
+   "dermatologia": [],
+   "clinica_medica": [
+    "Azevedo, Taniguchi & Ladeira – Medicina intensiva (2017)",
+    "Cecil – Tratado de Medicina Interna (última ed.)",
+    "Duncan – Medicina ambulatorial (2013)",
+    "Goodman & Gilman – Bases farmacológicas da terapêutica",
+    "Harrison – Medicina interna (última ed.)",
+    "Hilal-Dandan & Brunton – Manual de Farmacologia de Goodman & Gilman (2015)",
+    "Lopes & Amato Neto – Tratado de Clínica Médica (2016)",
+    "Martins HS – Emergências Clínicas (2017)",
+    "Oliveira RG – BlackBook Clínica Médica (2015)",
+    "Prado, Ramos e Valle – Atualização Terapêutica (2018)",
+    "Stone & Humphries – Current Diagnóstico e Tratamento (emergência)",
+    "Peterlini, Sartori & Fonseca – Clínica Médica (2014)"
+   ]
+  },
+  {
+   "anos": [
+    2021
+   ],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/16068465666052062fdf484eeeb011a5fb52cf33751b4e22f/872376615.pdf",
+   "dermatologia": [
+    "Azulay – Dermatologia, 7ª ed. (2017)",
+    "Sampaio & Rivitti – Dermatologia, 4ª ed. (2018)"
+   ],
+   "clinica_medica": [
+    "Mesma lista de 2020"
+   ]
+  },
+  {
+   "anos": [
+    2022,
+    2023
+   ],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/16332015632981384fdf484eeeb011a5fb52cf33751b4e22f/374457341.pdf",
+   "dermatologia": [
+    "Azulay R et al. – Dermatologia, 7ª ed. (2017)"
+   ],
+   "clinica_medica": [
+    "Jameson JL et al. – Medicina interna de Harrison, 20ª ed. (2019)"
+   ]
+  },
+  {
+   "anos": [
+    2024
+   ],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/16909910712696014fdf484eeeb011a5fb52cf33751b4e22f/1245411529.pdf",
+   "dermatologia": [
+    "Azulay R et al. – Dermatologia, 8ª ed. (2022)"
+   ],
+   "clinica_medica": [
+    "Azevedo – Medicina intensiva, 5ª ed. (2022)",
+    "Brunton – Goodman & Gilman, 13ª ed. (2019)",
+    "Duncan – Medicina ambulatorial, 5ª ed. (2022)",
+    "Fonseca – Clínica Médica (2014)",
+    "Goldman-Cecil Medicina, 26ª ed. (2022)",
+    "Harrison, 20ª ed. (2020)",
+    "Lopes – Tratado de Clínica Médica, 3ª ed. (2015)",
+    "Oliveira – Yellowbook (2020)",
+    "Papadakis – CMDT (2023)",
+    "Tallo – Tratado de Medicina de Urgência e Emergência (2018)"
+   ]
+  },
+  {
+   "anos": [
+    2025,
+    2026,
+    2027
+   ],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf",
+   "dermatologia": [
+    "BELDA WJ, DI CHIACCHIO N, CRIADO PR. Tratado de Dermatologia, 2v. Atheneu: Rio de Janeiro; 4.ed; 2023",
+    "BOLOGNIA, J et al. Dermatology, 2v. Elsevier: Amsterdam; 5.ed; 2024"
+   ],
+   "clinica_medica": [
+    "AZEVEDO, Luciano CP de et al. Medicina intensiva: abordagem prática. 5ª ed. Santana de Parnaíba: Manole, 2022",
+    "BICKLEY LS. Bates Propedêutica Médica essencial. Guanabara-Koogan: Rio de Janeiro; 9.ed; 2023",
+    "DUNCAN, Bruce B et al. Medicina ambulatorial: condutas de atenção primária baseadas em evidências, 2v. 5ª ed. Porto Alegre: Artmed, 2022",
+    "GOLDMAN, Lee et al. Goldman-Cecil Medicina, 2v. 26ª ed. Guanabara-Koogan: Rio de Janeiro, 2022",
+    "JAMESON JL et al. Medicina interna de Harrison, 2v. [trad.] 20ª ed. Porto Alegre: AMGH Editora, 2020",
+    "OLIVEIRA, Clístenes Queiroz et al. Yellowbook: fluxos e condutas: Ambulatório – Saúde da família e condutas do dia a dia. 1ª ed. Salvador: Sanar, 2020",
+    "PAPADAKIS, Maxine A. et al. Current Medical Diagnosis & Treatment. McGraw Hill Education: New York, 2023",
+    "TALLO, Fernando et al. Tratado de Medicina de Urgência e emergência: da graduação à pós-graduação, 2v. 1ª ed. Rio de Janeiro: Atheneu, 2018",
+    "WING, Edward J et al. Cecil Medicina essencial. 10.ed. Rio de Janeiro: GEN, 2023"
+   ],
+   "nota": "A partir de 2025 sai Azulay e entram Belda/Di Chiacchio/Criado e Bolognia; saem Goodman & Gilman, Lopes e Fonseca; entram Bates e Cecil Essencial."
+  }
+ ],
+ "formato_por_ano": [
+  {
+   "ano": 2020,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": 0,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova aplicada em 21/01/2020. Edital: prova escrita de múltipla escolha só de Clínica Médica, sem número de questões; prova de inglês à parte. Sem gabarito publicado."
+  },
+  {
+   "ano": 2021,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 05/01/2021, 9h (término não informado). Primeiro ano com Dermatologia (30%). Duas versões (A/B). Gabarito publicado; caderno não. Inglês à parte (prova de suficiência)."
+  },
+  {
+   "ano": 2022,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 10/01/2022, 9h. Nem gabarito nem caderno publicados no CEPUERJ."
+  },
+  {
+   "ano": 2023,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 16/01/2023, 9h (edital modificado). Nem gabarito nem caderno publicados no CEPUERJ."
+  },
+  {
+   "ano": 2024,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 08/01/2024, 9h. Gabarito oficial publicado (1 anulada); caderno não."
+  },
+  {
+   "ano": 2025,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": "2h (9h30–11h30)",
+   "observacao": "Prova em 13/01/2025. Gabarito afixado publicado; caderno não."
+  },
+  {
+   "ano": 2026,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": "2h a 2h30 (edital traz 09:00–11h30 no item da prova e 09h30–11h30 em outro trecho)",
+   "observacao": "Prova em 12/01/2026. Duas versões (A/B). Gabarito da 1ª fase publicado; caderno não."
+  },
+  {
+   "ano": 2027,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 35,
+    "Dermatologia": 15,
+    "Inglês": null
+   },
+   "duracao": "2h30 (9h–11h30)",
+   "observacao": "Prova prevista para 06/01/2027; inglês em 11/01/2027 (9h–10h). Novidade: média final ponderada (escrita 50%, inglês 20%, entrevista 20%, currículo 10%); até 2026 o edital falava só em 'média final'."
+  }
+ ]
+}

@@ -10,3 +10,7 @@ node_modules/
 
 # lista de nomes a esconder: ela mesma tem nomes de candidatos
 dados/privado/
+
+# provas antigas convertidas e plano de estudo das especializações do RJ (conteúdo das bancas, uso pessoal)
+estudo-rj/provas/
+estudo-rj/classificacao/

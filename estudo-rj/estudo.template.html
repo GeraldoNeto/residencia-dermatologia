@@ -1,0 +1,555 @@
+<title>Plano Dermato RJ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Mesmo sistema visual do painel de residência: superfície clara, vinho como destaque, verde-azulado como apoio.
+   Layout: cabeçalho com as provas em contagem regressiva, abas fixas, uma coluna de cartões com a tarefa do dia no topo. */
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --surface-2:#eef1f4; --ink:#17212b; --muted:#46525e; --line:#d9dee4;
+  --accent:#8c2f5c; --accent-ink:#ffffff; --accent-soft:#f6e7ee; --teal:#1f6a72; --teal-soft:#e2f0f1;
+  --ok:#1c7445; --ok-soft:#e3f3ea; --warn:#9a5b00; --warn-soft:#fbf0dc; --crit:#b0281f; --crit-soft:#fbe6e4; --none:#6b7682; --none-soft:#eceff2;
+  --grid:#e3e7ec; --shadow:0 8px 30px rgba(23,33,43,.12);
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f141a; --surface:#161d25; --surface-2:#1d2630; --ink:#e7ecf1; --muted:#aab5c1; --line:#2c3743;
+  --accent:#e483b0; --accent-ink:#20101a; --accent-soft:#3a2130; --teal:#6cc3cb; --teal-soft:#16343a;
+  --ok:#6fd39a; --ok-soft:#173527; --warn:#f2b45a; --warn-soft:#3a2b12; --crit:#f2867d; --crit-soft:#3d1d1a; --none:#93a0ad; --none-soft:#232c36;
+  --grid:#26313c; --shadow:0 8px 30px rgba(0,0,0,.45); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f141a; --surface:#161d25; --surface-2:#1d2630; --ink:#e7ecf1; --muted:#aab5c1; --line:#2c3743;
+  --accent:#e483b0; --accent-ink:#20101a; --accent-soft:#3a2130; --teal:#6cc3cb; --teal-soft:#16343a;
+  --ok:#6fd39a; --ok-soft:#173527; --warn:#f2b45a; --warn-soft:#3a2b12; --crit:#f2867d; --crit-soft:#3d1d1a; --none:#93a0ad; --none-soft:#232c36;
+  --grid:#26313c; --shadow:0 8px 30px rgba(0,0,0,.45); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--surface)}
+a{color:var(--accent)}
+:is(a,button,select,input,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:20px}
+h3{font-size:16px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.sub{color:var(--muted);font-size:13.5px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+header.top .wrap{display:grid;gap:14px;padding-block:20px 16px}
+.tit{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 20px}
+header.top h1{font-size:clamp(23px,3.2vw,32px);font-weight:700}
+header.top h1 span{color:var(--accent)}
+header.top p{margin:4px 0 0;color:var(--muted);max-width:62ch}
+.provas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.prova{flex:none;border:1px solid var(--line);border-radius:10px;padding:7px 12px;background:var(--surface);min-width:132px}
+.prova b{display:block;font-size:13.5px}
+.prova .d{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.prova.prox{border-color:var(--accent);background:var(--accent-soft)}
+.prova.passou{opacity:.55}
+.conta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{flex:none;padding:12px 14px;color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;border-bottom:3px solid transparent}
+nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+nav.tabs a:hover{color:var(--ink)}
+
+main{padding-block:20px 48px}
+section.vista{display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card>h2,.card>h3{margin-bottom:10px}
+.grade{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
+.grade>*{min-width:0}
+@media (max-width:820px){.grade{grid-template-columns:minmax(0,1fr)}}
+.btn{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:7px 12px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.prim{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.min{font-size:13px;padding:4px 9px}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:1px 9px;white-space:nowrap}
+.p-alta{background:var(--accent-soft);color:var(--accent)}
+.p-media{background:var(--teal-soft);color:var(--teal)}
+.p-baixa{background:var(--none-soft);color:var(--muted)}
+.p-fraco{background:var(--crit-soft);color:var(--crit)}
+.p-ok{background:var(--ok-soft);color:var(--ok)}
+input,select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 9px}
+input[type=number]{width:84px}
+label.cmp{display:grid;gap:3px;font-size:13px;font-weight:600;color:var(--muted)}
+.form{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.vazio{color:var(--muted);font-size:14px;padding:6px 0}
+.aviso{font-size:13.5px;border-radius:10px;padding:9px 12px;background:var(--warn-soft);color:var(--ink)}
+
+/* blocos do dia */
+.dia-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:8px}
+.blocos{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.bloco{display:grid;grid-template-columns:auto 64px minmax(0,1fr);gap:10px;align-items:start;padding:8px 10px;border-radius:10px;background:var(--surface-2)}
+.bloco input{margin-top:3px;width:18px;height:18px;accent-color:var(--accent)}
+.bloco .t{font-family:var(--f-mono);font-size:13px;color:var(--muted);padding-top:1px}
+.bloco .x{overflow-wrap:anywhere}
+.bloco .tipo{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.bloco.feito .x{color:var(--muted);text-decoration:line-through}
+.bloco.k-simulado,.bloco.k-prova{background:var(--accent-soft)}
+.bloco.k-margem{background:transparent;border:1px dashed var(--line)}
+.bloco.k-revisao{background:var(--teal-soft)}
+
+/* barras horizontais (uma série, uma cor) */
+.barras{display:grid;gap:7px}
+.barra{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 5.2em;gap:10px;align-items:center;font-size:13.5px}
+.barra .r{overflow-wrap:anywhere}
+.barra .trilho{position:relative;height:12px;border-radius:0 4px 4px 0;background:linear-gradient(to right,var(--grid) 1px,transparent 1px) 0 0/25% 100%}
+.barra .ench{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:0 4px 4px 0;min-width:2px}
+.barra .ench.k-ok{background:var(--ok)} .barra .ench.k-warn{background:var(--warn)} .barra .ench.k-crit{background:var(--crit)}
+.barra .marca{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.55}
+.barra .v{font-family:var(--f-mono);font-size:13px;text-align:right;color:var(--ink)}
+@media (max-width:520px){.barra{grid-template-columns:minmax(0,1fr) 4.6em}.barra .trilho{grid-column:1/-1;grid-row:2}}
+
+/* tabela de prioridades */
+.tab-wrap{overflow-x:auto}
+table.rk{width:100%;border-collapse:collapse;font-size:14px}
+.rk th,.rk td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rk th{font-size:12px;color:var(--muted);font-weight:600}
+.rk td.n,.rk th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.rk .peso{display:flex;align-items:center;gap:8px;min-width:120px}
+.rk .peso .tr{flex:1;height:8px;background:var(--surface-2);border-radius:0 3px 3px 0;position:relative}
+.rk .peso .tr i{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:0 3px 3px 0}
+.rk .det{font-size:13px;color:var(--muted);margin-top:4px}
+.rk select{font-size:13px;padding:4px 6px}
+.rk .q{display:flex;gap:4px;align-items:center;white-space:nowrap}
+.rk .q input{width:54px;font-size:13px;padding:3px 5px}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:99px;padding:4px 11px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+@media (max-width:700px){
+  table.rk thead{display:none}
+  table.rk,table.rk tbody,table.rk tr,table.rk td{display:block;width:100%}
+  table.rk tr{border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:10px}
+  table.rk td{border:0;padding:4px 0}
+  table.rk td.n{text-align:left}
+  table.rk td[data-r]::before{content:attr(data-r) ": ";font-size:12px;color:var(--muted);font-weight:600}
+}
+
+/* cronograma */
+details.sem{border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+details.sem+details.sem{margin-top:8px}
+details.sem>summary{cursor:pointer;list-style:none;padding:12px 14px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+details.sem>summary::-webkit-details-marker{display:none}
+details.sem>summary::before{content:"▸";color:var(--muted)}
+details.sem[open]>summary::before{content:"▾"}
+details.sem>summary b{font-family:var(--f-display);font-size:16px}
+.sem-dias{display:grid;gap:10px;padding:0 14px 14px}
+.sem-dia{border-top:1px solid var(--line);padding-top:10px}
+.sem-dia h4{margin:0 0 6px;font-size:14.5px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.sem-dia.hoje h4{color:var(--accent)}
+.sem-dia ul{margin:0;padding-left:18px;font-size:14px}
+.sem-dia li.feito{color:var(--muted);text-decoration:line-through}
+
+/* pequenos gráficos de linha (um por disciplina) */
+.multi{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mini h3{font-size:14px;margin-bottom:4px}
+.mini svg{width:100%;height:auto;display:block}
+.mini .eixo{fill:var(--muted);font:11px var(--f-mono)}
+.mini .grade-l{stroke:var(--grid);stroke-width:1}
+.mini .ref{stroke:var(--warn);stroke-width:1;stroke-dasharray:3 3}
+.mini .linha{fill:none;stroke:var(--accent);stroke-width:2}
+.mini .pt{fill:var(--accent);stroke:var(--surface);stroke-width:2}
+.mini .rot{fill:var(--ink);font:600 12px var(--f-mono)}
+
+dialog.dlg{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);padding:20px;max-width:min(440px,calc(100vw - 32px));box-shadow:var(--shadow)}
+dialog.dlg::backdrop{background:rgba(10,15,20,.5)}
+dialog.dlg p{font-size:14.5px;margin:0 0 10px}
+dialog.dlg input{width:100%;font-size:16px;padding:9px 11px}
+.acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="tit">
+    <div>
+      <div class="eyebrow">Especializações em Dermatologia · Rio de Janeiro</div>
+      <h1>Plano de estudo <span>Dermato RJ</span></h1>
+      <p>Feito a partir dos editais de 2027: mais tempo para o que vale mais pontos em cada prova, sem pular nada do conteúdo. Ajusta-se ao seu desempenho nas questões e nos simulados.</p>
+    </div>
+    <div class="conta" id="conta"></div>
+  </div>
+  <div class="provas" id="provas" aria-label="Datas das provas"></div>
+</div></header>
+<nav class="tabs" aria-label="Seções"><div class="wrap">
+  <a href="#hoje">Hoje</a><a href="#cronograma">Cronograma</a><a href="#prioridades">Prioridades</a><a href="#desempenho">Desempenho</a><a href="#provas-antigas">Provas antigas</a>
+</div></nav>
+
+<main class="wrap">
+  <section class="vista" id="v-hoje">
+    <div class="grade">
+      <div class="card" id="hoje-card"></div>
+      <div style="display:grid;gap:16px">
+        <div class="card"><h2>Quanto já estudou</h2><div class="barras" id="prog-disc"></div><p class="sub" id="prog-txt" style="margin:10px 0 0"></p></div>
+        <div class="card"><h2>Pontos fracos</h2><div id="fracos"></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Registrar questões</h2>
+      <form class="form" id="f-q">
+        <label class="cmp" for="fq-a">Assunto<select id="fq-a" required></select></label>
+        <label class="cmp" for="fq-f">Fiz<input id="fq-f" type="number" min="1" max="500" required></label>
+        <label class="cmp" for="fq-c">Acertei<input id="fq-c" type="number" min="0" max="500" required></label>
+        <button class="btn prim" type="submit">Somar</button>
+        <span class="sub" id="fq-msg" role="status"></span>
+      </form>
+    </div>
+    <div class="card" id="amanha-card"></div>
+  </section>
+
+  <section class="vista" id="v-cronograma" hidden>
+    <div class="card">
+      <h2>Ajustar o plano</h2>
+      <div class="form" style="margin-top:6px">
+        <label class="cmp" for="cfg-h">Horas por semana<input id="cfg-h" type="number" min="5" max="70" step="1"></label>
+        <button class="btn" type="button" id="refaz">Refazer a partir de hoje</button>
+        <span class="sub" id="cfg-msg" role="status"></span>
+      </div>
+      <p class="sub" style="margin:10px 0 0">“Refazer a partir de hoje” tira do plano os assuntos que você marcou como estudados e dá mais tempo aos pontos fracos. Para tirar um dia (viagem, plantão, festa), toque em “Folga” no dia: o plano se reorganiza sozinho.</p>
+    </div>
+    <div id="semanas"></div>
+  </section>
+
+  <section class="vista" id="v-prioridades" hidden>
+    <div class="card">
+      <h2>O que estudar mais</h2>
+      <p class="sub" style="margin:4px 0 12px">Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027, pelo que caiu nas provas anteriores. Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.</p>
+      <div class="filtros" id="fil-disc" aria-label="Disciplina"></div>
+      <div class="filtros" id="fil-prova" aria-label="Prova" style="margin-top:8px"></div>
+    </div>
+    <div class="card tab-wrap"><table class="rk"><thead><tr><th>Assunto</th><th>Prioridade</th><th>Peso</th><th class="n">Caiu</th><th>Situação</th><th>Questões</th></tr></thead><tbody id="rk"></tbody></table></div>
+  </section>
+
+  <section class="vista" id="v-desempenho" hidden>
+    <div class="card">
+      <h2>Registrar simulado</h2>
+      <form class="form" id="f-s">
+        <label class="cmp" for="fs-d">Data<input id="fs-d" type="date" required></label>
+        <label class="cmp" for="fs-p">Prova usada<select id="fs-p"></select></label>
+        <label class="cmp" for="fs-cma">Clínica Médica: acertos<input id="fs-cma" type="number" min="0" max="200"></label>
+        <label class="cmp" for="fs-cmt">de<input id="fs-cmt" type="number" min="0" max="200"></label>
+        <label class="cmp" for="fs-dea">Dermatologia: acertos<input id="fs-dea" type="number" min="0" max="200"></label>
+        <label class="cmp" for="fs-det">de<input id="fs-det" type="number" min="0" max="200"></label>
+        <label class="cmp" for="fs-ina">Inglês: acertos<input id="fs-ina" type="number" min="0" max="50"></label>
+        <label class="cmp" for="fs-int">de<input id="fs-int" type="number" min="0" max="50"></label>
+        <button class="btn prim" type="submit">Guardar</button>
+        <span class="sub" id="fs-msg" role="status"></span>
+      </form>
+    </div>
+    <div class="card"><h2>Evolução nos simulados</h2><p class="sub" style="margin:2px 0 10px">Percentual de acertos em cada simulado. A linha tracejada marca 70 %, a nota mínima de UERJ e HCAP.</p><div class="multi" id="evol"></div><div id="sims"></div></div>
+    <div class="card"><h2>Acertos por assunto</h2><p class="sub" style="margin:2px 0 10px">Do pior para o melhor, só assuntos com 5 ou mais questões registradas. Abaixo de 65 % vira ponto fraco e ganha mais tempo ao refazer o plano.</p><div class="barras" id="taxas"></div></div>
+  </section>
+
+  <section class="vista" id="v-provas-antigas" hidden>
+    <div class="card"><h2>Como cada prova de 2027 se divide</h2><div class="tab-wrap"><table class="rk" id="divisao"></table></div><p class="sub" id="divisao-nota" style="margin:8px 0 0"></p></div>
+    <div class="card"><h2 id="analisadas-t">Provas analisadas</h2><div class="tab-wrap" id="analisadas"></div></div>
+    <div id="incid"></div>
+    <div class="card" id="metodo"></div>
+  </section>
+</main>
+<footer><div class="wrap">Dados das provas: editais e provas oficiais de cada instituição; cálculo em <span id="gerado"></span>. Confirme datas e horários no edital. Feito por Geraldo Brito Neto · <a href="https://github.com/GeraldoNeto" target="_blank" rel="noopener">github.com/GeraldoNeto</a> · <a href="https://residencia-dermatologia.vercel.app/" target="_blank" rel="noopener">painel de residência</a></div></footer>
+
+<dialog class="dlg" id="dlg-cod" aria-labelledby="cod-t">
+  <form id="f-cod" autocomplete="off">
+    <h2 id="cod-t" style="font-size:19px;margin-bottom:10px">O mesmo plano em todos os aparelhos</h2>
+    <p>Digite o código pessoal que você usa no painel de residência (ou invente um, com pelo menos 6 letras ou números). Com o mesmo código no celular e no computador, o andamento fica igual nos dois.</p>
+    <input id="cod-in" type="text" autocapitalize="none" spellcheck="false" maxlength="90" required aria-label="Código pessoal">
+    <p class="sub" style="margin-top:8px">Não use senha de banco nem de e-mail. Quem souber o código vê e altera o seu plano.</p>
+    <p id="cod-msg" role="status" style="font-weight:600;color:var(--accent);min-height:1.2em"></p>
+    <div class="acoes"><button class="btn prim" type="submit">Usar este código</button><button class="btn" type="button" id="cod-x">Cancelar</button></div>
+  </form>
+</dialog>
+
+<script>
+/*__PLANO_JS__*/
+</script>
+<script>
+const D = /*__DADOS__*/null;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const hojeISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+const fD = s => s.split('-').reverse().slice(0, 2).join('/');
+const SEM = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+const fDia = s => `${SEM[new Date(s + 'T12:00:00Z').getUTCDay()]}, ${fD(s)}`;
+const pct = (x, d = 0) => (100 * x).toFixed(d).replace('.', ',') + ' %';
+const H = Plano.h;
+const NOME = Object.fromEntries(D.provas.map(p => [p.inst, p.nome]));
+const ASS = Object.fromEntries(D.assuntos.map(a => [a.id, a]));
+ASS['ingles-compreensao-de-texto'] ||= {id: 'ingles-compreensao-de-texto', disciplina: 'Inglês', assunto: 'Compreensão de texto', prioridade: 'média', peso: 0};
+
+/* ---------- estado (no aparelho; e na conta do Claude ou com o código pessoal) ---------- */
+const CH = 'derma-estudo-rj';
+const novo = () => ({cfg: {horas: 35, inicio: null, folgas: []}, plano: {estudados: [], reforco: []}, status: {}, q: {}, sims: [], feito: {}, t: 0});
+let E = novo();
+try { const s = JSON.parse(localStorage.getItem(CH) || 'null'); if (s) E = Object.assign(novo(), s); } catch {}
+if (!E.cfg.inicio) E.cfg.inicio = hojeISO();
+let nuvem = null, nuvemT = null, origem = null;
+function salva() {
+  E.t = Date.now();
+  try { localStorage.setItem(CH, JSON.stringify(E)); } catch {}
+  if (nuvem) { clearTimeout(nuvemT); nuvemT = setTimeout(sobe, 1200); }
+}
+async function sobe() { try { await nuvem.set(JSON.parse(JSON.stringify(E))); rConta('ok'); } catch { rConta('erro'); } }
+function recebe(o) { if (o && (o.t || 0) > (E.t || 0)) { E = Object.assign(novo(), o); try { localStorage.setItem(CH, JSON.stringify(E)); } catch {} tudo(); return true; } return false; }
+const SB_URL = 'https://gbpnpnxgadcsfyiktovl.supabase.co', SB_KEY = 'sb_publishable_Avd9sSBXI2KZBQ5vl65fgQ_UAmORKv7';
+let codigo = null;
+async function rpc(nome, corpo) {
+  const r = await fetch(`${SB_URL}/rest/v1/rpc/${nome}`, {method: 'POST', headers: {apikey: SB_KEY, 'Content-Type': 'application/json'}, body: JSON.stringify(corpo)});
+  if (!r.ok) throw new Error('erro ' + r.status); return r.json();
+}
+const chaveCod = c => c + '#estudo-rj'; // linha separada da lista do painel, com o mesmo código
+async function entra(c) {
+  c = (c || '').trim().toLowerCase();
+  if (c.length < 6) { $('#cod-msg').textContent = 'Use pelo menos 6 letras ou números.'; return false; }
+  $('#cod-msg').textContent = 'Conectando…';
+  try {
+    const r = await rpc('ler_estado', {codigo: chaveCod(c)});
+    codigo = c; try { localStorage.setItem('derma-codigo', c); } catch {}
+    nuvem = {set: o => rpc('salvar_estado', {codigo: chaveCod(codigo), dados: o})};
+    if (!(r && r.dados && recebe(r.dados))) await sobe();
+    rConta('ok'); return true;
+  } catch { nuvem = null; $('#cod-msg').textContent = 'Não consegui conectar agora. Confira a internet e tente de novo.'; rConta('erro'); return false; }
+}
+function rConta(st) {
+  const box = $('#conta');
+  if (origem === 'claude') { box.textContent = st === 'erro' ? 'Não consegui salvar na conta agora; ficou neste aparelho.' : 'Salvo na sua conta do Claude.'; return; }
+  if (origem !== 'codigo') { box.textContent = 'Salvo neste aparelho.'; return; }
+  box.innerHTML = codigo
+    ? `<span>${st === 'erro' ? 'Sem conexão: salvo neste aparelho.' : `Plano ligado ao código <b>••••${esc(codigo.slice(-3))}</b>`}</span><button class="btn min" type="button" data-cod>Trocar</button>`
+    : `<span>Salvo neste aparelho.</span><button class="btn min prim" type="button" data-cod>Usar em outro aparelho</button>`;
+}
+(async () => {
+  if (window.claude?.use) {
+    origem = 'claude'; rConta();
+    try {
+      const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+      if (!db || !user) { origem = null; rConta(); return; }
+      const id = await user.id(); if (!id) { origem = null; rConta(); return; }
+      const ref = db.doc('data/users/' + id + '/estudo-rj');
+      const s = await Promise.race([ref.get(), new Promise((_, r) => setTimeout(() => r(new Error('tempo')), 10000))]);
+      nuvem = ref;
+      if (!(s.exists && recebe(s.data()))) await sobe();
+      rConta('ok');
+    } catch { nuvem = null; origem = null; rConta(); }
+  } else {
+    origem = 'codigo'; rConta();
+    let c = null; try { c = localStorage.getItem('derma-codigo'); } catch {}
+    if (c) entra(c);
+    document.addEventListener('visibilitychange', async () => {
+      if (!codigo || document.hidden) return;
+      try { const r = await rpc('ler_estado', {codigo: chaveCod(codigo)}); if (r && r.dados) recebe(r.dados); } catch {}
+    });
+  }
+})();
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-cod]')) { $('#cod-in').value = ''; $('#cod-msg').textContent = ''; $('#dlg-cod').showModal(); $('#cod-in').focus(); }
+});
+$('#f-cod').addEventListener('submit', async e => { e.preventDefault(); if (await entra($('#cod-in').value)) $('#dlg-cod').close(); });
+$('#cod-x').onclick = () => $('#dlg-cod').close();
+
+/* ---------- plano ---------- */
+let P = null;
+function taxa(id) { const q = E.q[id]; return q && q.f ? q.a / q.f : null; }
+function fracos() {
+  return D.assuntos.concat([ASS['ingles-compreensao-de-texto']]).filter(a => { const q = E.q[a.id]; return q && q.f >= 10 && q.a / q.f < 0.65; }).map(a => a.id);
+}
+function calcula() {
+  P = Plano.monta({assuntos: D.assuntos, provas: D.provas, inicio: E.cfg.inicio, horasSemana: E.cfg.horas, folgas: E.cfg.folgas,
+    estudados: E.plano.estudados, reforco: E.plano.reforco, anteriores: D.anteriores});
+}
+const chaveB = (d, b) => `${d}|${b.tipo}|${b.assunto || b.titulo}`;
+const ROT_T = {teoria: 'Teoria', questoes: 'Questões', revisao: 'Revisão', simulado: 'Simulado', correcao: 'Correção', ingles: 'Inglês', margem: 'Margem', prova: 'Prova'};
+const ROT_D = {estudo: 'Dia de estudo', simulado: 'Simulado', 'simulado-semanal': 'Simulado da semana', vespera: 'Véspera de prova', 'revisao-geral': 'Revisão geral', prova: 'Dia de prova', folga: 'Folga'};
+
+function rProvas() {
+  const h = hojeISO(); const prox = D.provas.find(p => p.data >= h);
+  $('#provas').innerHTML = D.provas.map(p => {
+    const n = Plano.entre(h, p.data);
+    return `<div class="prova ${p === prox ? 'prox' : ''} ${n < 0 ? 'passou' : ''}"><b>${esc(p.nome)}</b><span class="d">${fD(p.data)} · ${n < 0 ? 'já foi' : n === 0 ? 'hoje' : n === 1 ? 'amanhã' : `faltam ${n} dias`}</span></div>`;
+  }).join('');
+}
+function listaBlocos(d, ed) {
+  if (!d) return '<p class="vazio">Fora do período do plano.</p>';
+  if (!d.blocos.length) return `<p class="vazio">${d.tipo === 'folga' ? 'Folga marcada. Descanse.' : 'Sem estudo marcado.'}</p>`;
+  return `<ul class="blocos">${d.blocos.map(b => { const k = chaveB(d.data, b), f = !!E.feito[k];
+    return `<li class="bloco k-${b.tipo} ${f ? 'feito' : ''}">${ed && b.tipo !== 'prova' ? `<input type="checkbox" data-feito="${esc(k)}" ${f ? 'checked' : ''} aria-label="Feito: ${esc(b.titulo)}">` : '<span></span>'}<span class="t">${b.min ? H(b.min) : ''}</span><span class="x"><span class="tipo">${ROT_T[b.tipo] || b.tipo}</span>${esc(b.titulo)}</span></li>`; }).join('')}</ul>`;
+}
+function rHoje() {
+  const h = hojeISO(), d = P.dias.find(x => x.data === h), am = P.dias.find(x => x.data === Plano.soma(h, 1));
+  const feitos = d ? d.blocos.filter(b => E.feito[chaveB(d.data, b)]).reduce((t, b) => t + b.min, 0) : 0;
+  $('#hoje-card').innerHTML = `<div class="dia-cab"><h2>Hoje, ${fDia(h)}</h2><span class="sub">${d ? `${ROT_D[d.tipo]}${d.min ? ` · ${H(feitos)} de ${H(d.min)} feitos` : ''}` : ''}</span></div>${listaBlocos(d, true)}
+    ${d && d.blocos.length ? '<p class="sub" style="margin:10px 0 0">Marque cada bloco ao terminar. Depois de estudar um assunto, mude a situação dele em Prioridades.</p>' : ''}`;
+  $('#amanha-card').innerHTML = `<div class="dia-cab"><h2>Amanhã, ${fDia(Plano.soma(h, 1))}</h2><span class="sub">${am ? ROT_D[am.tipo] : ''}</span></div>${listaBlocos(am, false)}`;
+  // progresso por disciplina: assunto estudado vale 1, em estudo vale 0,5, ponderado pelas horas do plano
+  const disc = ['Clínica Médica', 'Dermatologia'];
+  $('#prog-disc').innerHTML = disc.map(dd => {
+    const l = D.assuntos.filter(a => a.disciplina === dd); const tot = l.reduce((t, a) => t + Math.max(1, P.alocado[a.id] || 60), 0);
+    const ok = l.reduce((t, a) => t + Math.max(1, P.alocado[a.id] || 60) * ((E.status[a.id] || 0) >= 2 ? 1 : (E.status[a.id] || 0) === 1 ? 0.5 : 0), 0);
+    const v = tot ? ok / tot : 0;
+    return `<div class="barra" title="${esc(dd)}: ${pct(v)}"><span class="r">${esc(dd)}</span><span class="trilho"><span class="ench" style="width:${(v * 100).toFixed(1)}%"></span></span><span class="v">${pct(v)}</span></div>`;
+  }).join('');
+  const nEst = D.assuntos.filter(a => (E.status[a.id] || 0) >= 2).length, nQ = Object.values(E.q).reduce((t, q) => t + q.f, 0), nA = Object.values(E.q).reduce((t, q) => t + q.a, 0);
+  $('#prog-txt').textContent = `${nEst} de ${D.assuntos.length} assuntos estudados · ${nQ} questões registradas${nQ ? `, ${pct(nA / nQ)} de acertos` : ''}.`;
+  const fr = fracos();
+  $('#fracos').innerHTML = fr.length
+    ? `<ul style="margin:0;padding-left:18px">${fr.map(id => `<li><b>${esc(ASS[id].assunto)}</b> <span class="sub">${esc(ASS[id].disciplina)} · ${pct(taxa(id))} de ${E.q[id].f} questões</span></li>`).join('')}</ul>
+       ${fr.some(id => !E.plano.reforco.includes(id)) ? '<p class="sub" style="margin:8px 0 0">Em Cronograma, “Refazer a partir de hoje” dá mais tempo a eles.</p>' : ''}`
+    : '<p class="vazio">Nenhum ainda. Registre as questões que fizer (acima ou em Prioridades): assunto com 10 ou mais questões e menos de 65 % de acertos aparece aqui.</p>';
+}
+function rCronograma() {
+  $('#cfg-h').value = E.cfg.horas;
+  const h = hojeISO(), sem = Plano.semanas(P, D.assuntos);
+  $('#cfg-msg').textContent = P.naoCoube && P.naoCoube.length ? `Com ${E.cfg.horas} h por semana, ${P.naoCoube.length} assunto${P.naoCoube.length > 1 ? 's' : ''} não cabe${P.naoCoube.length > 1 ? 'm' : ''} antes da última prova. Aumente as horas ou tire folgas.` : $('#cfg-msg').textContent;
+  $('#semanas').innerHTML = sem.map((s, i) => {
+    const dias = P.dias.slice(i * 7, i * 7 + 7);
+    const aberta = h >= s.de && h <= s.ate;
+    return `<details class="sem" ${aberta ? 'open' : ''}><summary><b>${fD(s.de)} a ${fD(s.ate)}</b><span class="sub">${H(s.min)} · Clínica ${H(s.porDisc['Clínica Médica'] || 0)} · Derma ${H(s.porDisc['Dermatologia'] || 0)}${s.provas.length ? ` · provas: ${esc(s.provas.join(', '))}` : ''}</span></summary>
+      <div class="sem-dias">${dias.map(d => `<div class="sem-dia ${d.data === h ? 'hoje' : ''}"><h4>${fDia(d.data)}${d.data === h ? ' (hoje)' : ''} <span class="pill ${d.tipo === 'prova' || d.tipo.startsWith('simulado') ? 'p-alta' : d.tipo === 'folga' ? 'p-baixa' : 'p-media'}">${ROT_D[d.tipo]}${d.min ? ' · ' + H(d.min) : ''}</span>
+        ${d.tipo !== 'prova' ? `<button class="btn min" type="button" data-folga="${d.data}" aria-pressed="${E.cfg.folgas.includes(d.data)}">${E.cfg.folgas.includes(d.data) ? 'Desfazer folga' : 'Folga'}</button>` : ''}</h4>
+        ${d.blocos.length ? `<ul>${d.blocos.map(b => `<li class="${E.feito[chaveB(d.data, b)] ? 'feito' : ''}">${b.min ? `<b class="num">${H(b.min)}</b> ` : ''}${esc(b.titulo)}</li>`).join('')}</ul>` : '<p class="vazio" style="padding:0">Descanso.</p>'}</div>`).join('')}</div></details>`;
+  }).join('') || '<div class="card vazio">As provas já passaram.</div>';
+}
+let fDisc = '', fProva = '';
+const SIT = ['Não comecei', 'Estudando', 'Estudado', 'Revisado'];
+function rPrioridades() {
+  const discs = [...new Set(D.assuntos.map(a => a.disciplina))];
+  $('#fil-disc').innerHTML = ['', ...discs].map(d => `<button class="chip" type="button" data-fd="${esc(d)}" aria-pressed="${fDisc === d}">${esc(d || 'Todas as disciplinas')}</button>`).join('');
+  $('#fil-prova').innerHTML = ['', ...D.provas.filter(p => p.pontos).map(p => p.inst)].map(i => `<button class="chip" type="button" data-fp="${esc(i)}" aria-pressed="${fProva === i}">${esc(i ? 'Para ' + NOME[i] : 'Todas as provas')}</button>`).join('');
+  const fr = new Set(fracos());
+  const peso = a => fProva ? (a.porProva[fProva] || 0) : a.peso;
+  const l = D.assuntos.filter(a => !fDisc || a.disciplina === fDisc).filter(a => !fProva || peso(a) > 0).sort((a, b) => peso(b) - peso(a));
+  const max = Math.max(...l.map(peso), 0.0001);
+  const nAnos = D.anos_analisados.length;
+  $('#rk').innerHTML = l.map(a => {
+    const t = taxa(a.id), q = E.q[a.id] || {f: 0, a: 0};
+    const priP = fProva ? (peso(a) >= 0.04 ? 'alta' : peso(a) >= 0.015 ? 'média' : 'baixa') : a.prioridade;
+    return `<tr><td><b>${esc(a.assunto)}</b> <span class="sub">${esc(a.disciplina)}</span>${a.subs && a.subs.length ? `<div class="det">Mais cobrado: ${a.subs.slice(0, 4).map(([s, n]) => `${esc(s)} (${n})`).join('; ')}</div>` : ''}</td>
+      <td data-r="Prioridade"><span class="pill p-${priP === 'média' ? 'media' : priP}">${priP}</span>${fr.has(a.id) ? ' <span class="pill p-fraco">reforçar</span>' : ''}</td>
+      <td data-r="Peso"><span class="peso"><span class="tr" title="${pct(peso(a), 1)} da nota"><i style="width:${(peso(a) / max * 100).toFixed(1)}%"></i></span><span class="num">${pct(peso(a), 1)}</span></span></td>
+      <td class="n" data-r="Caiu">${a.n} ${a.n === 1 ? 'questão' : 'questões'}${nAnos ? `<div class="det">${a.anos} de ${nAnos} anos${a.tendencia === 'subindo' ? ' · subindo' : ''}</div>` : ''}</td>
+      <td data-r="Situação"><select data-st="${a.id}" aria-label="Situação de ${esc(a.assunto)}">${SIT.map((s, i) => `<option value="${i}" ${(E.status[a.id] || 0) === i ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+      <td data-r="Questões"><span class="q"><input type="number" min="0" data-qa="${a.id}" value="${q.a}" aria-label="Acertos em ${esc(a.assunto)}"> de <input type="number" min="0" data-qf="${a.id}" value="${q.f}" aria-label="Questões feitas em ${esc(a.assunto)}"></span>${t != null ? `<div class="det">${pct(t)} de acertos</div>` : ''}</td></tr>`;
+  }).join('') || '<tr><td colspan="6" class="vazio">Nenhum assunto com peso para essa prova.</td></tr>';
+}
+function serie(svgW, pts, titulo, chave) {
+  // pts: [{x: data, y: fração}]; eixo y fixo de 0 a 100 %
+  const W = svgW, Hh = 150, m = {l: 34, r: 14, t: 12, b: 24}, iw = W - m.l - m.r, ih = Hh - m.t - m.b;
+  if (!pts.length) return `<div class="mini"><h3>${titulo}</h3><p class="vazio">Sem simulado com ${titulo.toLowerCase()} ainda.</p></div>`;
+  const xs = pts.map((_, i) => m.l + (pts.length === 1 ? iw / 2 : i * iw / (pts.length - 1)));
+  const y = v => m.t + ih * (1 - v);
+  const grid = [0, 0.5, 1].map(v => `<line class="grade-l" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text class="eixo" x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v * 100}%</text>`).join('');
+  const ult = pts.length - 1;
+  return `<div class="mini"><h3>${titulo}</h3><svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="${titulo}: ${pts.map(p => `${fD(p.x)} ${pct(p.y)}`).join(', ')}">${grid}
+    <line class="ref" x1="${m.l}" x2="${W - m.r}" y1="${y(0.7)}" y2="${y(0.7)}"/>
+    ${pts.length > 1 ? `<polyline class="linha" points="${pts.map((p, i) => `${xs[i].toFixed(1)},${y(p.y).toFixed(1)}`).join(' ')}"/>` : ''}
+    ${pts.map((p, i) => `<g><circle cx="${xs[i].toFixed(1)}" cy="${y(p.y).toFixed(1)}" r="12" fill="transparent"><title>${fD(p.x)}: ${pct(p.y)}</title></circle><circle class="pt" cx="${xs[i].toFixed(1)}" cy="${y(p.y).toFixed(1)}" r="${i === ult ? 5 : 4}" pointer-events="none"/></g>`).join('')}
+    <text class="rot" x="${Math.min(xs[ult] + 0, W - m.r)}" y="${Math.max(12, y(pts[ult].y) - 10)}" text-anchor="${pts.length === 1 ? 'middle' : 'end'}">${pct(pts[ult].y)}</text>
+    <text class="eixo" x="${m.l}" y="${Hh - 6}">${fD(pts[0].x)}</text>${pts.length > 1 ? `<text class="eixo" x="${W - m.r}" y="${Hh - 6}" text-anchor="end">${fD(pts[ult].x)}</text>` : ''}</svg></div>`;
+}
+function rDesempenho() {
+  const sims = [...E.sims].sort((a, b) => a.data.localeCompare(b.data));
+  const fr = (s, k) => s[k] && s[k][1] ? s[k][0] / s[k][1] : null;
+  const tot = s => { const a = ['cm', 'de', 'in'].reduce((t, k) => t + (s[k] ? s[k][0] : 0), 0), b = ['cm', 'de', 'in'].reduce((t, k) => t + (s[k] ? s[k][1] : 0), 0); return b ? a / b : null; };
+  const W = 300;
+  $('#evol').innerHTML = [
+    serie(W, sims.filter(s => tot(s) != null).map(s => ({x: s.data, y: tot(s)})), 'Total'),
+    serie(W, sims.filter(s => fr(s, 'cm') != null).map(s => ({x: s.data, y: fr(s, 'cm')})), 'Clínica Médica'),
+    serie(W, sims.filter(s => fr(s, 'de') != null).map(s => ({x: s.data, y: fr(s, 'de')})), 'Dermatologia'),
+  ].join('');
+  $('#sims').innerHTML = sims.length ? `<div class="tab-wrap" style="margin-top:12px"><table class="rk"><thead><tr><th>Data</th><th>Prova</th><th class="n">Clínica</th><th class="n">Derma</th><th class="n">Inglês</th><th class="n">Total</th><th></th></tr></thead><tbody>${sims.map((s) => `<tr><td data-r="Data">${fD(s.data)}</td><td data-r="Prova">${esc(s.prova)}</td>${['cm', 'de', 'in'].map(k => `<td class="n" data-r="${k === 'cm' ? 'Clínica' : k === 'de' ? 'Derma' : 'Inglês'}">${s[k] && s[k][1] ? `${s[k][0]}/${s[k][1]}` : '—'}</td>`).join('')}<td class="n" data-r="Total">${tot(s) != null ? pct(tot(s)) : '—'}</td><td><button class="btn min" type="button" data-apaga-sim="${E.sims.indexOf(s)}">Apagar</button></td></tr>`).join('')}</tbody></table></div>` : '';
+  const l = Object.keys(E.q).filter(id => ASS[id] && E.q[id].f >= 5).map(id => ({a: ASS[id], t: taxa(id), f: E.q[id].f})).sort((a, b) => a.t - b.t);
+  $('#taxas').innerHTML = l.length ? l.map(x => { const k = x.t < 0.65 ? 'crit' : x.t < 0.75 ? 'warn' : 'ok', rot = k === 'crit' ? 'fraco' : k === 'warn' ? 'atenção' : 'bom';
+    return `<div class="barra" title="${esc(x.a.assunto)}: ${pct(x.t)} de ${x.f} questões (${rot})"><span class="r">${esc(x.a.assunto)} <span class="sub">· ${rot}</span></span><span class="trilho"><span class="ench k-${k}" style="width:${(x.t * 100).toFixed(1)}%"></span><span class="marca" style="left:65%" aria-hidden="true"></span></span><span class="v">${pct(x.t)}</span></div>`; }).join('')
+    : '<p class="vazio">Ainda não há assunto com 5 questões registradas. Registre em Hoje ou em Prioridades.</p>';
+  $('#fs-p').innerHTML = D.provas.map(p => `<optgroup label="${esc(p.nome)}">${D.anteriores.filter(a => a.inst === p.inst).map(a => `<option>${esc(p.nome)} ${a.ano}</option>`).join('')}<option>Formato ${esc(p.nome)}</option></optgroup>`).join('') + '<option>Outro simulado</option>';
+  if (!$('#fs-d').value) $('#fs-d').value = hojeISO();
+}
+function rAntigas() {
+  const ds = ['Clínica Médica', 'Dermatologia', 'Inglês'];
+  $('#divisao').innerHTML = `<thead><tr><th>Prova</th><th>Data</th><th class="n">Questões</th>${ds.map(d => `<th class="n">${d}</th>`).join('')}</tr></thead><tbody>${D.provas.map(p => { const t = p.pontos ? Object.values(p.pontos).reduce((s, v) => s + v, 0) : 0;
+    return `<tr><td><b>${esc(p.nome)}</b>${p.extra ? `<div class="det">${esc(p.extra)}</div>` : ''}</td><td data-r="Data">${fD(p.data)}, ${esc(p.horario)}</td><td class="n" data-r="Questões">${p.questoes}</td>${ds.map(d => `<td class="n" data-r="${d}">${p.pontos && p.pontos[d] ? pct(p.pontos[d] / t) : '—'}</td>`).join('')}</tr>`; }).join('')}</tbody>`;
+  $('#divisao-nota').textContent = 'Percentual dos pontos da prova objetiva. ' + D.provas.filter(p => p.divisao && p.divisao !== 'edital 2027').map(p => `${p.nome}: ${p.divisao}.`).join(' ');
+  if (!D.anteriores.length && D.coleta) {
+    $('#analisadas-t').textContent = 'Provas antigas: nenhuma instituição publica';
+    $('#analisadas').innerHTML = `<p style="margin:0 0 10px;max-width:70ch">Nenhuma das cinco instituições publica o caderno de questões, então não dá para contar quais assuntos mais caíram. A prioridade usa só o oficial: quanto cada disciplina vale em cada prova e os temas de cada edital. Se você conseguir provas antigas com quem já fez, elas entram no cálculo.</p>
+      <table class="rk"><thead><tr><th>Instituição</th><th>O que existe</th><th>Por quê</th><th>Onde pedir</th></tr></thead><tbody>${D.provas.map(p => { const c = D.coleta[p.inst]; return c ? `<tr><td><b>${esc(p.nome)}</b><div class="det">procurado: ${esc(c.periodo)}</div></td><td data-r="O que existe">${esc(c.achou)}</td><td data-r="Por quê">${esc(c.por_que)}</td><td data-r="Onde pedir">${c.contato ? esc(c.contato) : '—'}${c.fonte ? `<div class="det"><a href="${esc(c.fonte)}" target="_blank" rel="noopener">página oficial</a></div>` : ''}</td></tr>` : ''; }).join('')}</tbody></table>`;
+  } else
+  $('#analisadas').innerHTML = D.anteriores.length ? `<table class="rk"><thead><tr><th>Instituição</th><th class="n">Ano</th><th class="n">Questões</th><th>Gabarito</th><th>Fonte</th></tr></thead><tbody>${D.anteriores.map(a => `<tr><td>${esc(NOME[a.inst] || a.inst)}</td><td class="n" data-r="Ano">${a.ano}</td><td class="n" data-r="Questões">${a.validas}${a.anuladas ? ` <span class="sub">(+${a.anuladas} anulada${a.anuladas > 1 ? 's' : ''})</span>` : ''}</td><td data-r="Gabarito">${a.gabarito ? 'sim' : 'sem gabarito'}</td><td data-r="Fonte">${a.fonte_prova ? `<a href="${esc(a.fonte_prova)}" target="_blank" rel="noopener">${a.selo === 'secundaria' ? 'cópia não oficial' : 'prova oficial'}</a>` : '—'}${a.selo === 'secundaria' ? `<div class="det">${a.onde_achou ? esc(a.onde_achou) + ' · ' : ''}${a.parcial ? 'questões soltas · ' : ''}${esc(a.autenticidade || 'autenticidade não conferida')}</div>` : ''}</td></tr>`).join('')}</tbody></table>`
+    + (D.provas.filter(p => !D.anteriores.some(a => a.inst === p.inst)).length ? `<p class="sub" style="margin:8px 0 0">Sem prova anterior encontrada: ${esc(D.provas.filter(p => !D.anteriores.some(a => a.inst === p.inst)).map(p => p.nome).join(', '))}. Nelas vale a média das outras instituições.</p>` : '')
+    : '<p class="vazio">Nenhuma prova anterior encontrada ainda.</p>';
+  const tot = d => D.assuntos.filter(a => a.disciplina === d).reduce((t, a) => t + a.n, 0);
+  $('#incid').innerHTML = ds.filter(d => tot(d)).map(d => { const l = D.assuntos.filter(a => a.disciplina === d).sort((a, b) => b.n - a.n), T = tot(d), mx = Math.max(...l.map(a => a.n));
+    return `<div class="card" style="margin-bottom:16px"><h2>${d}: o que mais caiu</h2><p class="sub" style="margin:2px 0 12px">${T} questões nas provas analisadas. Percentual dentro da disciplina.</p><div class="barras">${l.map(a => `<div class="barra" title="${esc(a.assunto)}: ${a.n} questões, ${pct(a.n / T, 1)}; caiu em ${a.anos} de ${D.anos_analisados.length} anos"><span class="r">${esc(a.assunto)}</span><span class="trilho"><span class="ench" style="width:${(a.n / mx * 100).toFixed(1)}%"></span></span><span class="v">${a.n ? pct(a.n / T) : '0'}</span></div>`).join('')}</div>
+      ${l.some(a => !a.n) ? `<p class="sub" style="margin:10px 0 0">Não caíram nas provas analisadas, mas fazem parte do conteúdo e estão no plano: ${esc(l.filter(a => !a.n).map(a => a.assunto).join(', '))}.</p>` : ''}</div>`; }).join('');
+  $('#metodo').innerHTML = !D.anteriores.length ? `<h2>Como a prioridade é calculada</h2><ul style="margin:6px 0 0;padding-left:18px;font-size:14.5px">
+    <li>O peso de um assunto numa prova é a parte dos pontos da disciplina (pelo edital 2027) dividida pelos temas que o edital dessa prova lista na disciplina. O peso final é a média entre as provas.</li>
+    <li>Por isso a Clínica Médica fica no topo: vale 70 % na UERJ, 67 % no Azulay e 86 % na HCE. A HCAP fica fora da conta porque o edital não diz quantas questões há de cada área.</li>
+    <li>Os assuntos que somam a primeira metade do peso são prioridade alta; até 85 %, média; o resto, baixa. Baixa continua no plano, com menos tempo.</li>
+    <li>Dentro da mesma disciplina os assuntos ficam empatados. Quem desempata é o seu desempenho: assunto com menos de 65 % de acertos vira ponto fraco e ganha mais tempo quando você refaz o plano.</li></ul>`
+  : `<h2>Como a prioridade é calculada</h2><ul style="margin:6px 0 0;padding-left:18px;font-size:14.5px">
+    <li>Cada questão das provas anteriores foi classificada por disciplina, assunto e subassunto, na mesma tabela para todas as instituições. Anuladas ficam fora.</li>
+    <li>O peso de um assunto é a média, entre as provas de 2027, da parte da nota que ele deve valer: a parte da prova na disciplina vezes a frequência do assunto nas provas anteriores daquela instituição.</li>
+    <li>Assunto que caiu em mais anos ganha um pouco mais; o que subiu nos dois últimos anos, também.</li>
+    <li>Os assuntos que somam a primeira metade do peso são prioridade alta; até 85 %, média; o resto, baixa. Prioridade baixa continua no plano com tempo mínimo: o que caiu pouco também pode cair.</li></ul>
+    ${D.avisos && D.avisos.length ? `<p class="aviso" style="margin-top:12px">${D.avisos.map(esc).join('<br>')}</p>` : ''}`;
+  $('#gerado').textContent = fD(D.gerado_em) + '/' + D.gerado_em.slice(0, 4);
+}
+
+/* ---------- interações ---------- */
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.feito) { if (t.checked) E.feito[t.dataset.feito] = 1; else delete E.feito[t.dataset.feito]; salva(); rHoje(); }
+  else if (t.dataset.st) { E.status[t.dataset.st] = +t.value; salva(); rHoje(); }
+  else if (t.dataset.qa || t.dataset.qf) {
+    const id = t.dataset.qa || t.dataset.qf, q = E.q[id] || {f: 0, a: 0};
+    if (t.dataset.qa) q.a = Math.max(0, +t.value || 0); else q.f = Math.max(0, +t.value || 0);
+    q.a = Math.min(q.a, q.f); E.q[id] = q; salva(); rPrioridades(); rHoje();
+  } else if (t.id === 'cfg-h') { E.cfg.horas = Math.min(70, Math.max(5, +t.value || 35)); salva(); calcula(); rCronograma(); rHoje(); $('#cfg-msg').textContent = 'Plano refeito com ' + E.cfg.horas + ' h por semana.'; }
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.folga) { const d = b.dataset.folga, i = E.cfg.folgas.indexOf(d); if (i >= 0) E.cfg.folgas.splice(i, 1); else E.cfg.folgas.push(d); salva(); calcula(); rCronograma(); rHoje(); }
+  else if (b.dataset.fd != null) { fDisc = b.dataset.fd; rPrioridades(); }
+  else if (b.dataset.fp != null) { fProva = b.dataset.fp; rPrioridades(); }
+  else if (b.dataset.apagaSim != null) { E.sims.splice(+b.dataset.apagaSim, 1); salva(); rDesempenho(); }
+  else if (b.id === 'refaz') {
+    E.cfg.inicio = hojeISO(); E.plano.estudados = D.assuntos.filter(a => (E.status[a.id] || 0) >= 2).map(a => a.id); E.plano.reforco = fracos();
+    salva(); calcula(); rCronograma(); rHoje();
+    $('#cfg-msg').textContent = `Plano refeito a partir de hoje: ${E.plano.estudados.length} assunto${E.plano.estudados.length === 1 ? '' : 's'} já estudado${E.plano.estudados.length === 1 ? '' : 's'} fora da primeira passada, ${E.plano.reforco.length} ponto${E.plano.reforco.length === 1 ? '' : 's'} fraco${E.plano.reforco.length === 1 ? '' : 's'} com mais tempo.`;
+  }
+});
+$('#f-q').addEventListener('submit', e => {
+  e.preventDefault(); const id = $('#fq-a').value, f = +$('#fq-f').value, a = +$('#fq-c').value;
+  if (!(f > 0) || a < 0 || a > f) { $('#fq-msg').textContent = 'Os acertos precisam estar entre 0 e o número de questões.'; return; }
+  const q = E.q[id] || {f: 0, a: 0}; q.f += f; q.a += a; E.q[id] = q; salva();
+  $('#fq-msg').textContent = `Somado: ${ASS[id].assunto} agora tem ${q.a} de ${q.f} (${pct(q.a / q.f)}).`; $('#fq-f').value = ''; $('#fq-c').value = ''; rHoje(); rPrioridades();
+});
+$('#f-s').addEventListener('submit', e => {
+  e.preventDefault(); const par = k => { const a = $('#fs-' + k + 'a').value, t = $('#fs-' + k + 't').value; return t !== '' && +t > 0 ? [Math.min(+a || 0, +t), +t] : null; };
+  const s = {data: $('#fs-d').value, prova: $('#fs-p').value, cm: par('cm'), de: par('de'), in: par('in')};
+  if (!s.cm && !s.de && !s.in) { $('#fs-msg').textContent = 'Preencha os acertos e o total de pelo menos uma disciplina.'; return; }
+  E.sims.push(s); salva(); $('#fs-msg').textContent = 'Simulado guardado.'; ['cma', 'cmt', 'dea', 'det', 'ina', 'int'].forEach(k => $('#fs-' + k).value = ''); rDesempenho();
+});
+
+/* ---------- navegação ---------- */
+const VISTAS = ['hoje', 'cronograma', 'prioridades', 'desempenho', 'provas-antigas'];
+function mostra() {
+  const v = VISTAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'hoje';
+  VISTAS.forEach(x => $('#v-' + x).hidden = x !== v);
+  $$('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + v ? 'page' : 'false'));
+}
+window.addEventListener('hashchange', () => { mostra(); scrollTo(0, 0); });
+function tudo() {
+  calcula(); rProvas(); rHoje(); rCronograma(); rPrioridades(); rDesempenho(); rAntigas();
+  $('#fq-a').innerHTML = ['Clínica Médica', 'Dermatologia', 'Inglês'].map(d => `<optgroup label="${d}">${Object.values(ASS).filter(a => a.disciplina === d).map(a => `<option value="${a.id}">${esc(a.assunto)}</option>`).join('')}</optgroup>`).join('');
+}
+tudo(); mostra();
+</script>

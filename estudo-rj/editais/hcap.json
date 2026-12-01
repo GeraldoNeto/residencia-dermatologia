@@ -1,0 +1,171 @@
+{
+  "inst": "hcap",
+  "nome": "Pós-graduação lato sensu em Dermatologia do Instituto Superior de Ciências da Saúde Carlos Chagas (ICC), curso no Hospital Central Aristarcho Pessoa (HCAP/CBMERJ), coordenação Profa. Mara Mazzillo",
+  "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf",
+  "pagina_do_curso": "https://www.carloschagas.org.br/cursos/dermatologia-2/",
+  "ano_edital": 2026,
+  "edital": "Edital nº 49/2026, de 22/09/2026 (processo seletivo 2027/1), Anexo I",
+  "disciplinas": [
+    {
+      "nome": "Dermatologia",
+      "temas": [
+        "Estrutura e fisiologia da pele",
+        "Lesões elementares da pele",
+        "Discromias",
+        "Dermatoses eritemato-escamosas",
+        "Eczemas",
+        "Buloses",
+        "Dermatoses papulosas",
+        "Hipodermites",
+        "Púrpuras e vasculites",
+        "Pruridos, prurigos, urticária",
+        "Doenças granulomatosas",
+        "Dermatoviroses",
+        "Dermatoses de origem bacterianas",
+        "Dermatoses de origem fúngicas",
+        "Dermatoses causadas por protozoários",
+        "Dermatozoonoses",
+        "Doenças Sexualmente Transmissíveis",
+        "Hanseníase",
+        "Oncologia dermatológica",
+        "Dermatoses auto-imunes",
+        "Farmacodermias",
+        "Genodermatoses",
+        "Doenças metabólicas",
+        "Acne e doenças afins",
+        "Noções básicas de imunologia cutânea"
+      ],
+      "bibliografia": [
+        "Azulay RD, Azulay DR. Dermatologia. 7ª ed. Rio de Janeiro: Guanabara Koogan; 2017.",
+        "Belda Júnior W, Di Chiacchio N, Criado PR. Tratado de Dermatologia. 3ª ed. São Paulo: Atheneu; 2018.",
+        "Bolognia JL, Jorizzo JL, Schaffer JV. Dermatology. 4ª ed. Philadelphia: Elsevier Saunders; 2018.",
+        "Elder DE, Elenitsas R, Johnson Jr BL, Murphy GF, Xu X (eds.). Lever's Histopathology of the Skin. 11ª ed. Philadelphia: Lippincott Williams & Wilkins; 2015.",
+        "Gadelha AR, Costa IMC. Cirurgia Dermatológica em Consultório. 3ª ed. São Paulo: Atheneu; 2016.",
+        "Rivitti EA. Dermatologia. 4ª ed. São Paulo: Artes Médicas; 2018."
+      ]
+    },
+    {
+      "nome": "Clínica Médica",
+      "temas": [
+        "Cardiologia",
+        "Gastroenterologia",
+        "Pneumologia",
+        "Endocrinologia",
+        "Hematologia",
+        "Nefrologia",
+        "Neurologia",
+        "Reumatologia",
+        "Farmacologia Clínica",
+        "DIP (Infectologia)"
+      ],
+      "bibliografia": [
+        "Harrison. Medicina Interna de Harrison. 20ª ed. McGraw Hill/Artmed; 2019."
+      ],
+      "observacao": "No edital estes itens aparecem sob o título 'Outros' (desde 2023) junto com Pediatria, Clínica Cirúrgica e Ginecologia e Obstetrícia; no edital de 2022 o título era 'Clínica Médica' e só trazia estes 10 itens."
+    },
+    {
+      "nome": "Pediatria",
+      "temas": ["Pediatria"],
+      "bibliografia": [
+        "Behrman RE, Jenson HB, Kliegman R. Nelson – Tratado de Pediatria. 20ª ed. Elsevier; 2017."
+      ],
+      "observacao": "Tema listado no conteúdo programático a partir do processo de 2023; a bibliografia já constava em 2022."
+    },
+    {
+      "nome": "Clínica Cirúrgica",
+      "temas": ["Clínica Cirúrgica"],
+      "bibliografia": [
+        "Townsend, Beauchamp, Evers, Mattox. Sabiston – Tratado de Cirurgia. 20ª ed., vol. I e II. Saunders Elsevier; 2019.",
+        "American College of Surgeons. ATLS. 10ª ed.; 2018.",
+        "Moore E, Feliciano D, Mattox K. Trauma. 8ª ed. McGraw-Hill Education; 2017."
+      ],
+      "observacao": "Tema listado no conteúdo programático a partir do processo de 2023; a bibliografia já constava em 2022."
+    },
+    {
+      "nome": "Ginecologia e Obstetrícia",
+      "temas": ["Ginecologia e Obstetrícia"],
+      "bibliografia": [
+        "Zugaib M. Zugaib Obstetrícia. 4ª ed. Manole; 2019.",
+        "Berek JS. Tratado de Ginecologia. 15ª ed. Guanabara Koogan; 2016.",
+        "Lenig CAS. Síntese Ginecológica; 2010."
+      ],
+      "observacao": "Tema listado no conteúdo programático a partir do processo de 2023; a bibliografia já constava em 2022."
+    },
+    {
+      "nome": "Saúde Coletiva",
+      "temas": [],
+      "bibliografia": [
+        "Rouquayrol MZ. Epidemiologia & Saúde. 8ª ed. Guanabara Koogan; 2017.",
+        "Giovanella L. Políticas e Sistema de Saúde no Brasil. 2ª ed. Fiocruz; 2008.",
+        "Gusso G, Lopes JMC. Tratado de Medicina de Família e Comunidade. 2ª ed. Artmed; 2018."
+      ],
+      "observacao": "Aparece só na bibliografia recomendada, sem tema correspondente no conteúdo programático."
+    }
+  ],
+  "formato_por_ano": [
+    {
+      "ano": 2022, "ingresso": 2022, "edital": "Edital nº 04, de 03/11/2021",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/Edital-2022-DERMATOLOGIA-Mara-HCAP-.pdf",
+      "data_prova": "2022-01-24",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (13h às 15h30)",
+      "observacao": "55 questões de múltipla escolha, sem divisão por área no edital. Prova com peso 1, eliminatória (mínimo 5,0); análise curricular com peso 1; nota final = média simples. Sem recursos. 1 vaga para brasileiro + 1 para estrangeiro. Conteúdo: Dermatologia (25 itens) + 'Clínica Médica' (10 itens)."
+    },
+    {
+      "ano": 2023, "ingresso": 2023, "edital": "Edital nº 29/2022, de 17/11/2022, e Edital nº 38/2022, de 06/12/2022 (retificação)",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-38-2022-DERMATOLOGIA-PROFa-MARA-RETIFICACAO-01.pdf",
+      "data_prova": "2023-01-09",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (13h às 15h30)",
+      "observacao": "Seleção 2023-1. Prova com peso 2, eliminatória (mínimo 7,0); análise curricular com peso 1; nota final = soma ponderada / 3. 1 vaga para brasileiro + 1 para estrangeiro. Conteúdo passa a 'Outros' (13 itens: inclui Pediatria, Clínica Cirúrgica e Ginecologia e Obstetrícia)."
+    },
+    {
+      "ano": 2023, "ingresso": 2023, "edital": "Edital nº 12, de 03/03/2023",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-2023-2-12-2023-DERMATOLOGIA-PROFa-MARA.pdf",
+      "data_prova": "2023-03-09",
+      "questoes": 55, "por_disciplina": null, "duracao": "não informada (início às 8h)",
+      "observacao": "Seleção 2023-2 (nova chamada para o 1º semestre de 2023). Prova com peso 2; análise curricular e entrevista com peso 1 cada; nota final / 4; aprovação com 7,0. 1 vaga."
+    },
+    {
+      "ano": 2024, "ingresso": 2024, "edital": "Edital nº 35, de 06/11/2023",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-35-2023-DERMATOLOGIA-I-MARA-1.pdf",
+      "data_prova": "2024-02-05",
+      "questoes": 55, "por_disciplina": null, "duracao": "até 2h (início às 8h)",
+      "observacao": "Prova com peso 2; análise curricular e entrevista com peso 1 cada; nota final / 4; aprovação com média ≥ 7,0. 1 vaga (brasileiros)."
+    },
+    {
+      "ano": 2025, "ingresso": 2025, "edital": "Edital nº 85, de 12/11/2024",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-85-2025-DERMATOLOGIA-MARA.pdf",
+      "data_prova": "2025-01-27",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (8h às 10h30)",
+      "observacao": "Seleção 2025, edital 1. Mesmos pesos de 2024. 1 vaga."
+    },
+    {
+      "ano": 2025, "ingresso": 2025, "edital": "Edital nº 06, de 27/01/2025",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-06-de-27-01-2025-DERMATOLOGIA-MARA.pdf",
+      "data_prova": "2025-01-30",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (8h às 10h30)",
+      "observacao": "Seleção 2025, edital 2 (nova chamada três dias após a primeira prova). Mesmos pesos. 1 vaga."
+    },
+    {
+      "ano": 2026, "ingresso": 2026, "edital": "Edital nº 27, de 24/09/2025 (o arquivo se chama '...24-09-2026...')",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-27-de-24-09-2026-DERMATOLOGIA-MARA.pdf",
+      "data_prova": "2026-02-02",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (8h às 10h30)",
+      "observacao": "Mesmos pesos. 2 vagas (1 brasileiro + 1 estrangeiro). Taxa R$ 750."
+    },
+    {
+      "ano": 2027, "ingresso": 2027, "edital": "Edital nº 49/2026, de 22/09/2026",
+      "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf",
+      "data_prova": "2027-01-11",
+      "questoes": 55, "por_disciplina": null, "duracao": "2h30 (8h às 10h30)",
+      "observacao": "55 questões de múltipla escolha, sem divisão por área no edital. Prova (peso 2), análise curricular (peso 1) e entrevista (peso 1), cada uma de 0 a 10; nota final = média ponderada; aprovação com ≥ 7,0; desempate: prova, entrevista, idade. 1 vaga (só brasileiros). Inscrições de 22/09/2026 a 06/01/2027, taxa R$ 900. Conteúdo programático e bibliografia iguais aos de 2023–2026."
+    }
+  ],
+  "provas_anteriores": {
+    "encontradas": false,
+    "observacao": "O ICC publica só editais e listas de resultado (CPF mascarado, data de nascimento e nota final; não foram guardadas no projeto). Não publica caderno de prova nem gabarito, e o edital de 2022 diz que não cabe recurso. Também não achei prova nem gabarito na biblioteca de mídia do ICC (wp-json, buscas 'prova', 'gabarito', 'dermatologia' e 'mara'), no site da SBD-RJ (só casos clínicos de reuniões com o HCAP) nem em repositórios de provas (MedCof, Qconcursos, PCI) em 01/12/2026."
+  },
+  "nao_confundir": [
+    "Residência médica do HCAP/CBMERJ: é outro processo, que não foi usado aqui.",
+    "Pós-graduação em Dermatologia do ICC coordenada pelo Prof. Omar Lupi (Policlínica Geral do Rio de Janeiro, editais 32/2022, 37/2023, 86/2024, 39/2025): é outro curso do mesmo instituto, que não foi usado aqui."
+  ]
+}
