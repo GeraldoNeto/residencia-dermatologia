@@ -104,11 +104,27 @@
   ],
   "formato_por_ano": [
     {
+      "ano": 2017, "ingresso": 2017, "edital": "Edital 2017 (arquivo '2017-HCAP-DERMATOLOGIA.pdf', não arquivado no Internet Archive)",
+      "fonte": "https://web.archive.org/web/20170504195849/http://www.carloschagas.org.br/cursos/dermatologia-hcap/",
+      "arquivo_local": "estudo-rj/provas/hcap/2017/original/pagina-curso-2017_ICC_wayback-20170504.html",
+      "data_prova": "2017-03-27",
+      "questoes": null, "por_disciplina": null, "duracao": null,
+      "observacao": "Página do curso no site do ICC (cópia do Internet Archive): 1ª fase = prova escrita de múltipla escolha + compreensão de texto em inglês em 27/03/2017; depois análise de currículo e entrevista. 1 vaga (brasileiros e estrangeiros). Coordenação na época: Profa. Sandra Martello Panno. O número de questões não aparece na página e o PDF do edital não foi arquivado."
+    },
+    {
+      "ano": 2018, "ingresso": 2018, "edital": "Edital 2018 (página do ICC)",
+      "fonte": "https://web.archive.org/web/20180303120059/http://www.carloschagas.org.br/cursos/dermatologia-hcap/edital-2018/",
+      "arquivo_local": "estudo-rj/provas/hcap/2018/original/edital-2018_pagina-ICC_wayback-20180303.html",
+      "data_prova": "2018-01-29",
+      "questoes": 50, "por_disciplina": null, "duracao": "4h (10h às 14h), junto com a prova de inglês",
+      "observacao": "1ª fase: 50 questões de múltipla escolha (5 alternativas) de Dermatologia e Clínica Médica, valendo 75 pontos, sem divisão por área; mais prova de compreensão de texto em inglês, eliminatória (nota mínima 5,0). Passavam à 2ª fase os 3 primeiros, com pelo menos 50 % de acerto. 2ª fase: análise curricular e entrevista (25 pontos). Sem recursos. 1 vaga. Conteúdo programático já igual ao de 2022 (Dermatologia 25 itens + Clínica Médica 10 itens)."
+    },
+    {
       "ano": 2022, "ingresso": 2022, "edital": "Edital nº 04, de 03/11/2021",
       "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/Edital-2022-DERMATOLOGIA-Mara-HCAP-.pdf",
       "data_prova": "2022-01-24",
       "questoes": 55, "por_disciplina": null, "duracao": "2h30 (13h às 15h30)",
-      "observacao": "55 questões de múltipla escolha, sem divisão por área no edital. Prova com peso 1, eliminatória (mínimo 5,0); análise curricular com peso 1; nota final = média simples. Sem recursos. 1 vaga para brasileiro + 1 para estrangeiro. Conteúdo: Dermatologia (25 itens) + 'Clínica Médica' (10 itens)."
+      "observacao": "55 questões de múltipla escolha, sem divisão por área no edital. Prova com peso 1, eliminatória (mínimo 5,0); análise curricular com peso 1; nota final = média simples. Sem recursos. 1 vaga para brasileiro + 1 para estrangeiro. Conteúdo: Dermatologia (25 itens) + 'Clínica Médica' (10 itens). Divergência não resolvida: notícia do CBMERJ publicada em 15/03/2022 (https://www.cbmerj.rj.gov.br/hcap-realiza-concurso-para-pos-graduacao-em-dermatologia/) diz que a prova 'aconteceu no dia 12 de fevereiro', sem ano; pode ter havido mudança de data."
     },
     {
       "ano": 2023, "ingresso": 2023, "edital": "Edital nº 29/2022, de 17/11/2022, e Edital nº 38/2022, de 06/12/2022 (retificação)",
@@ -150,7 +166,7 @@
       "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-27-de-24-09-2026-DERMATOLOGIA-MARA.pdf",
       "data_prova": "2026-02-02",
       "questoes": 55, "por_disciplina": null, "duracao": "2h30 (8h às 10h30)",
-      "observacao": "Mesmos pesos. 2 vagas (1 brasileiro + 1 estrangeiro). Taxa R$ 750."
+      "observacao": "Mesmos pesos. 2 vagas (1 brasileiro + 1 estrangeiro). Taxa R$ 750. Concorrência (fonte secundária: post público da coordenadora no Instagram, https://www.instagram.com/p/DUjHh8JEiI1/): 29 candidatos fizeram a prova de 02/02/2026 no Centro de Estudos do HCAP."
     },
     {
       "ano": 2027, "ingresso": 2027, "edital": "Edital nº 49/2026, de 22/09/2026",
@@ -162,7 +178,31 @@
   ],
   "provas_anteriores": {
     "encontradas": false,
-    "observacao": "O ICC publica só editais e listas de resultado (CPF mascarado, data de nascimento e nota final; não foram guardadas no projeto). Não publica caderno de prova nem gabarito, e o edital de 2022 diz que não cabe recurso. Também não achei prova nem gabarito na biblioteca de mídia do ICC (wp-json, buscas 'prova', 'gabarito', 'dermatologia' e 'mara'), no site da SBD-RJ (só casos clínicos de reuniões com o HCAP) nem em repositórios de provas (MedCof, Qconcursos, PCI) em 01/12/2026."
+    "observacao": "O ICC publica só editais e listas de resultado (CPF mascarado, data de nascimento e nota final; não foram guardadas no projeto). Não publica caderno de prova nem gabarito, e o edital de 2022 diz que não cabe recurso. Também não achei prova nem gabarito na biblioteca de mídia do ICC (wp-json, buscas 'prova', 'gabarito', 'dermatologia' e 'mara'), no site da SBD-RJ (só casos clínicos de reuniões com o HCAP) nem em repositórios de provas (MedCof, Qconcursos, PCI) em 01/12/2026.",
+    "busca_nao_oficial": {
+      "data": "2026-12-01",
+      "resultado": "Nenhuma prova inteira e nenhuma questão solta identificada como da pós em Dermatologia do HCAP/ICC (2015 a 2026) em fonte aberta.",
+      "onde_procurou": [
+        "Google, Bing e WebSearch com combinações de HCAP, Aristarcho Pessoa, Bombeiros, Carlos Chagas, ICC, Mara Mazzillo, 'pós dermato', prova, questões, gabarito, PDF",
+        "Internet Archive (todas as URLs arquivadas de carloschagas.org.br com 'derma', 'hcap', 'prova', 'gabarito'): só editais e resultados; páginas de 2017 e 2018 usadas em formato_por_ano",
+        "Scribd (buscas por prova/pós/dermatologia/Carlos Chagas/Bombeiros/Azulay), Passei Direto, Studocu, Docero, PDF Coffee, Doceru, Google Drive/Docs públicos",
+        "Sanarmed, Qconcursos, Tec Concursos, Gran Questões, PCI Concursos, Osler, MedAlvo, MedEstuda, Medboard, Medvetor (só residência médica e concursos; nenhuma 'pós' do HCAP)",
+        "YouTube (correção/questões de 'pós dermato', HCAP, Bombeiros; canais MedCof, Medgrupo, Estratégia MED, Medway, IPM/Pedro Miranda)",
+        "Blogs e páginas abertas de cursinhos: IPM Educação (calendário 2027, e-book gratuito 'Principais provas de pós em dermatologia de todo o Brasil', material amostra), MedCof (calendário 2027, 'Editais de pós em dermatologia' de 10/11/2023, e-book 'Derma A.prova' no Scribd), Medway, Medgrupo Pré-Dermato",
+        "Reddit r/MedicinaBrasil, TikTok, notícias do CBMERJ"
+      ],
+      "fontes_fechadas_ou_pagas": [
+        "IPM Educação – Mentoria Derma (cita 'Bombeiros do Rio de Janeiro' entre as provas cobertas e oferece 'provas na íntegra' e banco de questões, pago): https://ipmeducacao.com.br/mentoria-derma/ ; Instagram @ipm.mentoriaderma",
+        "Medgrupo – Pré-Dermato (banco de questões 'voltado para os processos seletivos dos estágios/pós-graduações em Dermatologia' no MEDSoft, pago; não informa instituições/anos): https://medgrupo.com.br/pre-dermato/ ; Instagram @medgrupo_dermato (chama a seleção de 'prova dos Bombeiros (HCAP)')",
+        "MedCof – A.Prova Derma (simulados e banco de questões para pós credenciada, pago): Instagram @a.provadermato",
+        "Atalhos em Dermatologia (curso no RJ, 23 anos; 'simulados baseados em provas anteriores', sem dizer de quais instituições; pago): https://www.atalhosemdermatologia.com.br/",
+        "Perfis de Instagram que divulgam a seleção (exigem login para navegar): @dramaramazzillo (coordenadora), @rotadermato, @dermato.residencia"
+      ],
+      "informacao_de_formato_secundaria": [
+        "MedCof (blog, 10/11/2023): prova de 05/02/2024 com '55 questões múltipla escolha (Dermato + CM)', sem divisão por área.",
+        "IPM Educação (e-book gratuito, 2026): 'Carlos Chagas (bombeiros) – 1 vaga – Prova objetiva de dermatologia', sem número de questões por área."
+      ]
+    }
   },
   "nao_confundir": [
     "Residência médica do HCAP/CBMERJ: é outro processo, que não foi usado aqui.",

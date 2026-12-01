@@ -22,42 +22,66 @@
     {
       "ano": 2022,
       "questoes": null,
-      "por_disciplina": {"Clínica Médica": null, "Dermatologia": 0, "Inglês": null},
+      "por_disciplina": {
+        "Clínica Médica": null,
+        "Dermatologia": 0,
+        "Inglês": null
+      },
       "duracao": null,
       "observacao": "Ingresso 2022. Edital não localizado. Notícia (Sou Petrópolis, 17/01/2022) informa seleção da UNIFASE/FMP com prova de clínica médica e inglês, entrevista e análise curricular; inscrições até 22/01/2022; 5 vagas; curso no HCE."
     },
     {
       "ano": 2023,
       "questoes": null,
-      "por_disciplina": {"Clínica Médica": null, "Dermatologia": null, "Inglês": null},
+      "por_disciplina": {
+        "Clínica Médica": null,
+        "Dermatologia": null,
+        "Inglês": null
+      },
       "duracao": null,
       "observacao": "Ingresso 2023. Nenhum edital, notícia ou prova encontrados."
     },
     {
       "ano": 2024,
       "questoes": 40,
-      "por_disciplina": {"Clínica Médica": 30, "Dermatologia": 0, "Inglês": 10},
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
       "duracao": "2h (10h às 12h)",
       "observacao": "Ingresso 2024. Edital da FMP (assinado pelo Diretor da FMP), arquivo 'Edital de Dermatologia 2024 - versão final.pdf' no CDN da UNIFASE. Prova em 06/02/2024 no HCE. 4 alternativas. Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; 2ª fase (análise curricular + entrevista) 10; total 100. Classificados com nota igual ou maior que 45 na objetiva; 15 primeiros vão à 2ª fase. Bibliografia: Medicina Interna de Harrison, 20ª ed., AMGH, 2019, e Goldman-Cecil Medicine, 26ª ed., Elsevier, 2019. 5 vagas; mínimo de 40 h semanais."
     },
     {
       "ano": 2025,
-      "questoes": null,
-      "por_disciplina": {"Clínica Médica": null, "Dermatologia": 0, "Inglês": null},
-      "duracao": null,
-      "observacao": "Ingresso 2025. Edital não localizado (não estava mais no site em out/nov 2025, segundo o Internet Archive). Notícia (Agenda News) informa inscrições até 18/01/2025 e prova objetiva de conhecimentos médicos gerais e inglês, mais análise curricular e entrevista; 5 vagas."
+      "questoes": 40,
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
+      "duracao": "2h (10h às 12h)",
+      "observacao": "Ingresso 2025. Edital da FMP (Diretor da FMP), achado em 01/12/2026: https://irp.cdn-website.com/8a247924/files/uploaded/Edital_de_Dermatologia_2025._Publica%C3%A7%C3%A3o_11.11.25.pdf (cópia em provas/hce/2025/original/edital-hce-fmp-2025.pdf; há também uma errata nº 1 de 14/11/2024 no mesmo CDN). Inscrições 18/11/2024 a 18/01/2025; prova em 04/02/2025, 10h às 12h, no HCE; gabarito no site da UNIFASE no mesmo dia após 17h; recursos em 05/02/2025 (R$ 50 por recurso); gabarito final e classificação em 07/02/2025. 4 alternativas. Mesma pontuação de 2024: Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; classificados com 45 ou mais; 15 primeiros vão à 2ª fase (análise curricular + entrevista, 10 pontos); total 100. Bibliografia: Harrison 20ª ed. (AMGH, 2019) e Goldman-Cecil Medicine 26ª ed. (Elsevier, 2019). Eliminado quem sair da sala com o caderno de questões (item 8.6). 5 vagas; mínimo de 40 h semanais."
     },
     {
       "ano": 2026,
       "questoes": 40,
-      "por_disciplina": {"Clínica Médica": 30, "Dermatologia": 0, "Inglês": 10},
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
       "duracao": "2h (10h às 12h)",
       "observacao": "Ingresso 2026. Edital da FMP (Diretor da FMP), https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2026+-+Final.pdf. Prova em 03/02/2026 no HCE; gabarito divulgado no site da UNIFASE no mesmo dia, mas não está mais publicado. 4 alternativas. Clínica Médica 2 pontos por questão (60); Inglês 1 ponto por questão (10); 1ª fase 70, eliminatória com corte de 50; 2ª fase 10; total 80. 15 primeiros vão à 2ª fase. Bibliografia: Harrison 21ª ed. (Artmed, 2024) e Goldman-Cecil 27ª ed. (Elsevier, 2023). 5 vagas; mínimo de 40 h semanais."
     },
     {
       "ano": 2027,
       "questoes": 40,
-      "por_disciplina": {"Clínica Médica": 30, "Dermatologia": 0, "Inglês": 10},
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
       "duracao": "2h (10h às 12h)",
       "observacao": "Ingresso 2027. Primeiro edital emitido pela UNIFASE (Reitora), como incorporadora da FMP (Portaria Seres/MEC nº 1008/2025). Prova em 02/02/2027 no HCE; gabarito previsto para 02/02/2027 após 17h em www.unifase-rj.edu.br/posgraduacao/dermatologia; recursos em 03/02/2027. Mesma pontuação de 2026 (CM 60 + Inglês 10, corte 50; 2ª fase 10; total 80). Mesma bibliografia de 2026. 5 vagas; carga mínima passou para 60 h semanais."
     }
@@ -66,6 +90,7 @@
   "lacunas": [
     "Nenhuma prova (caderno de questões) foi encontrada para nenhum ano, nem em fonte oficial nem em repositório. Os editais (2024, 2026, 2027) eliminam o candidato que sair da sala com o caderno de questões, então a prova não fica com os candidatos.",
     "Nenhum gabarito encontrado. O gabarito é publicado só na página do curso no dia da prova e depois retirado; o Internet Archive não guardou nenhum.",
-    "Editais de 2021, 2022, 2023 e 2025 não localizados."
+    "Editais de 2021, 2022 e 2023 não localizados (o de 2025 foi achado em 01/12/2026).",
+    "Busca em fontes não oficiais (01/12/2026): nenhuma prova, questão solta ou gabarito da pós-graduação do HCE em sites de questões (Qconcursos, Tec, PCI, Sanar, MedAlvo), repositórios (Scribd, Passei Direto, Studocu, Docsity, Google Drive/Docs), YouTube, Reddit ou cursinhos. As provas 'HCE 2012–2019' do Sanar são da Residência Médica do HCE, não desta pós."
   ]
 }

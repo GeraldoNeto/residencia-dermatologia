@@ -7,11 +7,21 @@ Especializações em Dermatologia do RJ (pós-graduação credenciada pela SBD).
 
 | Instituição | Período procurado | O que existe | Por que não há prova | Onde pedir |
 |---|---|---|---|---|
-| UERJ | 2020 a 2026 | Editais de todos os anos; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão) | O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE | concurso.dermato.uerj@gmail.com (e-mail do concurso, na página de Dermatologia da FCM) |
-| HCAP / Instituto Carlos Chagas | 2022 a 2026 | Editais e listas de resultado; nenhuma prova ou gabarito | O Instituto Carlos Chagas publica só editais e resultados; desde 2023 a prova também cobra Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas questões de cada | secretaria@carloschagas.org.br |
-| Azulay (Santa Casa) | 2021 a 2026 | Editais; gabaritos de 2021, 2022, 2024, 2025 e 2026 (só a letra de cada questão) | O próprio instituto diz que não disponibiliza nenhuma prova antiga | — |
-| Policlínica Geral do RJ | 2021 a 2026 | Editais de 2021, 2023, 2024, 2025 e 2027; nenhuma prova ou gabarito | O gabarito era divulgado só na secretaria do serviço e não há recurso | telefone da secretaria no edital 2027 |
-| HCE / UNIFASE | 2021 a 2026 | Editais de 2024, 2026 e 2027; nenhuma prova ou gabarito | O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova | — |
+| UERJ | 2015 a 2026 | Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021 | O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE. As provas 'UERJ' dos sites de questões são da residência médica, não desta pós | concurso.dermato.uerj@gmail.com ou dermhupe@uerj.br |
+| HCAP / Instituto Carlos Chagas | 2017 a 2026 | Editais e listas de resultado; nenhuma prova ou gabarito. Em 2018 eram 50 questões de Dermatologia e Clínica Médica mais inglês; hoje são 55 questões | O Instituto Carlos Chagas publica só editais e resultados; desde 2023 a prova também cobra Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas questões de cada | secretaria@carloschagas.org.br |
+| Azulay (Santa Casa) | 2015 a 2026 | Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito | O próprio instituto diz que não disponibiliza nenhuma prova antiga; aprovadas contam que os cursinhos só lembram assuntos que caíram | provaacessoazulay@gmail.com (citado no edital) |
+| Policlínica Geral do RJ | 2015 a 2026 | Editais de 2021 a 2025 e 2027; nenhuma prova ou gabarito | O gabarito era divulgado só na secretaria do serviço e não há recurso; o site antigo do serviço saiu do ar | secretaria do serviço, (21) 97638-6644 |
+| HCE / UNIFASE | 2015 a 2026 | Editais de 2024, 2025, 2026 e 2027; nenhuma prova ou gabarito | O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova. As provas 'HCE' dos sites de questões são da residência médica, não desta pós | pos@unifase-rj.edu.br |
+
+Fontes não oficiais pesquisadas: sites de concursos e de questões, repositórios de documentos (Scribd, Studocu, Passei Direto, Docsity e outros), Google Drive, Reddit, YouTube, TikTok, perfis abertos de Instagram e cursinhos. Nenhuma tem as provas abertas. Quem diz ter material das provas antigas (pago ou fechado):
+
+- **UERJ:** @dermato.residencia (Instagram) anuncia um "Raio-X da prova da UERJ com questões antigas" para quem comentar "Raio X" no post; o curso Atalhos em Dermatologia (atalhosemdermatologia.com.br) diz ter simulados baseados em provas anteriores
+- **HCAP / Instituto Carlos Chagas:** IPM Mentoria Derma (ipmeducacao.com.br/mentoria-derma, @ipm.mentoriaderma) cita a prova dos Bombeiros e oferece "provas na íntegra"; Medgrupo Pré-Dermato tem banco de questões para pós; Atalhos em Dermatologia
+- **Azulay (Santa Casa):** Atalhos em Dermatologia (lembra em aula questões de anos anteriores, segundo aprovadas); mentorias IPM, Lúcia Paysano (luciapaysano.com), MedCof Derma A.Prova (@a.provadermato), Mente Dermatológica, @rotadermato, @mentoriadermato
+- **Policlínica Geral do RJ:** IPM Mentoria Derma anuncia provas na íntegra; Atalhos em Dermatologia
+- **HCE / UNIFASE:** Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar
+
+Questões soltas com enunciado achadas: Azulay (Santa Casa) 2015, 2 questões (Hematologia, Infectologia). São poucas demais para medir incidência (mínimo de 30) e ficam fora do cálculo.
 
 ## Temas de cada edital 2027
 

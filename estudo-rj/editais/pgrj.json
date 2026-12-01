@@ -68,10 +68,10 @@
     },
     {
       "ano": 2022,
-      "questoes": null,
-      "por_disciplina": {},
-      "duracao": null,
-      "observacao": "Edital, prova e gabarito de 2022 não encontrados (nem na SBD-RJ nem na lista de editais da MnemoCurso). Formato provavelmente igual ao de 2021 e 2023, mas não confirmado."
+      "questoes": 30,
+      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "duracao": "3 h (09:00 às 12:00), prova em 20/01/2022",
+      "observacao": "Edital da Prova de Admissão 2022 do site oficial do serviço (dermatologiapgrj.com.br), recuperado do Internet Archive em 01/12/2026: https://web.archive.org/web/20220120100913/https://dermatologiapgrj.com.br/wp-content/uploads/2021/12/EDITAL-PGRJ-2022.pdf (cópia em provas/pgrj/2022/original/). Inscrições de 10/12/2021 a 20/01/2022 (R$ 650/700); prova no auditório do 12º andar da PGRJ; análise curricular presencial no mesmo dia (13h30 às 19h). Mesmas regras de 2021 e 2023: mesmo peso para CM e Derma, até 20 classificados, desempate por CM, gabarito só na secretaria em até 24 h, sem recursos. Mesmo programa (25 temas de Derma, 10 de CM) e mesma bibliografia (Azulay 6ª ed. 2015, Lupi & Boleira 2014, Cecil 24ª, Harrison 18ª). Prova e gabarito não encontrados online."
     },
     {
       "ano": 2023,
@@ -99,7 +99,7 @@
       "questoes": null,
       "por_disciplina": {},
       "duracao": null,
-      "observacao": "Edital, prova e gabarito da seleção 2026 não localizados (a SBD-RJ anunciou o edital de 2026 em https://sbdrj.org.br/policlinica-lanca-edital-para-curso-de-pos-graduacao-em-dermatologia/, sem PDF anexado). Um resumo da IPM Educação atribui ao ciclo 2026 50 questões (25 CM + 25 Derma) e 11 vagas, o que contradiz todos os editais oficiais; não confirmado."
+      "observacao": "Edital, prova e gabarito da seleção 2026 não localizados (a SBD-RJ anunciou o edital de 2026 em https://sbdrj.org.br/policlinica-lanca-edital-para-curso-de-pos-graduacao-em-dermatologia/, sem PDF anexado). Um resumo da IPM Educação atribui ao ciclo 2026 50 questões (25 CM + 25 Derma) e 11 vagas, o que contradiz todos os editais oficiais; não confirmado. Post público do coordenador, Prof. Omar Lupi, no Instagram (https://www.instagram.com/reel/DTv4mrzDgZX/, 20/01/2026): 6 vagas; prova teórica e entrevista no mesmo dia, 23/01/2026, a partir das 9 h; inscrições pelo WhatsApp da secretaria. Isso confirma 6 vagas e o formato em um dia, mas não o número de questões."
     },
     {
       "ano": 2027,

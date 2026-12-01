@@ -44,7 +44,13 @@ const lerDir = d => { const p = path.isAbsolute(d) ? d : R(d); return fs.existsS
 // só entram provas com o texto das questões classificado (gabarito sem caderno não diz o assunto)
 const lidas = lerDir(process.env.CLASSIF || 'classificacao').map(x => x.j);
 const soGabarito = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.length && !j.questoes.some(q => q.disciplina && q.assunto));
-const provasAnt = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.some(q => q.disciplina && q.assunto)).map(j => ({...j, questoes: j.questoes.filter(q => q.disciplina && q.assunto)}));
+const classificadas = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.some(q => q.disciplina && q.assunto)).map(j => ({...j, questoes: j.questoes.filter(q => q.disciplina && q.assunto)}));
+// abaixo de MIN_QUESTOES questões com assunto, a contagem não mede incidência (2 questões dobrariam o peso de um assunto por acaso):
+// ficam registradas, mas fora do cálculo
+const MIN_QUESTOES = 30;
+const nClassif = classificadas.reduce((t, j) => t + j.questoes.filter(q => !q.anulada).length, 0);
+const provasAnt = nClassif >= MIN_QUESTOES ? classificadas : [];
+const poucas = nClassif < MIN_QUESTOES ? classificadas.map(j => ({inst: j.inst, ano: j.ano, n: j.questoes.length, assuntos: j.questoes.map(q => q.assunto)})) : [];
 const editais = Object.fromEntries(lerDir('editais').map(x => [x.j.inst || x.f.replace('.json', ''), x.j]));
 const mapaEdital = fs.existsSync(R('edital-assuntos.json')) ? JSON.parse(fs.readFileSync(R('edital-assuntos.json'), 'utf8')) : {}; // {inst: [assuntos citados no edital]}
 
@@ -145,6 +151,7 @@ const dados = {
   provas: PROVAS.map(({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte}) => ({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte})),
   coleta: fs.existsSync(R('coleta.json')) ? JSON.parse(fs.readFileSync(R('coleta.json'), 'utf8')) : null,
   so_gabarito: soGabarito.map(j => ({inst: j.inst, ano: j.ano})),
+  poucas,
   anteriores: provasAnt.map(p => ({inst: p.inst, ano: p.ano, ingresso: p.ingresso ?? null, total: p.total ?? p.questoes.length, validas: validas(p).length, anuladas: p.questoes.filter(q => q.anulada).length,
     por_disciplina: p.por_disciplina || null, selo: p.selo || null, fonte_prova: p.fonte_prova || null, fonte_gabarito: p.fonte_gabarito || null, gabarito: p.questoes.some(q => q.gabarito),
     parcial: !!p.parcial, onde_achou: p.onde_achou || null, autenticidade: p.autenticidade || null, conferencia: p.conferencia_gabarito || null})).sort((a, b) => a.inst.localeCompare(b.inst) || a.ano - b.ano),
@@ -168,6 +175,9 @@ for (const p of dados.anteriores) md += `| ${NOME[p.inst] || p.inst} | ${p.ano} 
 if (!provasAnt.length && dados.coleta) {
   md += '\n**Nenhuma prova anterior com enunciado foi encontrada.** Nenhuma das cinco instituições publica o caderno de questões; sem o texto, não dá para saber o assunto de cada questão. Por isso não há contagem de incidência por assunto, e a prioridade usa só dados oficiais: quanto cada disciplina vale em cada prova de 2027 e os temas que cada edital lista.\n\n| Instituição | Período procurado | O que existe | Por que não há prova | Onde pedir |\n|---|---|---|---|---|\n';
   for (const pr of PROVAS) { const c = dados.coleta[pr.inst]; if (c) md += `| ${pr.nome} | ${c.periodo} | ${c.achou} | ${c.por_que} | ${c.contato || '—'} |\n`; }
+  const fech = PROVAS.filter(pr => dados.coleta[pr.inst]?.fechadas);
+  if (fech.length) md += `\nFontes não oficiais pesquisadas: sites de concursos e de questões, repositórios de documentos (Scribd, Studocu, Passei Direto, Docsity e outros), Google Drive, Reddit, YouTube, TikTok, perfis abertos de Instagram e cursinhos. Nenhuma tem as provas abertas. Quem diz ter material das provas antigas (pago ou fechado):\n\n${fech.map(pr => `- **${pr.nome}:** ${dados.coleta[pr.inst].fechadas}`).join('\n')}\n`;
+  if (poucas.length) md += `\nQuestões soltas com enunciado achadas: ${poucas.map(p => `${NOME[p.inst] || p.inst} ${p.ano}, ${p.n} questões (${p.assuntos.join(', ')})`).join('; ')}. São poucas demais para medir incidência (mínimo de ${MIN_QUESTOES}) e ficam fora do cálculo.\n`;
 }
 md += `\n## Temas de cada edital 2027\n\n| Disciplina | Assunto | ${PROVAS.map(p => p.nome).join(' | ')} | Peso esperado |\n|---|---|${PROVAS.map(() => '---').join('|')}|---|\n`;
 for (const s of lista) md += `| ${s.disciplina} | ${s.assunto} | ${PROVAS.map(p => (mapaEdital[p.inst] || []).includes(s.assunto) ? 'sim' : '—').join(' | ')} | ${pct(s.peso)} |\n`;

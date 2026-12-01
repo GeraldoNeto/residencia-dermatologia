@@ -152,6 +152,17 @@
  ],
  "formato_por_ano": [
   {
+   "ano": 2019,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": 0,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 14/01/2019, 8h, no HUPE (Anfiteatro Ney Palmeiro). Página do CEPUERJ (S00302, ano 2019): prova escrita de múltipla escolha só de Clínica Médica, sem número de questões na página; prova de compreensão de texto em inglês à parte; currículo e entrevista. 6 vagas (1 cotista). Anexos: só edital, ficha, termo e resultado final; nenhum gabarito ou caderno."
+  },
+  {
    "ano": 2020,
    "questoes": null,
    "por_disciplina": {
@@ -239,5 +250,7 @@
    "duracao": "2h30 (9h–11h30)",
    "observacao": "Prova prevista para 06/01/2027; inglês em 11/01/2027 (9h–10h). Novidade: média final ponderada (escrita 50%, inglês 20%, entrevista 20%, currículo 10%); até 2026 o edital falava só em 'média final'."
   }
- ]
+ ],
+ "anexos_cepuerj_2015_2019": "Conferido em 01/12/2026 na página do CEPUERJ (cursos2.php?tipo=cursos&curso=S00302&ano=<ano>): 2015 e 2016 sem arquivo; 2017 só resultado final; 2018 edital, resultado da prova escrita e resultado final; 2019 edital, ficha, termo e resultado final. Nenhum gabarito ou caderno antes de 2021.",
+ "busca_fontes_nao_oficiais": "01/12/2026: nenhuma prova, questão solta ou gabarito da Especialização em Dermatologia da UERJ em sites de questões (Qconcursos, Tec, PCI, Sanar, MedAlvo), repositórios (Scribd, Passei Direto, Studocu, Docsity, Google Drive/Docs, Issuu), YouTube, Reddit, TikTok ou sites de cursinhos. As provas 'UERJ' desses sites são da Residência Médica. Questões antigas circulam só em material fechado de cursinhos (Raio-X do Dermato Residência, simulados do Atalhos em Dermatologia, QBank do MedCof A.Prova, Mentoria Derma do IPM)."
 }

@@ -67,6 +67,72 @@
  ],
  "formato_por_ano": [
   {
+   "ano": 2015,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 16/01/2015 (auditório da ABI). Peso 2 Clínica Médica, peso 1 Dermatologia (gabarito oficial). Nota de corte para a entrevista: 55. Edital e gabarito do site oficial antigo (dermato-santacasa.com.br), recuperados do Internet Archive: https://web.archive.org/web/20150703041249/http://dermato-santacasa.com.br/acessoedital/edital.html e https://web.archive.org/web/20150703103534/http://dermato-santacasa.com.br/acessogabarito/gabarito.html. 12 vagas para brasileiros e 6 para estrangeiros."
+  },
+  {
+   "ano": 2016,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 15/01/2016 (auditório da ABI). Peso 2 Clínica Médica, peso 1 Dermatologia. Nota de corte para a entrevista: 57. Edital e gabarito na página oficial recuperada do Internet Archive: https://web.archive.org/web/20160520165146/http://santacasadermatoazulay.com.br/veja-o-gabarito-da-prova-de-acesso/."
+  },
+  {
+   "ano": 2017,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": null,
+   "observacao": "Formato confirmado pelo gabarito oficial (25 CM com valor 2 + 25 Derma com valor 1): https://web.archive.org/web/20170312174929/http://santacasadermatoazulay.com.br/gabarito-2017-2/. Nota de corte para a entrevista: 44. Data exata da prova não confirmada (entrevistas em 17/01/2017)."
+  },
+  {
+   "ano": 2018,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 19/01/2018 (auditório da ABI). Peso 2 CM, peso 1 Derma (máx. 75). Nota de corte para a entrevista: 46. 13 vagas para brasileiros e 5 para estrangeiros. Bibliografia: Azulay 7ª ed. (2017), Cecil 24ª ed., Harrison 19ª ed. Edital: https://web.archive.org/web/20171215070613/http://santacasadermatoazulay.com.br/wp-content/uploads/2015/04/EDITAL-PROVA-2018.pdf."
+  },
+  {
+   "ano": 2019,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 25/01/2019 (auditório da ABI). Peso 2 CM, peso 1 Derma (máx. 75). Mesma bibliografia de 2018. Nota de corte não localizada. Edital: https://web.archive.org/web/20190123104725/http://santacasadermatoazulay.com.br/wp-content/uploads/2018/10/EDITALde-2019-pdf.pdf."
+  },
+  {
+   "ano": 2020,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 25,
+    "Dermatologia": 25,
+    "Inglês": 0
+   },
+   "duracao": "2h30 (8:00–10:30)",
+   "observacao": "Prova em 17/01/2020. Peso 2 CM, peso 1 Derma. Bibliografia: Azulay 7ª ed. (2017), Cecil 24ª ed., Harrison 20ª ed. Nota de corte não localizada. Edital retificado: https://web.archive.org/web/20201021134945/http://santacasadermatoazulay.com.br/wp-content/uploads/2019/10/EDITAL-PROVA-DE-ADMISS%C3%83O-2020_RETIFICADO-convertido.pdf."
+  },
+  {
    "ano": 2021,
    "questoes": 50,
    "por_disciplina": {
@@ -144,5 +210,5 @@
    "observacao": "Prova em 15/01/2027, 8:00–10:30. 25 Clínica Médica (peso 2) + 25 Dermatologia (peso 1) = 75 pontos; 2ª etapa: análise curricular (25 pontos) para os 25 melhores. Sem recursos. Chancela passa da PUC-Rio para o Instituto Carlos Chagas (ICC). Bibliografia: Azulay 9ª ed. (2025), Harrison 22ª ed., Goldman-Cecil 27ª ed., Oxford 6ª ed."
   }
  ],
- "observacao": "O conteúdo programático (25 temas de Dermatologia e 10 de Clínica Médica) é o mesmo em todos os editais de 2021 a 2027; muda só a bibliografia. Não há Inglês. O Instituto publica apenas o gabarito; provas antigas não são divulgadas."
+ "observacao": "O conteúdo programático (25 temas de Dermatologia e 10 de Clínica Médica) é o mesmo em todos os editais de 2021 a 2027 (e o formato 25 CM + 25 Derma, pesos 2 e 1, vem desde pelo menos 2015); muda só a bibliografia. Não há Inglês. O Instituto publica apenas o gabarito; provas antigas não são divulgadas."
 }

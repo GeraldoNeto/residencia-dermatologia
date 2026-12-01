@@ -75,44 +75,69 @@
   }
  ],
  "coleta": {
-  "_nota": "Resultado da busca por provas anteriores (01/12/2026), feita nos sites oficiais, na SBD-RJ, no Internet Archive e em repositórios de provas. Nenhuma das cinco instituições publica o caderno de questões.",
+  "_nota": "Resultado da busca por provas anteriores (01/12/2026), em fontes oficiais (sites das instituições, SBD-RJ, Internet Archive) e não oficiais (sites de questões, repositórios de documentos, Google Drive, Reddit, YouTube, TikTok, Instagram aberto, cursinhos). Nenhuma das cinco instituições tem prova antiga aberta em lugar nenhum; só há material anunciado em cursos e mentorias pagos.",
   "uerj": {
-   "periodo": "2020 a 2026",
-   "achou": "Editais de todos os anos; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão)",
-   "por_que": "O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE",
-   "contato": "concurso.dermato.uerj@gmail.com (e-mail do concurso, na página de Dermatologia da FCM)",
-   "fonte": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027"
+   "periodo": "2015 a 2026",
+   "achou": "Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021",
+   "por_que": "O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE. As provas 'UERJ' dos sites de questões são da residência médica, não desta pós",
+   "contato": "concurso.dermato.uerj@gmail.com ou dermhupe@uerj.br",
+   "fonte": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
+   "fechadas": "@dermato.residencia (Instagram) anuncia um \"Raio-X da prova da UERJ com questões antigas\" para quem comentar \"Raio X\" no post; o curso Atalhos em Dermatologia (atalhosemdermatologia.com.br) diz ter simulados baseados em provas anteriores"
   },
   "hcap": {
-   "periodo": "2022 a 2026",
-   "achou": "Editais e listas de resultado; nenhuma prova ou gabarito",
+   "periodo": "2017 a 2026",
+   "achou": "Editais e listas de resultado; nenhuma prova ou gabarito. Em 2018 eram 50 questões de Dermatologia e Clínica Médica mais inglês; hoje são 55 questões",
    "por_que": "O Instituto Carlos Chagas publica só editais e resultados; desde 2023 a prova também cobra Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas questões de cada",
    "contato": "secretaria@carloschagas.org.br",
-   "fonte": "https://www.carloschagas.org.br/cursos/dermatologia-2/"
+   "fonte": "https://www.carloschagas.org.br/cursos/dermatologia-2/",
+   "fechadas": "IPM Mentoria Derma (ipmeducacao.com.br/mentoria-derma, @ipm.mentoriaderma) cita a prova dos Bombeiros e oferece \"provas na íntegra\"; Medgrupo Pré-Dermato tem banco de questões para pós; Atalhos em Dermatologia"
   },
   "azulay": {
-   "periodo": "2021 a 2026",
-   "achou": "Editais; gabaritos de 2021, 2022, 2024, 2025 e 2026 (só a letra de cada questão)",
-   "por_que": "O próprio instituto diz que não disponibiliza nenhuma prova antiga",
-   "contato": null,
-   "fonte": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/"
+   "periodo": "2015 a 2026",
+   "achou": "Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito",
+   "por_que": "O próprio instituto diz que não disponibiliza nenhuma prova antiga; aprovadas contam que os cursinhos só lembram assuntos que caíram",
+   "contato": "provaacessoazulay@gmail.com (citado no edital)",
+   "fonte": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/",
+   "fechadas": "Atalhos em Dermatologia (lembra em aula questões de anos anteriores, segundo aprovadas); mentorias IPM, Lúcia Paysano (luciapaysano.com), MedCof Derma A.Prova (@a.provadermato), Mente Dermatológica, @rotadermato, @mentoriadermato"
   },
   "pgrj": {
-   "periodo": "2021 a 2026",
-   "achou": "Editais de 2021, 2023, 2024, 2025 e 2027; nenhuma prova ou gabarito",
-   "por_que": "O gabarito era divulgado só na secretaria do serviço e não há recurso",
-   "contato": "telefone da secretaria no edital 2027",
-   "fonte": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/"
+   "periodo": "2015 a 2026",
+   "achou": "Editais de 2021 a 2025 e 2027; nenhuma prova ou gabarito",
+   "por_que": "O gabarito era divulgado só na secretaria do serviço e não há recurso; o site antigo do serviço saiu do ar",
+   "contato": "secretaria do serviço, (21) 97638-6644",
+   "fonte": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/",
+   "fechadas": "IPM Mentoria Derma anuncia provas na íntegra; Atalhos em Dermatologia"
   },
   "hce": {
-   "periodo": "2021 a 2026",
-   "achou": "Editais de 2024, 2026 e 2027; nenhuma prova ou gabarito",
-   "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova",
-   "contato": null,
-   "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia"
+   "periodo": "2015 a 2026",
+   "achou": "Editais de 2024, 2025, 2026 e 2027; nenhuma prova ou gabarito",
+   "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova. As provas 'HCE' dos sites de questões são da residência médica, não desta pós",
+   "contato": "pos@unifase-rj.edu.br",
+   "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
+   "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar"
   }
  },
  "so_gabarito": [
+  {
+   "inst": "azulay",
+   "ano": 2016
+  },
+  {
+   "inst": "azulay",
+   "ano": 2017
+  },
+  {
+   "inst": "azulay",
+   "ano": 2018
+  },
+  {
+   "inst": "azulay",
+   "ano": 2019
+  },
+  {
+   "inst": "azulay",
+   "ano": 2020
+  },
   {
    "inst": "azulay",
    "ano": 2021
@@ -148,6 +173,17 @@
   {
    "inst": "uerj",
    "ano": 2026
+  }
+ ],
+ "poucas": [
+  {
+   "inst": "azulay",
+   "ano": 2015,
+   "n": 2,
+   "assuntos": [
+    "Hematologia",
+    "Infectologia"
+   ]
   }
  ],
  "anteriores": [],
