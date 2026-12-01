@@ -57,7 +57,8 @@ const relatorio = {casados: [], soUniverso: []};
 const pares = [];
 for (const u of universo) {
   if (fundir[u.id] || naoFundir.has(u.id)) continue;
-  for (const p of processos) { const sc = semelhanca(u, p); if (sc >= 2) pares.push({u, p, sc}); }
+  // especialização (pós SBD) só se funde por ajustes.fundir: o universo é de residências e não pode casar sozinho com ela
+  for (const p of processos) { if (p.tipo === 'pos') continue; const sc = semelhanca(u, p); if (sc >= 2) pares.push({u, p, sc}); }
 }
 pares.sort((a, b) => b.sc - a.sc);
 const alvoDe = new Map(), tomado = new Set();
@@ -95,13 +96,14 @@ for (const p of saida) {
   const obs = [q.observacoes, q._obsUniverso && q._obsUniverso !== q.observacoes ? q._obsUniverso : null].filter(Boolean).join(' ');
   const linksQ = JSON.stringify(q.ciclo || {});
   const avisos = Object.entries(ajustes.avisos_dominio || {}).filter(([d]) => linksQ.includes(d)).map(([, t]) => 'ATENÇÃO: ' + t);
-  const tipo = !q.processo && /MEC N[AÃ]O confirmado|n[aã]o [eé] resid[eê]ncia MEC/i.test(obs) ? 'sbd' : 'mec';
+  // 'pos' = especialização (pós-graduação credenciada pela SBD), declarada no bruto; 'sbd' = serviço da lista SBD sem processo e sem ato MEC
+  const tipo = q.tipo === 'pos' ? 'pos' : !q.processo && /MEC N[AÃ]O confirmado|n[aã]o [eé] resid[eê]ncia MEC/i.test(obs) ? 'sbd' : 'mec';
   const geo = (ajustes.coordenadas || {})[id] || cidades[norm(q.cidade) + '|' + uf] || null;
   if (!geo) lacunas.push(`[mapa] ${q.sigla || q.instituicao} (${q.cidade}/${uf}): cidade não localizada na base do IBGE`);
   const c = q.ciclo || {};
   const dataOk = v => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)) ? v : null;
   programas.push({
-    id, tipo,
+    id, tipo, curso: q.curso || null,
     instituicao: q.instituicao || q.sigla || '—', sigla: q.sigla || null, hospital: q.hospital || null,
     cidade: geo?.nome || q.cidade || '—', uf, regiao: estados[uf]?.regiao || null, natureza: q.natureza || null,
     processo: q.processo || null, banca: q.banca || null,
@@ -238,7 +240,7 @@ const dados = {gerado_em: GERADO, programas, lacunas, perfis, mudancas, comunica
 
 const resumo = {
   programas: programas.length,
-  mec: programas.filter(p => p.tipo === 'mec').length, sbd: programas.filter(p => p.tipo === 'sbd').length,
+  mec: programas.filter(p => p.tipo === 'mec').length, pos: programas.filter(p => p.tipo === 'pos').length, sbd: programas.filter(p => p.tipo === 'sbd').length,
   com_ciclo: programas.filter(p => p.ciclo.prova_1a_fase || p.ciclo.inscricao_fim).length,
   com_vagas: programas.filter(p => p.ciclo.vagas != null).length,
   vagas: programas.reduce((s, p) => s + (p.ciclo.vagas || 0), 0),

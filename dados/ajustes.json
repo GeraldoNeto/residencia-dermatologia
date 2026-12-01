@@ -10,7 +10,9 @@
     "hnsc-ghc-rs": "ghc-conceicao-amrigs",
     "instituto-de-saude-hsvp-mg": "psumg-hsvp-jf",
     "hu-ufs-se": "enare-ufs",
-    "fundacao-pedro-americo-pb": "enare-fpa-help"
+    "fundacao-pedro-americo-pb": "enare-fpa-help",
+    "idprda-rj": "azulay-pos-rj",
+    "pgrj-rj": "pgrj-pos-rj"
   },
   "nao_fundir": [],
   "excluir": [

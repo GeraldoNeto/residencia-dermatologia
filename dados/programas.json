@@ -1,9 +1,10 @@
 {
- "gerado_em": "2026-11-30",
+ "gerado_em": "2026-12-01",
  "programas": [
   {
    "id": "enare-ufal",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Alagoas",
    "sigla": "UFAL",
    "hospital": "UFAL - SERVIÇO DERMATOLOGIA DO HOSPITAL UNIVERSITÁRIO PROF. ALBERTO ANTUNES",
@@ -143,6 +144,7 @@
   {
    "id": "enare-uncisal",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Estadual de Ciências da Saúde de Alagoas",
    "sigla": "UNCISAL",
    "hospital": "Hospital Escola Dr. Hélvio Auto",
@@ -259,6 +261,7 @@
   {
    "id": "faculdade-de-ciencia-da-saude-univ-do-am",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "FACULDADE DE CIÊNCIA DA SAÚDE - UNIV. DO AMAZONAS",
    "sigla": null,
    "hospital": "FACULDADE DE CIÊNCIA DA SAÚDE - UNIV. DO AMAZONAS",
@@ -302,6 +305,7 @@
   {
    "id": "fmt-hvd-am-psurm",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Fundação de Medicina Tropical Doutor Heitor Vieira Dourado",
    "sigla": "FMT-HVD",
    "hospital": "Fundação de Medicina Tropical Doutor Heitor Vieira Dourado",
@@ -395,6 +399,7 @@
   {
    "id": "enare-ufam",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Fundação Universidade do Amazonas - FUA",
    "sigla": "FUA / UFAM",
    "hospital": null,
@@ -505,6 +510,7 @@
   {
    "id": "fuham-am-psurm",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Fundação de Dermatologia Tropical e Venerologia Alfredo da Matta",
    "sigla": "FUHAM",
    "hospital": "Fundação Hospitalar Alfredo da Matta",
@@ -594,6 +600,7 @@
   {
    "id": "santa-izabel-psu-ba",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Santa Casa de Misericórdia da Bahia, Hospital Santa Izabel",
    "sigla": "HSI / SCMBA",
    "hospital": "Hospital Santa Izabel",
@@ -671,6 +678,7 @@
   {
    "id": "enare-ufba",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal da Bahia",
    "sigla": "UFBA",
    "hospital": "HOSPITAL UNIVERSITÁRIO PROF. EDGARD SANTOS",
@@ -792,6 +800,7 @@
   {
    "id": "enare-cderm-ce",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Secretaria da Saúde do Estado do Ceará",
    "sigla": "SESA-CE / CDERM",
    "hospital": "Centro de Referência Nacional em Dermatologia Sanitária Dona Libânia",
@@ -896,6 +905,7 @@
   {
    "id": "enare-ufc",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Ceará",
    "sigla": "UFC",
    "hospital": "Hospital Universitário Walter Cantídio - HUWC",
@@ -1041,6 +1051,7 @@
   {
    "id": "ses-df-rm1-2027",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Secretaria de Estado de Saúde do Distrito Federal / FEPECS",
    "sigla": "SES-DF",
    "hospital": "Rede SES-DF (cenário de ensino/COREME escolhido na 2ª fase pelo SisRESID; o edital não vincula a Dermatologia a um hospital específico)",
@@ -1134,6 +1145,7 @@
   {
    "id": "enare-unb",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade de Brasília",
    "sigla": "UnB",
    "hospital": "HOSPITAL UNIVERSITÁRIO DE BRASÍLIA",
@@ -1279,6 +1291,7 @@
   {
    "id": "hscmv-emescam-es",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Irmandade da Santa Casa de Misericórdia de Vitória / EMESCAM",
    "sigla": "HSCMV",
    "hospital": "Hospital Santa Casa de Misericórdia de Vitória",
@@ -1331,6 +1344,7 @@
   {
    "id": "enare-ufes",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Espírito Santo",
    "sigla": "UFES",
    "hospital": "UFES - HOSPITAL UNIVERSIT. CASSIANO ANTÔNIO MORAES",
@@ -1440,6 +1454,7 @@
   {
    "id": "hc-ufg-psu-go-2027",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Goiás / Hospital das Clínicas (EBSERH)",
    "sigla": "HC-UFG",
    "hospital": "Hospital das Clínicas da Universidade Federal de Goiás",
@@ -1567,6 +1582,7 @@
   {
    "id": "hdt-ses-go-2027",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Secretaria de Estado da Saúde de Goiás",
    "sigla": "SES-GO / HDT",
    "hospital": "Hospital Estadual de Doenças Tropicais Dr. Anuar Auad (HDT)",
@@ -1675,6 +1691,7 @@
   {
    "id": "enare-hcm-ma",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "HOSPITAL DE REFERENCIA ESTADUAL DE ALTA COMPLEXIDADE DR CARLOS MACIEIRA",
    "sigla": "HCM-MA",
    "hospital": "Hospital de Referência Estadual de Alta Complexidade Dr. Carlos Macieira",
@@ -1791,6 +1808,7 @@
   {
    "id": "undb-ma",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "UNIDADE DE ENSINO SUPERIOR DOM BOSCO (UNDB)",
    "sigla": "UNDB",
    "hospital": "UNIDADE DE ENSINO SUPERIOR DOM BOSCO (UNDB)",
@@ -1834,6 +1852,7 @@
   {
    "id": "enare-hem-mg",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Eduardo de Menezes",
    "sigla": "HEM",
    "hospital": "Hospital Eduardo de Menezes",
@@ -1950,6 +1969,7 @@
   {
    "id": "enare-hpm-mg",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "HOSPITAL DA POLÍCIA MILITAR DE MINAS GERAIS",
    "sigla": "HPM-MG",
    "hospital": "Hospital da Polícia Militar de Minas Gerais",
@@ -2066,6 +2086,7 @@
   {
    "id": "scmbh-mg",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Santa Casa de Misericórdia de Belo Horizonte",
    "sigla": "SCMBH",
    "hospital": "Santa Casa BH",
@@ -2163,6 +2184,7 @@
   {
    "id": "enare-ufmg",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Minas Gerais",
    "sigla": "UFMG",
    "hospital": "Hospital das Clínicas da UFMG",
@@ -2320,6 +2342,7 @@
   {
    "id": "psumg-hmtj-jf",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital e Maternidade Therezinha de Jesus",
    "sigla": "HMTJ",
    "hospital": "Hospital e Maternidade Therezinha de Jesus",
@@ -2404,6 +2427,7 @@
   {
    "id": "psumg-hsvp-jf",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto de Saúde HSVP",
    "sigla": "HSVP",
    "hospital": "Hospital São Vicente de Paulo (Grupo HSVP)",
@@ -2488,6 +2512,7 @@
   {
    "id": "enare-ufjf",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Juiz de Fora (UFJF)",
    "sigla": "UFJF",
    "hospital": "Hospital Universitário da Universidade Federal de Juiz de Fora",
@@ -2621,6 +2646,7 @@
   {
    "id": "hospital-das-clinicas-doutor-mario-ribei",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital das Clínicas Doutor Mário Ribeiro da Silveira",
    "sigla": null,
    "hospital": "Hospital das Clínicas Doutor Mário Ribeiro da Silveira",
@@ -2664,6 +2690,7 @@
   {
    "id": "enare-uftm",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Triângulo Mineiro",
    "sigla": "UFTM",
    "hospital": "Hospital de Clínicas da Universidade Federal do Triângulo Mineiro",
@@ -2779,6 +2806,7 @@
   {
    "id": "enare-ufu",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "UNIVERSIDADE FEDERAL DE UBERLÂNDIA - UFU",
    "sigla": "UFU",
    "hospital": "Hospital de Clínicas da Universidade Federal de Uberlândia",
@@ -2906,6 +2934,7 @@
   {
    "id": "enare-ufms",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL - UFMS",
    "sigla": "UFMS",
    "hospital": "Hospital Universitário Maria Aparecida Pedrossian - Humap-UFMS",
@@ -3039,6 +3068,7 @@
   {
    "id": "enare-ufmt",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "UNIVERSIDADE FEDERAL DE MATO GROSSO",
    "sigla": "UFMT",
    "hospital": "Hospital Universitário Júlio Müller",
@@ -3172,6 +3202,7 @@
   {
    "id": "cesupa-pa",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Centro Universitário do Estado do Pará",
    "sigla": "CESUPA",
    "hospital": "CENTRO UNIVERSITÁRIO DO ESTADO DO PARÁ - CESUPA",
@@ -3244,6 +3275,7 @@
   {
    "id": "uepa-pa-psu",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade do Estado do Pará",
    "sigla": "UEPA",
    "hospital": "SERVIÇO DE DERMATOLOGIA DA UNIV.DO ESTADO DO PARÁ - UEPA",
@@ -3330,6 +3362,7 @@
   {
    "id": "enare-ufpa",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Pará",
    "sigla": "UFPA",
    "hospital": "UNIVERSIDADE FEDERAL DO PARÁ",
@@ -3458,6 +3491,7 @@
   {
    "id": "cesed-unifacisa-pb",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "CESED - Centro de Ensino Superior e Desenvolvimento",
    "sigla": "CESED / UNIFACISA",
    "hospital": "CESED - Centro de Ensino Superior e Desenvolvimento",
@@ -3501,6 +3535,7 @@
   {
    "id": "enare-fpa-help",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Fundação Pedro Américo",
    "sigla": "FPA / HELP",
    "hospital": "Hospital de Ensino e Laboratórios de Pesquisa - HELP",
@@ -3581,6 +3616,7 @@
   {
    "id": "enare-ufcg",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "UNIVERSIDADE FEDERAL DE CAMPINA GRANDE",
    "sigla": "UFCG",
    "hospital": "Hospital Universitário Alcides Carneiro",
@@ -3673,6 +3709,7 @@
   {
    "id": "famene-jp-pb",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina Nova Esperança (em parceria com a Fundação José Leite de Souza)",
    "sigla": "FAMENE",
    "hospital": "FACULDADE DE MEDICINA NOVA ESPERANÇA - FAMENE - PB",
@@ -3740,6 +3777,7 @@
   {
    "id": "enare-ufpb",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "UNIVERSIDADE FEDERAL DA PARAIBA UFPB",
    "sigla": "UFPB",
    "hospital": "UFPB - HOSPITAL UNIVERSITÁRIO LAURO WANDERLEY",
@@ -3856,6 +3894,7 @@
   {
    "id": "ceder-pe",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "CENTRO DE ESTUDOS DERMATOLÓGICOS DE RECIFE-CEDER",
    "sigla": "CEDER",
    "hospital": "CENTRO DE ESTUDOS DERMATOLÓGICOS DE RECIFE-CEDER",
@@ -3899,6 +3938,7 @@
   {
    "id": "upe-huoc-sus-pe",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade de Pernambuco, Faculdade de Ciências Médicas (FCM/UPE), Campus Recife",
    "sigla": "FCM/UPE",
    "hospital": "FCM/UPE Campus Recife (provavelmente o HUOC, Hospital Universitário Oswaldo Cruz; o quadro não informa o hospital)",
@@ -4009,6 +4049,7 @@
   {
    "id": "hof-sus-pe",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Otávio de Freitas (SES-PE)",
    "sigla": "HOF",
    "hospital": "Hospital Otávio de Freitas",
@@ -4102,6 +4143,7 @@
   {
    "id": "imip-sus-pe",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto de Medicina Integral Prof. Fernando Figueira",
    "sigla": "IMIP",
    "hospital": "IMIP",
@@ -4224,6 +4266,7 @@
   {
    "id": "enare-ufpe",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Pernambuco",
    "sigla": "UFPE",
    "hospital": "Hospital das Clínicas Professor Romero Marques",
@@ -4381,6 +4424,7 @@
   {
    "id": "enare-hu-ufpi",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Universitário da Universidade Federal do Piauí",
    "sigla": "HU-UFPI",
    "hospital": "Hospital Universitário da Universidade Federal do Piauí",
@@ -4514,6 +4558,7 @@
   {
    "id": "enare-ams-apucarana",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Autarquia Municipal de Saúde de Apucarana",
    "sigla": "AMS Apucarana",
    "hospital": "HOSPITAL DE APUCARANA / AUTARQUIA MUNICIPAL DE SAÚDE APUCARANA - PR",
@@ -4618,6 +4663,7 @@
   {
    "id": "huop-unioeste-cascavel-amp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Estadual do Oeste do Paraná - Hospital Universitário do Oeste do Paraná",
    "sigla": "HUOP/UNIOESTE",
    "hospital": "Hospital Universitário do Oeste do Paraná",
@@ -4718,6 +4764,7 @@
   {
    "id": "hnsg-curitiba-amp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Nossa Senhora das Graças",
    "sigla": "HNSG",
    "hospital": "Hospital Nossa Senhora das Graças",
@@ -4794,6 +4841,7 @@
   {
    "id": "santacasa-curitiba-amp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Irmandade da Santa Casa de Misericórdia de Curitiba",
    "sigla": "HSCC",
    "hospital": "Hospital Santa Casa de Curitiba",
@@ -4894,6 +4942,7 @@
   {
    "id": "huem-mackenzie-curitiba",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Universitário Evangélico Mackenzie",
    "sigla": "HUEM",
    "hospital": "Hospital Universitário Evangélico Mackenzie",
@@ -4984,6 +5033,7 @@
   {
    "id": "enare-ufpr",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Paraná",
    "sigla": "UFPR",
    "hospital": "Complexo do Hospital de Clínicas da UFPR",
@@ -5135,6 +5185,7 @@
   {
    "id": "hu-uel-londrina",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Estadual de Londrina - Hospital Universitário Regional do Norte do Paraná",
    "sigla": "HU/UEL",
    "hospital": "Hospital Universitário Regional do Norte do Paraná",
@@ -5248,6 +5299,7 @@
   {
    "id": "hdspr-piraquara-amp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital de Dermatologia Sanitária do Paraná (SESA/FUNEAS)",
    "sigla": "HDSPR",
    "hospital": "Hospital de Dermatologia Sanitária do Paraná",
@@ -5332,6 +5384,7 @@
   {
    "id": "instituto-de-pos-graduacao-em-ciencias-d",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto de Pós-Graduação em Ciências da Saúde Izamar Milidiu da Silva",
    "sigla": null,
    "hospital": "Instituto de Pós-Graduação em Ciências da Saúde Izamar Milidiu da Silva",
@@ -5375,6 +5428,7 @@
   {
    "id": "heaa-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Escola Álvaro Alvim",
    "sigla": "HEAA",
    "hospital": "DERMATOLOGIA DO HOSPITAL ESCOLA ÁLVARO ALVIM",
@@ -5418,6 +5472,7 @@
   {
    "id": "enare-uff",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal Fluminense/Hospital Universitário Antonio Pedro",
    "sigla": "UFF",
    "hospital": "Hospital Universitário Antonio Pedro",
@@ -5573,8 +5628,53 @@
    }
   },
   {
+   "id": "uff-pos-rj",
+   "tipo": "pos",
+   "curso": "Especialização em Dermatologia (pós-graduação credenciada pela SBD)",
+   "instituicao": "Universidade Federal Fluminense – Faculdade de Medicina",
+   "sigla": "UFF",
+   "hospital": "Hospital Universitário Antônio Pedro (HUAP/UFF) – Pós-Graduação em Dermatologia",
+   "cidade": "Niterói",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "natureza": "federal",
+   "processo": "Pós Dermato UFF (Especialização HUAP) 2027",
+   "banca": null,
+   "grupo": "Pós Dermato UFF (Especialização HUAP) 2027",
+   "ciclo": {
+    "vagas": null,
+    "inscricao_inicio": null,
+    "inscricao_fim": null,
+    "prova_1a_fase": null,
+    "outras_etapas": [],
+    "resultado_previsto": null,
+    "taxa_reais": null,
+    "etapas_descricao": null,
+    "link_edital": null,
+    "link_inscricao": null,
+    "link_processo": null,
+    "fonte": null,
+    "selo": null
+   },
+   "historico": [],
+   "observacoes": "Credenciado pela SBD (consta como 'Hospital Universitário Antonio Pedro - UFF' em https://www.sbd.org.br/centros-de-servicos-credenciados/). Fica em Niterói, não na capital. A UFF seleciona pelo Edital Unificado dos Cursos de Especialização da Faculdade de Medicina; o da turma 2027 ainda não estava publicado em 01/12/2026. Referência do ciclo anterior (fonte oficial): turma 2026 teve 3 vagas em Dermatologia, inscrições de 05/01/2026 a 02/02/2026 e prova escrita discursiva em 24 e 25/02/2026 (10h às 13h), seguida de entrevista: https://www.editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20dos%20Cursos%20de%20Especializa%C3%A7%C3%A3o%20-%20CMM%2001.2025-%20%28%20Vagas%202026%29.pdf . Acompanhar editais.uff.br.",
+   "aviso": null,
+   "vagas_cnrm": null,
+   "vagas_cnrm_fonte": null,
+   "fonte_universo": null,
+   "lat": -22.8832,
+   "lon": -43.1034,
+   "ind": {
+    "capes": null,
+    "openalex": null,
+    "sbd": false,
+    "openalex_pendente": false
+   }
+  },
+  {
    "id": "enare-hca",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "HOSPITAL CENTRAL DA AERONÁUTICA",
    "sigla": "HCA",
    "hospital": "Hospital Central da Aeronáutica",
@@ -5667,6 +5767,7 @@
   {
    "id": "hcap-cbmerj-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Central Aristarcho Pessoa - Corpo de Bombeiros",
    "sigla": "HCAP / CBMERJ",
    "hospital": "HOSPITAL CENTRAL ARISTARCHO PESSOA (HCAP)",
@@ -5708,8 +5809,74 @@
    }
   },
   {
+   "id": "hcap-pos-rj",
+   "tipo": "pos",
+   "curso": "Pós-Graduação Lato Sensu em Dermatologia",
+   "instituicao": "Instituto Superior de Ciências da Saúde Carlos Chagas (ICC) – curso no Hospital Central Aristarcho Pessoa",
+   "sigla": "HCAP/ICC",
+   "hospital": "Hospital Central Aristarcho Pessoa (HCAP) – Serviço de Dermatologia",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "natureza": "privada",
+   "processo": "Pós Dermato HCAP (ICC) 2027",
+   "banca": "Instituto Superior de Ciências da Saúde Carlos Chagas (ICC)",
+   "grupo": "Pós Dermato HCAP (ICC) 2027",
+   "ciclo": {
+    "vagas": 1,
+    "inscricao_inicio": "2026-09-22",
+    "inscricao_fim": "2027-01-06",
+    "prova_1a_fase": "2027-01-11",
+    "outras_etapas": [
+     {
+      "etapa": "2ª fase: análise curricular e/ou entrevista (11h às 17h)",
+      "data": "2027-01-11"
+     },
+     {
+      "etapa": "Divulgação do resultado",
+      "data": "2027-01-12"
+     },
+     {
+      "etapa": "Matrícula (13 a 20/01/2027, 10h às 16h, sede do ICC)",
+      "data": "2027-01-13"
+     },
+     {
+      "etapa": "Chamadas complementares/reclassificação (até)",
+      "data": "2027-03-20"
+     },
+     {
+      "etapa": "Início do curso (7h)",
+      "data": "2027-03-01"
+     }
+    ],
+    "resultado_previsto": "2027-01-12",
+    "taxa_reais": 900,
+    "etapas_descricao": "1ª fase: prova de 55 questões de múltipla escolha, 11/01/2027 das 8h às 10h30, no Centro de Estudos do HCAP (nota 0–10, peso 2). Depois: análise curricular (0–10, peso 1) e entrevista (0–10, peso 1) no mesmo dia, das 11h às 17h. Nota final = média ponderada; aprovação com nota final mínima 7,0.",
+    "link_edital": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf",
+    "link_inscricao": "https://carloschagas.apprbs.com.br/geral",
+    "link_processo": "https://www.carloschagas.org.br/cursos/dermatologia-2/",
+    "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf",
+    "selo": "oficial"
+   },
+   "historico": [],
+   "observacoes": "Edital nº 49/2026, de 22/09/2026, do ICC (curso coordenado pela Profa. Mara Mazzillo, 3 anos, regime integral). A página do curso no ICC diz 'CHANCELADO PELA SBD' e o serviço 'Hospital Central Aristarcho Pessoa (HCAP)' consta na lista de credenciados da SBD (https://www.sbd.org.br/centros-de-servicos-credenciados/). O HCAP é o hospital do Corpo de Bombeiros (CBMERJ), mas nem o edital nem a página citam o CBMERJ; natureza 'privada' refere-se ao ICC, que oferece o curso. A página do curso informa início das inscrições em 21/09/2026; o edital diz 22/09/2026 (usado aqui). Vaga só para médicos brasileiros. Investimento: 36 parcelas de R$ 4.500,00 + 6 parcelas semestrais de R$ 3.500,00. O edital avisa que o curso lato sensu não é residência médica e não garante, por si só, registro de especialista.",
+   "aviso": null,
+   "vagas_cnrm": null,
+   "vagas_cnrm_fonte": null,
+   "fonte_universo": null,
+   "lat": -22.9129,
+   "lon": -43.2003,
+   "ind": {
+    "capes": null,
+    "openalex": null,
+    "sbd": false,
+    "openalex_pendente": false
+   }
+  },
+  {
    "id": "enare-hce",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Central do Exército",
    "sigla": "HCE",
    "hospital": "Hospital Central do Exército",
@@ -5800,8 +5967,82 @@
    }
   },
   {
+   "id": "hce-pos-rj",
+   "tipo": "pos",
+   "curso": "Pós-Graduação Lato Sensu em Dermatologia (UNIFASE em parceria com o Exército, no HCE)",
+   "instituicao": "Centro Universitário Arthur Sá Earp Neto (UNIFASE) / Hospital Central do Exército",
+   "sigla": "HCE/UNIFASE",
+   "hospital": "Hospital Central do Exército (HCE) – Serviço de Dermatologia Tropical",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "natureza": "privada",
+   "processo": "Pós Dermato HCE/UNIFASE 2027",
+   "banca": "UNIFASE (coordenação do curso no HCE)",
+   "grupo": "Pós Dermato HCE/UNIFASE 2027",
+   "ciclo": {
+    "vagas": 5,
+    "inscricao_inicio": "2026-11-16",
+    "inscricao_fim": "2027-01-22",
+    "prova_1a_fase": "2027-02-02",
+    "outras_etapas": [
+     {
+      "etapa": "Gabarito (após 17h)",
+      "data": "2027-02-02"
+     },
+     {
+      "etapa": "Recurso contra a prova objetiva",
+      "data": "2027-02-03"
+     },
+     {
+      "etapa": "Resultado da 1ª fase após recursos (após 17h)",
+      "data": "2027-02-05"
+     },
+     {
+      "etapa": "2ª fase: análise curricular e entrevista (9h às 12h)",
+      "data": "2027-02-16"
+     },
+     {
+      "etapa": "Resultado final (após 13h)",
+      "data": "2027-02-18"
+     },
+     {
+      "etapa": "Matrícula online (20 a 26/02/2027)",
+      "data": "2027-02-20"
+     },
+     {
+      "etapa": "Início das atividades no HCE",
+      "data": "2027-03-01"
+     }
+    ],
+    "resultado_previsto": "2027-02-18",
+    "taxa_reais": 315,
+    "etapas_descricao": "1ª fase (eliminatória): prova objetiva no HCE, 02/02/2027 das 10h às 12h (chegada às 9h, tolerância até 10h15), 30 questões de Clínica Médica (2 pontos cada, 60 pontos) + 10 de Inglês (1 ponto cada, 10 pontos); nota de corte 50 pontos. Os 15 primeiros vão à 2ª fase (classificatória): análise curricular e entrevista, até 10 pontos no total (até 3,0 da entrevista). Nota final máxima 80 pontos.",
+    "link_edital": "https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2027+.pdf",
+    "link_inscricao": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
+    "link_processo": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
+    "fonte": "https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2027+.pdf",
+    "selo": "oficial"
+   },
+   "historico": [],
+   "observacoes": "O edital diz que o Serviço de Dermatologia Tropical do HCE é credenciado pela SBD (também consta na lista da SBD como 'Hospital Central do Exército - RJ': https://www.sbd.org.br/centros-de-servicos-credenciados/). Curso em parceria com o Exército (1ª Região Militar), 3 anos, mínimo de 60 horas semanais. O PDF do edital está hospedado no CDN do site da UNIFASE e é o link oficial da página do curso. Investimento: 36 parcelas de R$ 3.400,00. Taxa de recurso R$ 60,00 por questão. Sem isenção da taxa de inscrição. Natureza 'privada' refere-se à UNIFASE (instituição que certifica e cobra mensalidade); o HCE é hospital militar federal.",
+   "aviso": null,
+   "vagas_cnrm": null,
+   "vagas_cnrm_fonte": null,
+   "fonte_universo": null,
+   "lat": -22.9129,
+   "lon": -43.2003,
+   "ind": {
+    "capes": null,
+    "openalex": null,
+    "sbd": false,
+    "openalex_pendente": false
+   }
+  },
+  {
    "id": "enare-hfag",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital de Força Aérea do Galeão",
    "sigla": "HFAG",
    "hospital": "Hospital de Força Aérea do Galeão",
@@ -5894,6 +6135,7 @@
   {
    "id": "enare-hfb",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Federal de Bonsucesso",
    "sigla": "HFB",
    "hospital": "Hospital Federal de Bonsucesso",
@@ -6014,6 +6256,7 @@
   {
    "id": "hfl-rj",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "HOSPITAL FEDERAL DA LAGOA",
    "sigla": "HFL",
    "hospital": "HOSPITAL FEDERAL DA LAGOA",
@@ -6057,6 +6300,7 @@
   {
    "id": "hnmd-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Naval Marcílio Dias - Marinha do Brasil",
    "sigla": "HNMD",
    "hospital": "Hospital Naval Marcílio Dias",
@@ -6109,6 +6353,7 @@
   {
    "id": "hospital-municipal-ronaldo-gazolla-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Municipal Ronaldo Gazolla",
    "sigla": null,
    "hospital": "Hospital Municipal Ronaldo Gazolla",
@@ -6152,6 +6397,7 @@
   {
    "id": "enare-huse",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Universitário dos Servidores do Estado",
    "sigla": "HUSE",
    "hospital": "Hospital Universitário dos Servidores do Estado",
@@ -6295,35 +6541,61 @@
    }
   },
   {
-   "id": "idprda-rj",
-   "tipo": "sbd",
-   "instituicao": "INSTITUTO DE DERMATOLOGIA PROF AZULAY",
+   "id": "azulay-pos-rj",
+   "tipo": "pos",
+   "curso": "Curso de Especialização em Dermatologia (pós-graduação, 8.640 horas, certificado pelo ICC)",
+   "instituicao": "Instituto de Dermatologia Prof. Rubem David Azulay – Santa Casa da Misericórdia do Rio de Janeiro",
    "sigla": "IDPRDA",
-   "hospital": "INSTITUTO DE DERMATOLOGIA PROF AZULAY",
+   "hospital": "Hospital Geral da Santa Casa da Misericórdia do Rio de Janeiro",
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "regiao": "Sudeste",
    "natureza": null,
-   "processo": null,
-   "banca": null,
-   "grupo": null,
+   "processo": "Pós Dermato Azulay (Santa Casa RJ) 2027",
+   "banca": "Instituto de Dermatologia Prof. Rubem David Azulay (IDPRDA)",
+   "grupo": "Pós Dermato Azulay (Santa Casa RJ) 2027",
    "ciclo": {
-    "vagas": null,
-    "inscricao_inicio": null,
-    "inscricao_fim": null,
-    "prova_1a_fase": null,
-    "outras_etapas": [],
-    "resultado_previsto": null,
-    "taxa_reais": null,
-    "etapas_descricao": null,
-    "link_edital": null,
+    "vagas": 11,
+    "inscricao_inicio": "2026-11-23",
+    "inscricao_fim": "2027-01-14",
+    "prova_1a_fase": "2027-01-15",
+    "outras_etapas": [
+     {
+      "etapa": "Lista de classificados para a 2ª fase (até)",
+      "data": "2027-01-16"
+     },
+     {
+      "etapa": "2ª fase: análise curricular presencial (8h às 16h)",
+      "data": "2027-01-18"
+     },
+     {
+      "etapa": "Resultado (até a noite de 19/01 no site; ou 21/01 no Instituto)",
+      "data": "2027-01-19"
+     },
+     {
+      "etapa": "Pré-matrícula (até)",
+      "data": "2027-01-19"
+     },
+     {
+      "etapa": "Matrícula presencial no ICC (19 a 26/01/2027)",
+      "data": "2027-01-19"
+     },
+     {
+      "etapa": "Início do curso",
+      "data": "2027-03-01"
+     }
+    ],
+    "resultado_previsto": "2027-01-19",
+    "taxa_reais": 1100,
+    "etapas_descricao": "1ª fase (eliminatória): prova teórica objetiva, 15/01/2027 das 8h às 10h30, no auditório do Hospital Geral da Santa Casa ou sala do 4º andar do Pavilhão São Miguel (local informado 48h antes), 50 questões (25 de Clínica Médica com peso 2 e 25 de Dermatologia com peso 1; máximo 75 pontos). Até 25 candidatos vão à 2ª fase (classificatória): análise curricular presencial, máximo 25 pontos (a banca pode atribuir até 3 pontos pela entrevista). Nota final = soma das duas etapas. Não há recursos.",
+    "link_edital": "https://santacasadermatoazulay.com.br/wp-content/uploads/2026/11/Edital-2027-brasileiros.docx",
     "link_inscricao": null,
-    "link_processo": null,
-    "fonte": null,
-    "selo": null
+    "link_processo": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/",
+    "fonte": "https://santacasadermatoazulay.com.br/wp-content/uploads/2026/11/Edital-2027-brasileiros.docx",
+    "selo": "oficial"
    },
    "historico": [],
-   "observacoes": "serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 12 no 1º ano, 13 no 2º, 14 no 3º (página SBD modificada em 2024-05-24)",
+   "observacoes": "O edital 2027 afirma que o IDPRDA é credenciado pela SBD (também consta na lista da SBD como 'Instituto de Dermatologia Prof Azulay': https://www.sbd.org.br/centros-de-servicos-credenciados/). Mudança em relação a 2026: o certificado agora é do Instituto Superior de Ciências da Saúde Carlos Chagas (ICC), não mais da PUC-Rio. Inscrição não é online: presencial no IDPRDA ou envio da documentação e do comprovante por e-mail (provaacessoazulay@gmail.com), de 23/11/2026 a 13/01/2027, ou só presencialmente em 14/01/2027. Taxa R$ 1.100,00 até 31/12/2026 e R$ 1.250,00 até 14/01/2027. Pré-matrícula R$ 4.800,00 (até 19/01); matrícula no ICC R$ 1.750,00; mensalidade R$ 4.800,00 (36 parcelas, reajuste anual pelo IPCA) + parcelas semestrais de R$ 1.750,00. Há edital separado para estrangeiros (4 vagas; o edital de 2026 tinha 11 brasileiros + 4 estrangeiros = 15), disponível na mesma página. Edital publicado em .docx no site oficial do Instituto. serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 12 no 1º ano, 13 no 2º, 14 no 3º (página SBD modificada em 2024-05-24)",
    "aviso": null,
    "vagas_cnrm": null,
    "vagas_cnrm_fonte": null,
@@ -6340,6 +6612,7 @@
   {
    "id": "ims-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto de Pós-Graduação em Ciências da Saúde Izamar Milidiu da Silva",
    "sigla": "Instituto IMS",
    "hospital": null,
@@ -6411,35 +6684,41 @@
    }
   },
   {
-   "id": "pgrj-rj",
-   "tipo": "sbd",
-   "instituicao": "POLICLÍNICA GERAL DO RIO DE JANEIRO",
+   "id": "pgrj-pos-rj",
+   "tipo": "pos",
+   "curso": "Curso de Pós-Graduação em Dermatologia",
+   "instituicao": "Policlínica Geral do Rio de Janeiro",
    "sigla": "PGRJ",
-   "hospital": "POLICLÍNICA GERAL DO RIO DE JANEIRO",
+   "hospital": "Hospital Geral da Policlínica Geral do Rio de Janeiro – Serviço de Dermatologia",
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
    "regiao": "Sudeste",
    "natureza": null,
-   "processo": null,
-   "banca": null,
-   "grupo": null,
+   "processo": "Pós Dermato Policlínica Geral RJ 2027",
+   "banca": "Serviço de Dermatologia da Policlínica Geral do Rio de Janeiro",
+   "grupo": "Pós Dermato Policlínica Geral RJ 2027",
    "ciclo": {
-    "vagas": null,
-    "inscricao_inicio": null,
-    "inscricao_fim": null,
-    "prova_1a_fase": null,
-    "outras_etapas": [],
+    "vagas": 6,
+    "inscricao_inicio": "2026-10-20",
+    "inscricao_fim": "2027-01-28",
+    "prova_1a_fase": "2027-01-29",
+    "outras_etapas": [
+     {
+      "etapa": "2ª fase: análise curricular presencial (13h30 às 19h)",
+      "data": "2027-01-29"
+     }
+    ],
     "resultado_previsto": null,
-    "taxa_reais": null,
-    "etapas_descricao": null,
-    "link_edital": null,
+    "taxa_reais": 950,
+    "etapas_descricao": "1ª fase (eliminatória): prova teórica, 29/01/2027 das 9h às 12h, no auditório (5º andar) do Instituto Carlos Chagas, Av. Beira Mar, 406, Centro; 30 questões de múltipla escolha (5 de Clínica Médica e 25 de Dermatologia, mesmo peso). Até 20 candidatos brasileiros vão à 2ª fase: análise curricular presencial no mesmo dia, das 13h30 às 19h. Nota final = soma das duas pontuações. Não há recursos.",
+    "link_edital": "https://sbdrj.org.br/wp-content/uploads/2026/10/EDITAL-PGRJ-2027.pdf",
     "link_inscricao": null,
-    "link_processo": null,
-    "fonte": null,
-    "selo": null
+    "link_processo": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/",
+    "fonte": "https://sbdrj.org.br/wp-content/uploads/2026/10/EDITAL-PGRJ-2027.pdf",
+    "selo": "oficial"
    },
    "historico": [],
-   "observacoes": "serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 6 no 1º ano, 6 no 2º, 6 no 3º (página SBD modificada em 2024-05-24)",
+   "observacoes": "O edital afirma que o serviço é credenciado pela SBD e oferece 6 vagas anuais para brasileiros (também consta na lista da SBD: https://www.sbd.org.br/centros-de-servicos-credenciados/). Taxa R$ 950,00 até 11/12/2026 e R$ 1.000,00 até 28/01/2027; pagamento por depósito/transferência; inscrição presencial na Secretaria do Serviço ou por SEDEX (não há inscrição online). Pré-requisito: CRM definitivo ou provisório. Na matrícula, taxa única de valor igual à mensalidade (valor da mensalidade não informado). O edital escreve '29/01/2026' para a análise curricular, mas diz 'no próprio dia' da prova: data registrada como 29/01/2027. Edital publicado no site da SBD-RJ. serviço credenciado SBD; não localizei ato da CNRM 2021-2026 para Dermatologia nesta instituição — vínculo como residência MEC NÃO confirmado (pode ser residência MEC com ato anterior a 2021, ou curso de especialização credenciado SBD que não é residência MEC) | SBD lista residentes/especializandos em curso: 6 no 1º ano, 6 no 2º, 6 no 3º (página SBD modificada em 2024-05-24)",
    "aviso": null,
    "vagas_cnrm": null,
    "vagas_cnrm_fonte": null,
@@ -6456,6 +6735,7 @@
   {
    "id": "enare-sms-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Secretaria Municipal de Saúde do Rio de Janeiro",
    "sigla": "SMS-RJ",
    "hospital": null,
@@ -6558,8 +6838,86 @@
    }
   },
   {
+   "id": "uerj-pos-rj",
+   "tipo": "pos",
+   "curso": "Curso de Especialização em Dermatologia (pós-graduação lato sensu)",
+   "instituicao": "Universidade do Estado do Rio de Janeiro – Faculdade de Ciências Médicas",
+   "sigla": "UERJ",
+   "hospital": "Hospital Universitário Pedro Ernesto (HUPE/UERJ) – Serviço de Dermatologia",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "natureza": "estadual",
+   "processo": "Pós Dermato UERJ (Especialização FCM/HUPE) 2027",
+   "banca": "Comissão de Seleção do Curso de Especialização em Dermatologia (FCM/UERJ); inscrição e taxa via CEPUERJ",
+   "grupo": "Pós Dermato UERJ (Especialização FCM/HUPE) 2027",
+   "ciclo": {
+    "vagas": 6,
+    "inscricao_inicio": "2026-11-01",
+    "inscricao_fim": "2026-11-30",
+    "prova_1a_fase": "2027-01-06",
+    "outras_etapas": [
+     {
+      "etapa": "Resultado da prova escrita (15h30)",
+      "data": "2027-01-06"
+     },
+     {
+      "etapa": "Prova de suficiência em inglês (9h às 10h)",
+      "data": "2027-01-11"
+     },
+     {
+      "etapa": "2ª fase: entrevista e análise do Curriculum Vitae (10h às 15h30)",
+      "data": "2027-01-11"
+     },
+     {
+      "etapa": "Pontuação final (10h)",
+      "data": "2027-01-21"
+     },
+     {
+      "etapa": "Resultado final após recursos (17h)",
+      "data": "2027-01-22"
+     },
+     {
+      "etapa": "Matrícula (9h às 13h)",
+      "data": "2027-01-25"
+     },
+     {
+      "etapa": "Matrícula dos reclassificados (9h às 13h)",
+      "data": "2027-02-01"
+     },
+     {
+      "etapa": "Início do curso",
+      "data": "2027-03-01"
+     }
+    ],
+    "resultado_previsto": "2027-01-22",
+    "taxa_reais": 300,
+    "etapas_descricao": "1ª fase: prova escrita de múltipla escolha, eliminatória, 06/01/2027 das 9h às 11h30 (local a definir), 50 questões (35 de Clínica Médica e 15 de Dermatologia), nota mínima 7,0. Depois: prova de compreensão de texto em inglês (eliminatória, mínimo 7,0), entrevista (0–10, mínimo 7,0) e análise do Curriculum Vitae (0–10). Só os 24 primeiros aprovados na escrita vão à entrevista. Média final ponderada: escrita 50%, inglês 20%, entrevista 20%, currículo 10%; média mínima 7,0.",
+    "link_edital": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf",
+    "link_inscricao": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
+    "link_processo": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
+    "fonte": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf",
+    "selo": "oficial"
+   },
+   "historico": [],
+   "observacoes": "Credenciado pela SBD: o serviço 'Hospital Universitário Pedro Ernesto - UERJ' consta na lista de centros credenciados da SBD (https://www.sbd.org.br/centros-de-servicos-credenciados/); o edital em si não cita a SBD. Não confundir com a residência médica da UERJ (Cepuerj, prova em 01/11/2026). Vagas: 2 cotistas (Leis estaduais 6.914/2014 e 6.959/2015) + 4 ampla concorrência, mais 1 vaga supranumerária para servidores da UERJ (PQIS-UERJ, isenta de taxas). Inscrição em 2 etapas: online no CEPUERJ (01 a 30/11/2026, já encerrada em 01/12/2026) e envio da documentação por formulário até 06/01/2027 às 8h (o texto do item III.1.2 diz '6 de janeiro de 2026', erro evidente; o calendário do edital diz 01/11/2026 até 06/01/2027). Taxa de matrícula R$ 830,00; mensalidade R$ 4.329,00 (12 parcelas por ano, 3 anos; curso de 01/03/2027 a 28/02/2030, seg a sex 8h às 17h). Edital também publicado no CEPUERJ como '2027_EDITAL_DERMATOLOGIA_1.docx_17.07.26'.",
+   "aviso": null,
+   "vagas_cnrm": null,
+   "vagas_cnrm_fonte": null,
+   "fonte_universo": null,
+   "lat": -22.9129,
+   "lon": -43.2003,
+   "ind": {
+    "capes": null,
+    "openalex": null,
+    "sbd": false,
+    "openalex_pendente": false
+   }
+  },
+  {
    "id": "uerj-hupe-rj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade do Estado do Rio de Janeiro - Faculdade de Ciências Médicas",
    "sigla": "UERJ",
    "hospital": "Hospital Universitário Pedro Ernesto (HUPE)",
@@ -6692,6 +7050,7 @@
   {
    "id": "enare-ufrj",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Rio de Janeiro",
    "sigla": "UFRJ",
    "hospital": "Hospital Universitário Clementino Fraga Filho - HUCFF",
@@ -6823,8 +7182,53 @@
    }
   },
   {
+   "id": "ufrj-pos-rj",
+   "tipo": "pos",
+   "curso": "Especialização em Dermatologia (pós-graduação credenciada pela SBD)",
+   "instituicao": "Universidade Federal do Rio de Janeiro – Faculdade de Medicina",
+   "sigla": "UFRJ",
+   "hospital": "Hospital Universitário Clementino Fraga Filho (HUCFF/UFRJ) – Serviço de Dermatologia",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "regiao": "Sudeste",
+   "natureza": "federal",
+   "processo": "Pós Dermato UFRJ (Especialização HUCFF) 2027",
+   "banca": null,
+   "grupo": "Pós Dermato UFRJ (Especialização HUCFF) 2027",
+   "ciclo": {
+    "vagas": null,
+    "inscricao_inicio": null,
+    "inscricao_fim": null,
+    "prova_1a_fase": null,
+    "outras_etapas": [],
+    "resultado_previsto": null,
+    "taxa_reais": null,
+    "etapas_descricao": null,
+    "link_edital": null,
+    "link_inscricao": null,
+    "link_processo": null,
+    "fonte": null,
+    "selo": null
+   },
+   "historico": [],
+   "observacoes": "Credenciado pela SBD (consta como 'Hospital Universitário Clementino Fraga Filho-UFRJ' em https://www.sbd.org.br/centros-de-servicos-credenciados/). Edital para a turma 2027 ainda não publicado em 01/12/2026. Referência do ciclo anterior (fonte oficial): o edital da turma 2026 (Edital nº 1130/2025) saiu em 25/11/2025 e foi divulgado no site da FM/UFRJ em 03/12/2025, com inscrições prorrogadas (Edital nº 12/2026) e resultado em 13/01/2026: https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao/1910-processo-seletivo-para-o-curso-de-especializacao-em-dermatologia-2026-edital-n-1130-2025 . Acompanhar medicina.ufrj.br (Informes da Pós-Graduação) e hucff.ufrj.br/editais.",
+   "aviso": null,
+   "vagas_cnrm": null,
+   "vagas_cnrm_fonte": null,
+   "fonte_universo": null,
+   "lat": -22.9129,
+   "lon": -43.2003,
+   "ind": {
+    "capes": null,
+    "openalex": null,
+    "sbd": false,
+    "openalex_pendente": false
+   }
+  },
+  {
    "id": "enare-unirio",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Estado do Rio de Janeiro",
    "sigla": "UNIRIO",
    "hospital": "Hospital Universitário dos Servidores do Estado",
@@ -6970,6 +7374,7 @@
   {
    "id": "enare-ufrn",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal do Rio Grande do Norte",
    "sigla": "UFRN",
    "hospital": "Hospital Universitário Onofre Lopes",
@@ -7109,6 +7514,7 @@
   {
    "id": "hsvp-passofundo-uffs-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital São Vicente de Paulo (UFFS)",
    "sigla": "HSVP/UFFS",
    "hospital": "Hospital São Vicente de Paulo",
@@ -7213,6 +7619,7 @@
   {
    "id": "ghc-conceicao-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Grupo Hospitalar Conceição - Hospital Nossa Senhora da Conceição",
    "sigla": "GHC/HNSC",
    "hospital": "Hospital Nossa Senhora da Conceição",
@@ -7293,6 +7700,7 @@
   {
    "id": "hcpa-portoalegre",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital de Clínicas de Porto Alegre",
    "sigla": "HCPA",
    "hospital": "Hospital de Clínicas de Porto Alegre",
@@ -7446,6 +7854,7 @@
   {
    "id": "hsl-pucrs-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital São Lucas da PUCRS",
    "sigla": "HSL-PUCRS",
    "hospital": "Hospital São Lucas da PUCRS",
@@ -7561,6 +7970,7 @@
   {
    "id": "ufcspa-santacasa-poa",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Ciências da Saúde de Porto Alegre / Irmandade Santa Casa de Misericórdia de Porto Alegre",
    "sigla": "UFCSPA/Santa Casa",
    "hospital": "Santa Casa de Porto Alegre",
@@ -7693,6 +8103,7 @@
   {
    "id": "husm-ufsm-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Santa Maria - Hospital Universitário de Santa Maria",
    "sigla": "UFSM/HUSM",
    "hospital": "Hospital Universitário de Santa Maria",
@@ -7797,6 +8208,7 @@
   {
    "id": "hu-ufsc-florianopolis-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Santa Catarina - Hospital Universitário Polydoro Ernani de São Thiago",
    "sigla": "HU-UFSC",
    "hospital": "Hospital Universitário da UFSC",
@@ -7918,6 +8330,7 @@
   {
    "id": "univali-itajai-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade do Vale do Itajaí",
    "sigla": "UNIVALI",
    "hospital": "Fundação Universidade do Vale do Itajaí",
@@ -7982,6 +8395,7 @@
   {
    "id": "hst-saopedrodealcantara-amrigs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Santa Teresa - SES/SC",
    "sigla": "HST",
    "hospital": "Hospital Santa Teresa",
@@ -8082,6 +8496,7 @@
   {
    "id": "enare-ufs",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de Sergipe",
    "sigla": "UFS",
    "hospital": "Hospital Universitário de Sergipe",
@@ -8215,6 +8630,7 @@
   {
    "id": "associacao-hospitalar-filhas-de-nossa-se",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Associação Hospitalar Filhas de Nossa Senhora do Monte Calvário - Hospital Santa Virgínia",
    "sigla": null,
    "hospital": "Associação Hospitalar Filhas de Nossa Senhora do Monte Calvário - Hospital Santa Virgínia",
@@ -8258,6 +8674,7 @@
   {
    "id": "unifai-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Centro Universitário de Adamantina - UNIFAI",
    "sigla": "UNIFAI",
    "hospital": "Centro Universitário de Adamantina - UNIFAI",
@@ -8301,6 +8718,7 @@
   {
    "id": "sussp-santa-casa-barretos",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Santa Casa de Misericórdia de Barretos",
    "sigla": "SUS-SP",
    "hospital": "Santa Casa de Misericórdia de Barretos",
@@ -8378,6 +8796,7 @@
   {
    "id": "sussp-ilsl-bauru",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto Lauro de Souza Lima",
    "sigla": "SUS-SP",
    "hospital": "Instituto Lauro de Souza Lima",
@@ -8459,6 +8878,7 @@
   {
    "id": "unesp-botucatu",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina de Botucatu – UNESP",
    "sigla": "FMB-UNESP",
    "hospital": "Hospital das Clínicas da Faculdade de Medicina de Botucatu",
@@ -8589,6 +9009,7 @@
   {
    "id": "puc-campinas",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital PUC-Campinas \"Celso Pierro\" / Pontifícia Universidade Católica de Campinas",
    "sigla": "PUC-Campinas",
    "hospital": "Hospital PUC-Campinas Celso Pierro",
@@ -8645,6 +9066,7 @@
   {
    "id": "unicamp-campinas",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Estadual de Campinas – Faculdade de Ciências Médicas",
    "sigla": "UNICAMP",
    "hospital": "Hospital de Clínicas da Unicamp",
@@ -8794,6 +9216,7 @@
   {
    "id": "sussp-padre-bento-guarulhos",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Complexo Hospitalar Padre Bento de Guarulhos",
    "sigla": "SUS-SP",
    "hospital": "Complexo Hospitalar Padre Bento de Guarulhos",
@@ -8871,6 +9294,7 @@
   {
    "id": "sussp-fmj-jundiai",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina de Jundiaí",
    "sigla": "SUS-SP",
    "hospital": "Faculdade de Medicina de Jundiaí (hospital não especificado no quadro de vagas)",
@@ -8965,6 +9389,7 @@
   {
    "id": "famema-marilia",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina de Marília",
    "sigla": "FAMEMA",
    "hospital": "Hospital das Clínicas de Marília",
@@ -9058,6 +9483,7 @@
   {
    "id": "enare-umc",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Fundação de Amparo ao Ensino e Pesquisa - Universidade de Mogi das Cruzes",
    "sigla": "FAEP-UMC",
    "hospital": "Instituto Central de Saúde - Policlínica",
@@ -9150,6 +9576,7 @@
   {
    "id": "hospital-regional-de-presidente-prudente",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Regional de Presidente Prudente",
    "sigla": null,
    "hospital": "Hospital Regional de Presidente Prudente",
@@ -9234,6 +9661,7 @@
   {
    "id": "unoeste-sp",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "UNIVERSIDADE DO OESTE PAULISTA - UNOESTE",
    "sigla": "UNOESTE",
    "hospital": "UNIVERSIDADE DO OESTE PAULISTA - UNOESTE",
@@ -9277,6 +9705,7 @@
   {
    "id": "hcfmrp-usp-ribeirao",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da USP",
    "sigla": "HCFMRP-USP",
    "hospital": "Hospital das Clínicas da FMRP-USP",
@@ -9430,6 +9859,7 @@
   {
    "id": "fmabc-sp",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "FACULDADE DE MEDICINA DO ABC",
    "sigla": "FMABC",
    "hospital": "FACULDADE DE MEDICINA DO ABC",
@@ -9473,6 +9903,7 @@
   {
    "id": "unilus-sp",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "FUNDAÇÃO LUSÍADA - CENTRO UNIVERSITÁRIO LUSÍADA",
    "sigla": "UNILUS",
    "hospital": "FUNDAÇÃO LUSÍADA - CENTRO UNIVERSITÁRIO LUSÍADA",
@@ -9516,6 +9947,7 @@
   {
    "id": "famerp-rio-preto",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina de São José do Rio Preto",
    "sigla": "FAMERP",
    "hospital": "Hospital de Base de São José do Rio Preto (complexo FAMERP/FUNFARME)",
@@ -9621,6 +10053,7 @@
   {
    "id": "scm-sao-jose-dos-campos-sp",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "SANTA CASA DE MISERICÓRDIA DE SÃO JOSÉ DOS CAMPOS",
    "sigla": "SCM São José dos Campos",
    "hospital": "SANTA CASA DE MISERICÓRDIA DE SÃO JOSÉ DOS CAMPOS",
@@ -9664,6 +10097,7 @@
   {
    "id": "hcfmusp-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Faculdade de Medicina da Universidade de São Paulo / Hospital das Clínicas da FMUSP",
    "sigla": "HC-FMUSP",
    "hospital": "Hospital das Clínicas da FMUSP",
@@ -9819,6 +10253,7 @@
   {
    "id": "hfasp-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital de Força Aérea de São Paulo (seleção unificada FAUSCS/USCS)",
    "sigla": "HFASP",
    "hospital": "Hospital de Força Aérea de São Paulo",
@@ -9908,6 +10343,7 @@
   {
    "id": "sirio-libanes-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Sírio-Libanês",
    "sigla": "HSL",
    "hospital": "Hospital Sírio-Libanês",
@@ -10014,6 +10450,7 @@
   {
    "id": "enare-hspm-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital do Servidor Público Municipal",
    "sigla": "HSPM",
    "hospital": "Hospital do Servidor Público Municipal",
@@ -10110,6 +10547,7 @@
   {
    "id": "iamspe-hspe-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Instituto de Assistência Médica ao Servidor Público Estadual",
    "sigla": "IAMSPE",
    "hospital": "Hospital do Servidor Público Estadual (HSPE)",
@@ -10228,6 +10666,7 @@
   {
    "id": "scmsp-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Irmandade da Santa Casa de Misericórdia de São Paulo",
    "sigla": "ISCMSP",
    "hospital": "Santa Casa de São Paulo",
@@ -10340,6 +10779,7 @@
   {
    "id": "sussp-heliopolis-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Heliópolis (UGA-I)",
    "sigla": "SUS-SP",
    "hospital": "Hospital Heliópolis",
@@ -10417,6 +10857,7 @@
   {
    "id": "sussp-ipiranga-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Hospital Ipiranga",
    "sigla": "SUS-SP",
    "hospital": "Hospital Ipiranga",
@@ -10494,6 +10935,7 @@
   {
    "id": "sussp-unisa-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Santo Amaro – UNISA",
    "sigla": "SUS-SP",
    "hospital": "Serviço da UNISA (hospital não especificado no edital)",
@@ -10588,6 +11030,7 @@
   {
    "id": "unifesp-epm-sp",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Universidade Federal de São Paulo – Escola Paulista de Medicina",
    "sigla": "UNIFESP/EPM",
    "hospital": "Hospital São Paulo (EPM-UNIFESP)",
@@ -10714,6 +11157,7 @@
   {
    "id": "pucsp-sorocaba",
    "tipo": "mec",
+   "curso": null,
    "instituicao": "Pontifícia Universidade Católica de São Paulo – Faculdade de Ciências Médicas e da Saúde (Campus Sorocaba)",
    "sigla": "PUC-SP",
    "hospital": "Hospital Santa Lucinda / Conjunto Hospitalar de Sorocaba",
@@ -10822,6 +11266,7 @@
   {
    "id": "hut-sp",
    "tipo": "sbd",
+   "curso": null,
    "instituicao": "HOSPITAL UNIVERSITÁRIO DE TAUBATÉ",
    "sigla": "HUT",
    "hospital": "HOSPITAL UNIVERSITÁRIO DE TAUBATÉ",
@@ -10920,6 +11365,16 @@
   "[n-ne-co] Hospital Geral de Goiânia (HGG/SES-GO): não tem vaga de Dermatologia no Edital 24/2026 da SES-GO 2027; a única vaga de Dermatologia da SES-GO é a do HDT.",
   "[n-ne-co] Hospital das Forças Armadas (HFA, Brasília) e outros serviços privados ou militares do DF: não localizei processo de Dermatologia para 2027 (busca limitada).",
   "[n-ne-co] Centro-Oeste: não localizei nenhuma nota de corte oficial de Dermatologia (SES-DF, SES-GO, PSU-GO). O histórico de 2025 não foi coletado.",
+  "[pos-sbd-rj] UFRJ: edital da turma 2027 da Especialização em Dermatologia (HUCFF) não publicado até 01/12/2026; no ciclo anterior o edital saiu em 25/11/2025 (divulgado em 03/12/2025). Ciclo 2027 todo null.",
+  "[pos-sbd-rj] UFF: Edital Unificado das Especializações da FM (turma 2027) não publicado até 01/12/2026; no ciclo anterior inscrições foram de 05/01 a 02/02/2026 e prova em 24–25/02/2026. Ciclo 2027 todo null.",
+  "[pos-sbd-rj] PGRJ: edital não traz data de divulgação do resultado nem de matrícula, nem valor da mensalidade; resultado_previsto = null.",
+  "[pos-sbd-rj] PGRJ e Azulay: inscrição não é online (presencial, SEDEX ou e-mail); link_inscricao = null.",
+  "[pos-sbd-rj] PGRJ e Azulay: natureza jurídica não informada nas fontes consultadas; natureza = null.",
+  "[pos-sbd-rj] UERJ: o edital não menciona credenciamento SBD; o credenciamento foi confirmado só pela lista de serviços da SBD. Local da prova escrita 'a definir'.",
+  "[pos-sbd-rj] UERJ: inscrições online encerradas em 30/11/2026 (antes desta coleta).",
+  "[pos-sbd-rj] HCAP: nem o edital nem a página do ICC citam o Corpo de Bombeiros (CBMERJ); o vínculo do hospital com o CBMERJ não foi verificado em fonte desta coleta.",
+  "[pos-sbd-rj] Histórico (2026/2025) não coletado: o brief permite vazio.",
+  "[pos-sbd-rj] Outros serviços do RJ credenciados pela SBD e fora da lista pedida (Hospital Central da Aeronáutica, Hospital Federal da Lagoa, Hospital Federal de Bonsucesso, Hospital de Força Aérea do Galeão, Hospital Naval Marcílio Dias, HUSE/UNIRIO, Hospital Escola Álvaro Alvim em Campos): não pesquisados.",
   "[sp] HSPM (Hospital do Servidor Público Municipal): edital 2027 não localizado, nem no site da Prefeitura nem em agregadores; ciclo_2027 todo null.",
   "[sp] Concorrência 2027 oficial não localizada para UNIFESP, Unesp-Botucatu, SUS-SP (que não publica por instituição), Santa Casa SP, IAMSPE, PUC-Campinas, FAMEMA, HFASP e Sírio-Libanês.",
   "[sp] Notas de corte oficiais (último aprovado) não coletadas para nenhum programa; histórico 2025 não coletado.",
@@ -13589,6 +14044,78 @@
     }
    ],
    "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/6d68d837-182b-4d2b-a7b6-66e35f318dbc.pdf"
+  },
+  {
+   "id": "uff-pos-rj",
+   "grupo": "Pós Dermato UFF (Especialização HUAP) 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": null
+  },
+  {
+   "id": "hcap-pos-rj",
+   "grupo": "Pós Dermato HCAP (ICC) 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf"
+  },
+  {
+   "id": "hce-pos-rj",
+   "grupo": "Pós Dermato HCE/UNIFASE 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": "https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2027+.pdf"
+  },
+  {
+   "id": "azulay-pos-rj",
+   "grupo": "Pós Dermato Azulay (Santa Casa RJ) 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": "https://santacasadermatoazulay.com.br/wp-content/uploads/2026/11/Edital-2027-brasileiros.docx"
+  },
+  {
+   "id": "pgrj-pos-rj",
+   "grupo": "Pós Dermato Policlínica Geral RJ 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": "https://sbdrj.org.br/wp-content/uploads/2026/10/EDITAL-PGRJ-2027.pdf"
+  },
+  {
+   "id": "uerj-pos-rj",
+   "grupo": "Pós Dermato UERJ (Especialização FCM/HUPE) 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf"
+  },
+  {
+   "id": "ufrj-pos-rj",
+   "grupo": "Pós Dermato UFRJ (Especialização HUCFF) 2027",
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": null
+  },
+  {
+   "id": "hcap-cbmerj-rj",
+   "grupo": null,
+   "data": "2026-12-01",
+   "tipo": "novo",
+   "campos": [],
+   "det": [],
+   "fonte": null
   }
  ],
  "comunicados": [
@@ -14077,8 +14604,8 @@
   "data": "2026-11-30",
   "visitados": 35,
   "erros": [
-   "HU/UEL 2027",
    "HNMD (Marinha) 2027",
+   "HU/UEL 2027",
    "UERJ 2027",
    "PUC-Campinas 2027"
   ]

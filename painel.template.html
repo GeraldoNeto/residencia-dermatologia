@@ -624,6 +624,8 @@ main:focus{outline:none}
 .dlg input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
 .dlg .sub{font-size:13px;color:var(--muted);margin-top:8px}
 .cod-msg{min-height:1.2em;font-weight:600;color:var(--accent)}
+/* especialização (pós SBD) */
+.pill.pos-pill{color:var(--teal);background:var(--teal-soft);font-size:11.5px;padding:1px 8px;vertical-align:1px}
 /* seletor de tema */
 .tema{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:2px;gap:2px;margin-bottom:8px;background:var(--surface-2)}
 .tema button{font:inherit;font-size:12.5px;font-weight:600;color:var(--muted);background:none;border:0;border-radius:99px;padding:4px 11px;cursor:pointer;min-height:28px;display:inline-flex;align-items:center;gap:5px}
@@ -689,6 +691,7 @@ const TEMA_UI = (() => {
     <div class="campo extra"><label for="f-cv">Concorrência</label><select id="f-cv">
       <option value="">Todas</option><option value="baixa">Baixa</option><option value="media">Média</option><option value="alta">Alta</option><option value="muito">Muito alta</option><option value="sem">Sem dado publicado</option></select></div>
     <div class="campo extra"><label for="f-ano">Ano dos dados de concorrência</label><select id="f-ano"><option value="">Mais recente</option></select></div>
+    <div class="campo extra"><label for="f-curso">Tipo de curso</label><select id="f-curso"><option value="">Residência e especialização</option><option value="mec">Só residência médica (MEC)</option><option value="pos">Só especialização (pós SBD)</option></select></div>
     <div class="campo extra"><label for="f-banca">Processo seletivo</label><select id="f-banca"><option value="">Todos</option></select></div>
     <label class="chk"><input type="checkbox" id="f-fav"> Só minha lista ★</label>
     <label class="chk extra"><input type="checkbox" id="f-sbd"> Mostrar também serviços sem confirmação do MEC</label>
@@ -918,7 +921,7 @@ const abreA = id => `data-abre="${esc(id)}" role="button" tabindex="0"`;
 const legBt = (campo, k, html) => `<button type="button" class="leg-bt" data-ir="${esc(JSON.stringify({f: {[campo]: k}, alterna: true}))}" aria-pressed="${F[campo] === k}">${html}</button>`;
 const maisHTML = (k, n, tot) => n < tot ? `<div class="mais"><span class="sub">Mostrando ${n} de ${tot}</span><button type="button" class="btn" data-mais="${k}">Mostrar mais ${Math.min(PASSO, tot - n)}</button><button type="button" class="btn" data-mais="${k}" data-todos="1">Mostrar todos</button></div>` : '';
 function sincF() {
-  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca']) $('#f-' + k).value = F[k] || '';
+  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca','curso']) $('#f-' + k).value = F[k] || '';
   $('#f-fav').checked = !!F.fav; $('#f-sbd').checked = !!F.sbd;
   store.set('derma-filtros', F); calcQuartis(F.ano); nLista = nRank = nCh = nCorte = PASSO;
 }
@@ -941,7 +944,7 @@ function ir(o) {
   fechaFicha(true);
   if (o.v && o.v !== vista) { if (empilhada) { history.replaceState(null, '', '#' + o.v); mostra(o.v); } else location.hash = o.v; } else render();
 }
-const ROT_F = {busca: 'Busca', regiao: 'Região', uf: 'Estado', situacao: 'Situação', cv: 'Concorrência', ano: 'Ano da concorrência', banca: 'Processo'};
+const ROT_F = {busca: 'Busca', regiao: 'Região', uf: 'Estado', situacao: 'Situação', cv: 'Concorrência', ano: 'Ano da concorrência', banca: 'Processo', curso: 'Tipo de curso'};
 function rChips() {
   $('#chips').innerHTML = Object.keys(ROT_F).filter(k => F[k]).map(k => {
     const el = $('#f-' + k), t = el.tagName === 'SELECT' ? (el.selectedOptions[0]?.textContent || F[k]) : F[k];
@@ -999,7 +1002,7 @@ const selo = (s, txt) => s === 'oficial' ? `<span class="selo oficial">${txt || 
 const valSelo = (v, s) => v == null || v === '' ? 'nd' : (s || 'nd');
 
 /* ---------- filtros ---------- */
-const F = Object.assign({busca:'', regiao:'', uf:'', situacao:'', cv:'', ano:'', banca:'', fav:false, sbd:false}, store.get('derma-filtros', {}));
+const F = Object.assign({busca:'', regiao:'', uf:'', situacao:'', cv:'', ano:'', banca:'', curso:'', fav:false, sbd:false}, store.get('derma-filtros', {}));
 function opcoes() {
   const add = (sel, vals) => { const el = $(sel); vals.forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; el.appendChild(o); }); };
   const reg = [...new Set(P.map(p => p.regiao).filter(Boolean))].sort();
@@ -1010,7 +1013,7 @@ function opcoes() {
   add('#f-ano', anos.map(a => [a, `Ingresso ${a}`]));
   const bancas = [...new Set(P.map(p => p.grupo).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'pt-BR'));
   add('#f-banca', bancas.map(b => [b, b]));
-  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca']) $('#f-' + k).value = F[k] || '';
+  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca','curso']) $('#f-' + k).value = F[k] || '';
   $('#f-fav').checked = !!F.fav; $('#f-sbd').checked = !!F.sbd;
 }
 function filtrados() {
@@ -1020,6 +1023,7 @@ function filtrados() {
     if (F.regiao && p.regiao !== F.regiao) return false;
     if (F.uf && p.uf !== F.uf) return false;
     if (F.banca && p.grupo !== F.banca) return false;
+    if (F.curso && p.tipo !== F.curso) return false;
     if (F.fav && !fav.has(p.id)) return false;
     if (F.situacao && situacao(p).k !== F.situacao) return false;
     if (F.cv && faixa(cvDe(p, F.ano)).k !== F.cv) return false;
@@ -1028,7 +1032,7 @@ function filtrados() {
   });
 }
 function lerFiltros() {
-  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca']) F[k] = $('#f-' + k).value;
+  for (const k of ['busca','regiao','uf','situacao','cv','ano','banca','curso']) F[k] = $('#f-' + k).value;
   F.fav = $('#f-fav').checked; F.sbd = $('#f-sbd').checked;
   store.set('derma-filtros', F);
   calcQuartis(F.ano);
@@ -1053,16 +1057,17 @@ function rGuia() {
 }
 function rVisao(L) {
   rGuia();
-  const residencias = L.filter(p => p.tipo !== 'sbd');
-  const comVagas = L.filter(p => p.ciclo?.vagas != null);
+  const residencias = L.filter(p => p.tipo === 'mec'), especializ = L.filter(p => p.tipo === 'pos');
+  const comVagas = residencias.filter(p => p.ciclo?.vagas != null);
+  const vagasPos = especializ.reduce((s, p) => s + (p.ciclo?.vagas || 0), 0);
   const totVagas = comVagas.reduce((s, p) => s + p.ciclo.vagas, 0);
   const abertas = L.filter(p => situacao(p).k === 'aberta');
   const provas = L.filter(p => p.ciclo?.prova_1a_fase && dias(p.ciclo.prova_1a_fase) >= 0).sort((a,b) => dias(a.ciclo.prova_1a_fase) - dias(b.ciclo.prova_1a_fase));
   const prox = provas[0];
   const semEdital = L.filter(p => situacao(p).k === 'sem').length;
   $('#kpis').innerHTML = `
-    <div class="kpi" ${irA({v:'programas'})}><span class="v">${residencias.length}</span> <span class="l">Programas de residência</span> <span class="s">${L.length - residencias.length ? `+ ${L.length - residencias.length} serviços SBD sem ato MEC confirmado · ` : ''}${semEdital} sem edital 2027 localizado</span> <span class="ir">Ver a lista <span aria-hidden="true">→</span></span></div>
-    <div class="kpi" ${irA({v:'programas', ord:{k:'vagas', dir:-1}})}><span class="v">${fN(totVagas)}</span> <span class="l">Vagas publicadas para 2027</span> <span class="s">em ${comVagas.length} programas com número divulgado</span> <span class="ir">Ver por número de vagas <span aria-hidden="true">→</span></span></div>
+    <div class="kpi" ${irA({v:'programas'})}><span class="v">${residencias.length}</span> <span class="l">Programas de residência</span> <span class="s">${especializ.length ? `+ ${especializ.length} curso${especializ.length > 1 ? 's' : ''} de especialização · ` : ''}${L.filter(p => p.tipo === 'sbd').length ? `+ ${L.filter(p => p.tipo === 'sbd').length} serviços SBD sem ato MEC confirmado · ` : ''}${semEdital} sem edital 2027 localizado</span> <span class="ir">Ver a lista <span aria-hidden="true">→</span></span></div>
+    <div class="kpi" ${irA({v:'programas', ord:{k:'vagas', dir:-1}})}><span class="v">${fN(totVagas)}</span> <span class="l">Vagas de residência para 2027</span> <span class="s">em ${comVagas.length} programas com número divulgado${vagasPos ? ` · + ${fN(vagasPos)} em especialização` : ""}</span> <span class="ir">Ver por número de vagas <span aria-hidden="true">→</span></span></div>
     <div class="kpi ${abertas.length ? 'destaque' : ''}" ${irA(abertas.length ? {v:'programas', f:{situacao:'aberta'}} : {v:'calendario'})}><span class="v">${abertas.length}</span> <span class="l">Com inscrição aberta hoje</span> <span class="s">${abertas.length ? 'os prazos estão logo abaixo' : 'nenhuma no filtro atual'}</span> <span class="ir">${abertas.length ? 'Ver quais são <span aria-hidden="true">→</span>' : 'Ver o calendário <span aria-hidden="true">→</span>'}</span></div>
     <div class="kpi" ${prox ? (prox.grupo ? irA({v:'programas', f:{banca: prox.grupo}}) : abreA(prox.id)) : irA({v:'calendario'})}><span class="v">${prox ? esc(fD(prox.ciclo.prova_1a_fase)) : '—'}</span> <span class="l">Próxima prova</span> <span class="s">${prox ? `${esc(prox.grupo || prox.instituicao)} · ${dN(dias(prox.ciclo.prova_1a_fase))}` : 'nenhuma prova futura no filtro'}</span> <span class="ir">${prox ? 'Ver os programas desta prova <span aria-hidden="true">→</span>' : 'Ver o calendário <span aria-hidden="true">→</span>'}</span></div>`;
 
@@ -1196,7 +1201,7 @@ function rLista(L0) {
     const s = situacao(p), h = cvDe(p, F.ano), fx = faixa(h), c = p.ciclo || {};
     return `<div class="lin item" data-abre="${esc(p.id)}">
       <button type="button" class="estrela" data-fav="${esc(p.id)}" aria-pressed="${fav.has(p.id)}" aria-label="Minha lista: ${esc(p.sigla || p.instituicao)}">★</button>
-      <div class="nome"><b>${lkA(p.id, esc(p.sigla || p.instituicao))} ${mudPill([p])}</b><span>${esc(p.hospital && p.hospital !== p.sigla ? p.hospital : p.instituicao)}${p.tipo === 'sbd' ? ' · SBD, ato MEC não confirmado' : ''}</span></div>
+      <div class="nome"><b>${lkA(p.id, esc(p.sigla || p.instituicao))} ${p.tipo === 'pos' ? '<span class=\"pill pos-pill\" title=\"Especialização: pós-graduação credenciada pela SBD, não é residência médica do MEC\">Especialização</span>' : ''}${mudPill([p])}</b><span>${esc(p.hospital && p.hospital !== p.sigla ? p.hospital : p.instituicao)}${p.tipo === 'sbd' ? ' · SBD, ato MEC não confirmado' : ''}</span></div>
       <div><span class="rot">Local</span>${esc(p.cidade)}/${esc(p.uf)}</div>
       <div><span class="rot">Processo</span>${esc(p.grupo || '—')}<div class="sub">${esc(p.banca || '')}</div></div>
       <div><span class="rot">Vagas 2027</span><span class="num">${c.vagas ?? '—'}</span>${c.vagas == null && p.vagas_cnrm != null ? `<div class="sub">${p.vagas_cnrm} autorizadas</div>` : ''}</div>
@@ -1243,7 +1248,7 @@ function rCal(L0) {
     (c.outras_etapas || []).filter(e => e.data).forEach(e => marc += `<div class="tl-etapa" style="left:${pos(e.data)}" tabindex="-1" role="button" data-dica="${esc(g.proc)} · ${esc(e.etapa)}: ${fDA(e.data)}"></div>`);
     if (c.resultado_previsto) marc += `<div class="tl-res" style="left:${pos(c.resultado_previsto)}" tabindex="-1" role="button" data-dica="${esc(g.proc)} · resultado previsto em ${fDA(c.resultado_previsto)}"></div>`;
     if (c.prova_1a_fase) marc += `<div class="tl-prova" style="left:${pos(c.prova_1a_fase)}" tabindex="-1" role="button" data-dica="${esc(g.proc)} · prova objetiva em ${fDA(c.prova_1a_fase)}"></div>`;
-    return `<div class="tl-linha"><div class="tl-rot" aria-describedby="tl-ajuda" ${um ? abreA(um.id) : g.progs[0].grupo ? irA({v:'programas', f:{banca: g.progs[0].grupo}}) : ''}><b title="${esc(ti)}">${esc(ti)}</b> <span>${um ? `${esc(um.cidade)}/${esc(um.uf)}` : `${g.progs.length} programas`}${vag ? ` · ${vag} vagas` : ''}${c.prova_1a_fase ? ` · prova ${fD(c.prova_1a_fase)}` : ''}</span></div><div class="tl-trilha">${grade}${hojeP}${marc}</div></div>`;
+    return `<div class="tl-linha"><div class="tl-rot" aria-describedby="tl-ajuda" ${um ? abreA(um.id) : g.progs[0].grupo ? irA({v:'programas', f:{banca: g.progs[0].grupo}}) : ''}><b title="${esc(ti)}">${esc(ti)}</b> <span>${g.progs[0].tipo === 'pos' ? 'Especialização · ' : ''}${um ? `${esc(um.cidade)}/${esc(um.uf)}` : `${g.progs.length} programas`}${vag ? ` · ${vag} vagas` : ''}${c.prova_1a_fase ? ` · prova ${fD(c.prova_1a_fase)}` : ''}</span></div><div class="tl-trilha">${grade}${hojeP}${marc}</div></div>`;
   };
   $('#tl').innerHTML = `<div class="tl-meses" style="grid-template-columns:${larg.join(' ')}">${meses.map(m => `<div>${MES[m.getMonth()]} ${String(m.getFullYear()).slice(2)}</div>`).join('')}</div>${arr.map(linha).join('')}`;
   $('#tl').querySelectorAll('.tl-trilha [data-dica]').forEach(m => m.setAttribute('aria-label', m.dataset.dica));
@@ -1289,7 +1294,7 @@ function abreFicha(id, semHash) {
   const hist = (p.historico || []).slice().sort((a, b) => b.ano_ingresso - a.ano_ingresso);
   $('#ficha').innerHTML = `
     <button type="button" class="btn fecha" id="bt-fecha" aria-label="Fechar ficha">✕</button>
-    <div class="eyebrow">${esc(p.cidade)}/${esc(p.uf)} · ${esc(p.natureza || 'natureza não informada')}${p.tipo === 'sbd' ? ' · serviço SBD, ato MEC não confirmado' : ''}</div>
+    <div class="eyebrow">${esc(p.cidade)}/${esc(p.uf)} · ${esc(p.natureza || 'natureza não informada')}${p.tipo === 'sbd' ? ' · serviço SBD, ato MEC não confirmado' : ''}${p.tipo === 'pos' ? ' · especialização (pós-graduação credenciada pela SBD), não é residência médica do MEC' : ''}</div>
     <h2 id="ficha-titulo">${esc(p.sigla || p.instituicao)}</h2>
     <div class="sub">${esc(p.instituicao)}${p.hospital && p.hospital !== p.instituicao ? ` · ${esc(p.hospital)}` : ''}</div>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center">
@@ -1803,7 +1808,7 @@ function cartaoRadar(e, emConf) {
   const doc = e.doc ? `<div class="rd-mud-l"><b>Documento novo em ${esc(fDA(e.doc.data))}:</b> <a href="${esc(e.doc.url)}" target="_blank" rel="noopener">${esc(e.doc.titulo || 'ver documento')}<span aria-hidden="true"> ↗</span></a></div>` : '';
   const cf = emConf.get(e.k);
   return `<article class="rd-card st-b-${s.k} ${e.fav ? 'fav' : ''}">
-    <div class="rd-top"><h3>${e.fav ? '<span aria-hidden="true">★ </span><span class="sr">Na sua lista: </span>' : ''}${esc(e.nome)}</h3><span class="pill st-${s.k}">${esc(s.t)}</span>${mudPill(e.progs)}${s.k === 'aberta' && dias(c.inscricao_fim) <= +AL.dias ? `<span class="pill fx-prazo">inscrição ${dias(c.inscricao_fim) === 0 ? 'encerra hoje' : dias(c.inscricao_fim) === 1 ? 'encerra amanhã' : `encerra em ${dias(c.inscricao_fim)} dias`}</span>` : ''}${cf ? `<span class="pill fx-abaixo">${cf.dd === 0 ? 'prova no mesmo dia de outra' : `prova a ${cf.dd} dia${cf.dd > 1 ? 's' : ''} de outra`}</span>` : ''}</div>
+    <div class="rd-top"><h3>${e.fav ? '<span aria-hidden="true">★ </span><span class="sr">Na sua lista: </span>' : ''}${esc(e.nome)}</h3>${p0.tipo === 'pos' ? '<span class=\"pill pos-pill\" title=\"Especialização: pós-graduação credenciada pela SBD, não é residência médica do MEC\">Especialização</span>' : ''}<span class="pill st-${s.k}">${esc(s.t)}</span>${mudPill(e.progs)}${s.k === 'aberta' && dias(c.inscricao_fim) <= +AL.dias ? `<span class="pill fx-prazo">inscrição ${dias(c.inscricao_fim) === 0 ? 'encerra hoje' : dias(c.inscricao_fim) === 1 ? 'encerra amanhã' : `encerra em ${dias(c.inscricao_fim)} dias`}</span>` : ''}${cf ? `<span class="pill fx-abaixo">${cf.dd === 0 ? 'prova no mesmo dia de outra' : `prova a ${cf.dd} dia${cf.dd > 1 ? 's' : ''} de outra`}</span>` : ''}</div>
     <div class="sub">${e.progs.length > 1 ? `${e.progs.length} programas · ` : ''}${esc(e.cidades.slice(0, 3).join(', '))}${e.cidades.length > 3 ? ' e outras' : ''}${p0.banca ? ` · ${esc(escCurta(p0.banca))}` : ''}</div>
     <div class="rd-grade">${linhaData('Inscrições', insc, inscSub)}${linhaData('Taxa', c.taxa_reais != null ? fR(c.taxa_reais) : 'não divulgada', '')}${linhaData('Prova objetiva', prova, provaSub)}${prox ? linhaData('Próxima etapa', fDA(prox[1]), esc(prox[0].length > 70 ? prox[0].slice(0, 68) + '…' : prox[0])) : linhaData('Resultado', c.resultado_previsto ? fDA(c.resultado_previsto) : 'não divulgado', c.resultado_previsto && dias(c.resultado_previsto) < 0 ? 'já saiu' : '')}</div>
     ${mud}${doc}
@@ -2119,7 +2124,7 @@ function mostra(v) {
 }
 function render() {
   const L0 = filtrados();
-  const ativos = ['busca','regiao','uf','situacao','cv','banca'].filter(k => F[k]).length + (F.fav ? 1 : 0);
+  const ativos = ['busca','regiao','uf','situacao','cv','banca','curso'].filter(k => F[k]).length + (F.fav ? 1 : 0);
   const cont = `${L0.length} de ${P.filter(p => F.sbd || p.tipo !== 'sbd').length} programas`;
   if ($('#contagem').textContent !== cont) $('#contagem').textContent = cont;
   $('#bt-filtros').textContent = ativos ? `Filtros (${ativos})` : 'Filtros';
@@ -2157,7 +2162,7 @@ $('#ficha-fundo').onclick = () => fechaFicha();
 document.addEventListener('click', e => { if (e.target.id === 'bt-fecha') fechaFicha(); });
 $('#filtros').addEventListener('input', lerFiltros);
 $('#filtros').addEventListener('submit', e => e.preventDefault());
-$('#bt-limpar').onclick = () => { Object.assign(F, {busca:'', regiao:'', uf:'', situacao:'', cv:'', ano:'', banca:'', fav:false}); for (const k of ['busca','regiao','uf','situacao','cv','ano','banca']) $('#f-' + k).value = ''; $('#f-fav').checked = false; lerFiltros(); };
+$('#bt-limpar').onclick = () => { Object.assign(F, {busca:'', regiao:'', uf:'', situacao:'', cv:'', ano:'', banca:'', curso:'', fav:false}); for (const k of ['busca','regiao','uf','situacao','cv','ano','banca','curso']) $('#f-' + k).value = ''; $('#f-fav').checked = false; lerFiltros(); };
 $('#bt-filtros').onclick = () => { const f = $('#filtros'); f.classList.toggle('aberto'); $('#bt-filtros').setAttribute('aria-expanded', f.classList.contains('aberto')); };
 document.querySelectorAll('[data-modo]').forEach(b => b.onclick = () => { modoCor = b.dataset.modo; document.querySelectorAll('[data-modo]').forEach(x => x.setAttribute('aria-pressed', x === b)); rMapa(filtrados()); });
 window.addEventListener('hashchange', rota);
