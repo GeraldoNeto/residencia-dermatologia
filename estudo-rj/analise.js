@@ -213,6 +213,9 @@ if (fs.existsSync(T)) {
   const html = fs.readFileSync(T, 'utf8')
     .replace('/*__PLANO_JS__*/', () => fs.readFileSync(R('plano.js'), 'utf8'))
     .replace('/*__DADOS__*/null', () => JSON.stringify(dados));
-  fs.writeFileSync(path.join(__dirname, '..', 'estudo.html'), html);
+  // site (Vercel): documento completo, para o navegador não usar o modo de compatibilidade
+  fs.writeFileSync(path.join(__dirname, '..', 'estudo.html'), '<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n' + html + '\n</html>\n');
+  // Artifact (claude.ai): só o conteúdo; o invólucro é posto na publicação
+  fs.writeFileSync(R('estudo-artifact.html'), html);
 }
 console.log(JSON.stringify({provas: provasAnt.length, questoes: nQ, assuntos: lista.length, alta: lista.filter(s => s.prioridade === 'alta').length, dias: plano.dias.length, avisos: avisos.length}));
