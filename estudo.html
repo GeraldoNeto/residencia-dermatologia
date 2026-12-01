@@ -31,7 +31,9 @@
   --ok:#6fd39a; --ok-soft:#173527; --warn:#f2b45a; --warn-soft:#3a2b12; --crit:#f2867d; --crit-soft:#3d1d1a; --none:#93a0ad; --none-soft:#232c36;
   --grid:#26313c; --shadow:0 8px 30px rgba(0,0,0,.45); color-scheme:dark}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{background:var(--bg)}
+body{margin:0}
 body{color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:var(--surface)}
 a{color:var(--accent)}
