@@ -1,0 +1,196 @@
+{
+ "inst": "uff",
+ "nome": "Curso de Especialização (lato sensu) em Dermatologia da Faculdade de Medicina da UFF, no Hospital Universitário Antônio Pedro (HUAP), Niterói. Não é a residência médica da UFF.",
+ "fonte": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado.pdf",
+ "fonte_pagina": "https://editais.uff.br/10496",
+ "pagina_do_curso_no_portal": "https://editais.uff.br/tags/dermatologia",
+ "ano_edital": 2026,
+ "observacao": "Achado em 01/12/2026 pela frente 'repositorios' da busca profunda. A prova é toda de Dermatologia: 50 questões de múltipla escolha (a–e); não cobra Clínica Médica. A UFF é a única das instituições que divulga o caderno: desde o concurso unificado (turmas 2025 e 2026) a Faculdade de Medicina libera 'a prova e o respectivo gabarito' junto com o resultado da 1ª etapa, por poucos dias, para recurso. Caderno completo de 2026 baixado e convertido (provas/uff/2026/prova.md, classificacao/uff-2026.json). Gabaritos oficiais de 2023, 2024 e 2026 em classificacao/uff-<ano>.json. O de 2025 saiu numa pasta do Google Drive que hoje pede login. O edital da turma 2027 ainda não estava no portal em 01/12/2026 (o da turma 2026 saiu em 28/11/2025): vale acompanhar https://editais.uff.br/tags/dermatologia e salvar prova e gabarito assim que saírem.",
+ "disciplinas": [
+  {
+   "nome": "Dermatologia",
+   "temas": [
+    "Anatomia e fisiologia da pele",
+    "Alterações fisiológicas da pele da criança, adolescente, adulto e idoso",
+    "Acne",
+    "Buloses",
+    "Colagenoses (o edital grafa 'Colagenases')",
+    "Dermatoses metabólicas",
+    "Dermatoses por imunodeficiências",
+    "Dermatoses ocupacionais",
+    "Dermatoviroses",
+    "Dermatozoonoses",
+    "Doenças granulomatosas",
+    "DST / IST",
+    "Eczemas e doenças eritemato-escamosas, eritrodermias",
+    "Erupções por drogas",
+    "Farmacodermias",
+    "Fotodermatoses",
+    "Genodermatoses",
+    "Hanseníase",
+    "Leishmaniose",
+    "Lesões elementares",
+    "Micoses subcutâneas e sistêmicas",
+    "Micoses superficiais",
+    "Piodermites",
+    "Terapêutica dermatológica, interações medicamentosas principais, efeitos colaterais dos tratamentos",
+    "Psoríase",
+    "Semiologia e métodos complementares",
+    "Tuberculose cutânea e micobacterioses",
+    "Tumores cutâneos",
+    "Urgências dermatológicas",
+    "Urticárias",
+    "Doenças que acometem o couro cabeludo",
+    "Líquen plano e erupções liquenoides",
+    "Sarcoidose e outras doenças granulomatosas não infecciosas"
+   ],
+   "bibliografia": [
+    "Edital da turma 2026 (Anexo IV): BELDA JUNIOR W, TALHARI S, TALHARI CC, GONÇALVES HS. Dermatologia tropical. Atheneu, 2022.",
+    "Edital da turma 2026 (Anexo IV): GRIFFITHS C et al. Rook's Textbook of Dermatology. 10ª ed. Wiley, 2024.",
+    "Editais de 2023 e da turma 2025: Azulay, Dermatologia, 8ª ed.; Fitzpatrick, Livro Texto e Atlas de Dermatologia, 7ª ed.; Rook's Textbook of Dermatology, 9ª ed.; Bolognia, Dermatologia, 3ª ed.",
+    "Edital de 2019: Azulay 6ª ed.; Fitzpatrick; Rook; Bolognia 2ª ed."
+   ]
+  },
+  {
+   "nome": "Inglês",
+   "temas": [
+    "Tradução de texto de dermatologia, do inglês para o português (até 2024; no edital unificado de 2026 a 1ª etapa de Dermatologia é só a prova objetiva)"
+   ],
+   "bibliografia": []
+  }
+ ],
+ "formato_por_ano": [
+  {
+   "ano": 2014,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Edital PROPPi nº 1757 (1º semestre de 2014), https://editais.uff.br/263. Prova aplicada em 02/12/2013, 9h, no HUAP. 50 questões de múltipla escolha de Dermatologia (peso 7), tradução de texto de inglês (peso 1), entrevista e currículo (peso 2). 2 vagas; taxa R$ 150,00. Os 6 melhores da prova vão à entrevista. Sem recurso, sem vista de prova. Edital: https://editais.uff.br/sites/default/files/arquivos/DERMATOLOGIA_-_2014_2.pdf (cópia em provas/uff/2014/original/). Prova e gabarito não encontrados. Acrescentado pela frente 'publicas'."
+  },
+  {
+   "ano": 2015,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Edital PROPPi nº 2089 (1º semestre de 2015), https://editais.uff.br/784. Prova aplicada em 15/12/2014, 9h. Mesmo formato e pesos de 2014 (7/1/2). 2 vagas; taxa R$ 150,00. Edital: https://editais.uff.br/sites/default/files/arquivos/2015-1_Dermatologia_1.pdf (cópia em provas/uff/2015/original/). Prova e gabarito não encontrados. Acrescentado pela frente 'publicas'."
+  },
+  {
+   "ano": 2016,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 22/02/2016, 9h, HUAP. Prova escrita tipo teste (peso 7), tradução de inglês (peso 1), entrevista e currículo (peso 2). 2 vagas para brasileiros e 2 para estrangeiros. Os 6 melhores da prova vão à entrevista. Edital: https://editais.uff.br/sites/default/files/arquivos/2016-1-Dermatologia_1.pdf (há também um aditamento em https://editais.uff.br/2214). Prova e gabarito não encontrados."
+  },
+  {
+   "ano": 2017,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Edital PROPPi nº 2642 (1º semestre de 2017), https://editais.uff.br/1704 (aditamento em https://editais.uff.br/1895). Prova em 06/02/2017, 9h. Pesos 8 (escrita), 1 (inglês), 1 (entrevista e currículo). 2 vagas para brasileiros e 2 para estrangeiros; taxa R$ 300,00. Primeiro edital a prever recurso (12 h após o gabarito final). Edital: https://editais.uff.br/sites/default/files/arquivos/2017-1_Dermatologia.pdf (cópia em provas/uff/2017/original/). Prova e gabarito não encontrados. Acrescentado pela frente 'publicas'."
+  },
+  {
+   "ano": 2018,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 05/02/2018, 9h. Pesos 8 (escrita), 1 (inglês), 1 (entrevista e currículo). Edital: https://editais.uff.br/sites/default/files/arquivos/2018-1_ESPECIALIZA%C3%87%C3%83O_EM_DERMATOLOGIA_0.pdf. Prova e gabarito não encontrados."
+  },
+  {
+   "ano": 2019,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 04/02/2019, 9h. 4 vagas. Pesos 8/1/1. Recurso em até 12 h após o gabarito final, entregue na sala da pós-graduação. Edital: https://editais.uff.br/sites/default/files/arquivos/ESPECIALIZA%C3%87%C3%83O_EM_DERMATOLOGIA_1_SEMESTRE_2019.pdf. Prova e gabarito não encontrados."
+  },
+  {
+   "ano": 2022,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Edital 2022 (PDF digitalizado), https://editais.uff.br/7578. Prova em 15/02/2022, 9h, no HUAP. 4 vagas; taxa R$ 400,00. Prova teórica = 50 questões de múltipla escolha de Dermatologia (8,0) + tradução de inglês (2,0, conforme o item 3.1.1); nota mínima 6,0; nota final = prova teórica (peso 8) + currículo (peso 2). Gabarito oficial publicado: https://editais.uff.br/sites/default/files/arquivos/GABARITO%20PROVA%20.pdf (classificacao/uff-2022.json). Caderno não publicado. Acrescentado pela frente 'publicas'."
+  },
+  {
+   "ano": 2023,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Edital MPD nº 01/2022. Prova em 06/02/2023, 9h. 2 vagas. Escrita 8,0 + inglês 1,0 + entrevista 1,0; nota mínima 6,0 nas etapas eliminatórias. Gabarito oficial publicado (PDF digitalizado): https://editais.uff.br/sites/default/files/arquivos/GABARITO%20PROVA%20P%C3%93S-GRAD%20DERMATOLOGIA.pdf. Página: https://editais.uff.br/8096."
+  },
+  {
+   "ano": 2024,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": null
+   },
+   "duracao": null,
+   "observacao": "Prova em 05/02/2024. Gabarito oficial e retificação (acrescentou as questões 13 e 50) em https://editais.uff.br/8626. O edital é PDF digitalizado sem texto."
+  },
+  {
+   "ano": 2025,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": "3 h (9h às 12h)",
+   "observacao": "Edital Unificado CMM nº 01/2024 (turma 2025), https://editais.uff.br/9350. Prova escrita em 10/02/2025; resultado em 14/02/2025; recurso até 17/02/2025. O Comunicado CMM nº 04/2025 informa que o caderno de provas e o gabarito preliminar de cada curso ficaram numa pasta do Google Drive (https://drive.google.com/drive/folders/1eBfe1ZmtRdYv99P27TKGpqC5jPhoI99t) 'acessíveis até 17/02/2025, para fins exclusivos de recurso'; em 01/12/2026 a pasta pede login do Google (não acessada) e não há cópia no Internet Archive. Relação candidato/vaga em Dermatologia: 42,5 (Comunicado CMM nº 02/2025). Cópias dos comunicados 03 e 04 em provas/uff/2025/original/."
+  },
+  {
+   "ano": 2026,
+   "questoes": 50,
+   "por_disciplina": {
+    "Clínica Médica": 0,
+    "Dermatologia": 50,
+    "Inglês": 0
+   },
+   "duracao": "3 h (10h às 13h)",
+   "observacao": "Edital Unificado CMM nº 01/2025 (turma 2026), https://editais.uff.br/10496. Prova escrita em 24/02/2026 (o edital previa 24 e 25/02). Dermatologia: objetiva com 50 questões na 1ª etapa; análise curricular na 2ª. Gabarito oficial: https://editais.uff.br/sites/default/files/arquivos/Gabarito%20de%20Prova%20do%20Curso%20de%20Especializa%C3%A7%C3%A3o%20em%20Dermatologia%20%282026%29.pdf (arquivo no servidor; o link saiu da página). Caderno de prova oficial: https://www.editais.uff.br/sites/default/files/arquivos/Prova%20de%20Dermatologia%20%28%20Concurso%20Unificado-2026%29%20%281%29.pdf (também fora da página, ainda no servidor). 0,2 ponto por questão; sem imagens."
+  }
+ ],
+ "lacunas": "Editais de 2020 e 2021 não localizados (os de 2014, 2015, 2017 e 2022 foram achados pela frente 'publicas'). Cadernos de prova: só 2026 (2025 existiu no Drive, hoje fechado; 2022, 2023 e 2024 só gabarito).",
+ "contato": "concursos.cmm@id.uff.br (turma 2026); mpd.cmm@id.uff.br (curso)",
+ "edital_2027": "Conferido pela frente 'publicas' em 01/12/2026: nenhum edital da turma 2027 no portal (busca por 'dermatologia', 'Unificado' e 'especialização' em https://www.editais.uff.br/editais). Os dois últimos saíram em 11/12/2024 (turma 2025) e 28/11/2025 (turma 2026). Também conferi o Boletim de Serviço da UFF (https://boletimdeservico.uff.br/boletins/bs-2026), onde o edital sai primeiro: os boletins nº 106 a 118 (03/11 a 30/11/2026) não trazem edital unificado da Faculdade de Medicina nem menção à Especialização em Dermatologia. O da turma 2026 saiu no BS nº 140, de 28/11/2025.",
+ "fontes_fechadas": [
+  {
+   "o_que": "Caderno de prova e gabarito preliminar de 2025 (todas as especializações da Faculdade de Medicina da UFF)",
+   "onde": "https://drive.google.com/drive/folders/1eBfe1ZmtRdYv99P27TKGpqC5jPhoI99t",
+   "situacao": "pede login do Google; a UFF avisou que ficaria aberto só até 17/02/2025",
+   "como_pedir": "concursos.cmm@id.uff.br ou sgpg.cmm@id.uff.br (secretaria geral das pós-graduações da Faculdade de Medicina)"
+  }
+ ]
+}

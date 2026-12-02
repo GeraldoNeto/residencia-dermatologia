@@ -435,7 +435,7 @@ function rPrioridades() {
   const max = Math.max(...l.map(peso), 0.0001);
   const nAnos = D.anos_analisados.length;
   $('#rk-expl').textContent = 'Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027. Vem dos pontos de cada disciplina e dos temas de cada edital'
-    + (baseTxt ? `, ajustado pelo que caiu em prova onde há prova (${baseTxt}; é de outra banca e conta pela metade).` : ' (as instituições não publicam provas antigas).')
+    + (baseTxt ? `. Onde existe prova, o peso também usa o que caiu nela (${baseTxt}; é de outra banca e conta pela metade).` : ' (as instituições não publicam provas antigas).')
     + ' Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.';
   $('#rk-col').textContent = 'Base do peso';
   $('#rk').innerHTML = l.map(a => {

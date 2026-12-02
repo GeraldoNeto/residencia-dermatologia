@@ -1,0 +1,188 @@
+{
+ "inst": "ufrj",
+ "nome": "Curso de Especialização em Dermatologia da Faculdade de Medicina da UFRJ, no Serviço de Dermatologia do HUCFF (coordenação: Profa. Marcia Ramos-e-Silva). Não é a residência médica da UFRJ.",
+ "fonte": "https://www.medicina.ufrj.br/images/SEI_6121594_Edital_1130_FM.pdf",
+ "fonte_pagina": "https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao/1910-processo-seletivo-para-o-curso-de-especializacao-em-dermatologia-2026-edital-n-1130-2025",
+ "ano_edital": 2026,
+ "observacao": "Levantado em 01/12/2026 pela frente 'publicas' da busca profunda. O edital é curto (4 páginas) e idêntico de 2021 a 2026 no essencial: 1ª fase = 'Prova de conhecimento em Medicina' (eliminatória, todos os candidatos); 2ª fase = entrevista com currículo + prova de compreensão de texto em inglês (classificatória, só os classificados na 1ª fase). A ata de 2025 (obtida via LAI) revela que a prova teve 100 questões de múltipla escolha, com corte em 45 acertos, e que a classificação final sai só da 2ª fase (inglês 30 % + entrevista/currículo 70 %). O edital NÃO diz o número de questões, se a prova é objetiva ou discursiva, a nota de corte, nem traz bibliografia; não prevê gabarito, recurso nem vista de prova (o resultado da escrita sai no mesmo dia). O 'Programa de prova' é uma lista de 35 itens de Medicina geral (clínica, cirurgia, obstetrícia, ortopedia e pediatria), em que a Dermatologia aparece em 1 item (nº 8). Nenhuma prova, gabarito ou espelho foi publicado em nenhum ano.",
+ "disciplinas": [
+  {
+   "nome": "Medicina geral (Clínica Médica, Cirurgia, Obstetrícia, Ortopedia, Pediatria e Dermatologia básica)",
+   "temas": [
+    "Alterações da consciência",
+    "Cefaleia",
+    "Choque",
+    "Cianose",
+    "Diarreia",
+    "Dispneia",
+    "Doenças cardiovasculares",
+    "Doenças dermatológicas, estrutura e funções da pele e lesões elementares cutâneas",
+    "Doenças endócrinas",
+    "Doenças gastrintestinais",
+    "Doenças ginecológicas",
+    "Doenças granulomatosas",
+    "Doenças hematológicas",
+    "Doenças hepáticas",
+    "Doenças metabólicas e nutricionais",
+    "Doenças neurológicas",
+    "Doenças pulmonares",
+    "Doenças renais e do trato geniturinário",
+    "Doenças reumatológicas e colagenoses",
+    "Dor",
+    "Dor e aumento de volume abdominal",
+    "Dor lombar",
+    "Dor torácica",
+    "Edema",
+    "Emergências médicas clínicas e cirúrgicas",
+    "Febre",
+    "Icterícia",
+    "Imunologia básica",
+    "Infecções",
+    "Intoxicações",
+    "Neoplasias benignas e malignas",
+    "Temas de cirurgia: avaliação pré-operatória; distúrbios pós-operatórios; infecções e sepse; abdômen agudo; fístulas; hemorragia digestiva; parada cardíaca em cirurgia; trombose venosa e embolia pulmonar; insuficiência renal aguda; cirurgia na criança, no idoso, na gravidez, no câncer, no obeso e no desnutrido; cirurgia ambulatorial, cardiovascular, pulmonar, hepatobiliar, urológica, ginecológica e coloproctológica",
+    "Temas de obstetrícia: gestação em mulheres acima de 40 anos; abortamentos; gravidez ectópica; descolamento prematuro da placenta; amniorrexe prematura; doença hipertensiva específica da gravidez e hipertensão arterial crônica na gravidez; indicação e contraindicação de medicamentos",
+    "Temas de ortopedia: fraturas; entorses; tendinites; artrose e artrite",
+    "Temas de pediatria: infecções congênitas; vacinações; diarreia persistente; desidratação; desnutrição; asma; infecção de vias aéreas superiores; pneumonias e broncopneumonias; febre reumática; glomerulonefrite difusa aguda; leucemias agudas; tumor de Wilms; osteossarcoma; sarcoma de Ewing e retinoblastoma"
+   ],
+   "bibliografia": []
+  },
+  {
+   "nome": "Inglês",
+   "temas": [
+    "Prova de compreensão de texto redigido em inglês (2ª fase)"
+   ],
+   "bibliografia": []
+  }
+ ],
+ "formato_por_ano": [
+  {
+   "ano": 2019,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": "3 h (janela das 8h às 12h)",
+   "edital": "Edital nº 886, de 17/10/2018",
+   "fonte": "https://web.archive.org/web/20181229151911/http://download.hucff.ufrj.br/DIVULGACOES/Edital%202019%20Especializa%E7%E3o%20publica%E7%E3o%20Lorena.doc",
+   "arquivo_local": "provas/ufrj/2019/original/edital-886-2018_wayback-20181229_download-hucff-ufrj.doc",
+   "observacao": "Turma 2019. Inscrições de 05/12/2018 a 10/01/2019 (o site do HUCFF dizia até 04/02/2019); taxa R$ 850,00; prova escrita em 06/02/2019, resultado no mesmo dia; entrevista em 07/02/2019; resultado final em 08/02/2019. 9 vagas; mensalidade R$ 2.800,00. Mesmo 'Programa de prova' de 35 itens."
+  },
+  {
+   "ano": 2020,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": null,
+   "edital": "não recuperado",
+   "fonte": "https://web.archive.org/web/20191015015654/http://www.hucff.ufrj.br/editais?tmpl=component&print=1&page=",
+   "arquivo_local": null,
+   "observacao": "Turma 2020. Só a chamada na página de editais do HUCFF (Internet Archive, 15/10/2019): inscrições de 14/10 a 13/12/2019, 9 vagas. O PDF do edital (download=1109) não foi guardado pelo Internet Archive."
+  },
+  {
+   "ano": 2021,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": "3 h (janela das 8h às 12h)",
+   "edital": "Edital nº 308, de 24/08/2020",
+   "fonte": "https://web.archive.org/web/20210516001828/http://www.hucff.ufrj.br/download-de-arquivos/category/35-arquivos-download?download=1158:especializacao-em-dermatologia-2021",
+   "arquivo_local": "provas/ufrj/2021/original/edital-308-2020_wayback-20210516_hucff-ufrj.pdf",
+   "observacao": "Turma 2021. Inscrições de 13/10 a 11/12/2020; taxa ('ressarcimento de despesas iniciais') R$ 850,00; prova escrita em 06/01/2021, resultado no mesmo dia; entrevista e inglês em 07/01/2021; resultado final em 08/01/2021. 9 vagas; mensalidade R$ 3.000,00; 3 anos, integral."
+  },
+  {
+   "ano": 2024,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": "3 h (janela das 8h às 12h)",
+   "edital": "Edital nº 1276, de 16/10/2023",
+   "fonte": "https://web.archive.org/web/2025/https://www.hucff.ufrj.br/wp-content/uploads/SEI_3636425_Edital_1276-1.pdf",
+   "arquivo_local": "provas/ufrj/2024/original/edital-1276-2023_wayback_hucff-ufrj.pdf",
+   "observacao": "Turma 2024. Inscrições de 16/10 a 22/12/2023; taxa R$ 850,00; prova escrita em 09/01/2024, resultado no mesmo dia; entrevista e inglês em 10/01/2024; resultado final em 11/01/2024. 9 vagas; mensalidade R$ 3.200,00."
+  },
+  {
+   "ano": 2025,
+   "questoes": 100,
+   "por_disciplina": {
+    "Medicina geral (programa de 35 itens; distribuição por área não informada)": 100,
+    "Inglês": null
+   },
+   "duracao": "3 h (janela das 8h às 12h)",
+   "edital": "Edital nº 891, de 23/10/2024 (BUFRJ de 03/12/2024)",
+   "fonte": "https://sei.ufrj.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5099193&id_orgao_publicacao=0",
+   "arquivo_local": "provas/ufrj/2025/original/edital-891-2024_sei-ufrj-bufrj.html",
+   "observacao": "Turma 2025. Inscrições de 03/12/2024 a 03/01/2025; taxa R$ 1.000,00; prova escrita em 29/01/2025; entrevista e inglês em 30/01/2025; resultado final em 31/01/2025. 9 vagas; mensalidade R$ 4.000,00. DADOS DA ATA (obtida por pedido de acesso à informação, ver 'lai_2025'): prova escrita com 100 questões de múltipla escolha, eliminatória; 96 inscritos, 71 presentes; 31 convocados para a 2ª fase (3 x 9 vagas = 27, mais os empatados na nota de corte); notas dos 31 aprovados na 1ª fase entre 45 e 56 acertos em 100 (corte = 45). 2ª fase em 30/01/2025: prova de inglês (peso 30) + entrevista com análise de currículo (peso 70); a média final (50 a 97) NÃO inclui a nota da prova escrita. 9 aprovados + 9 suplentes."
+  },
+  {
+   "ano": 2026,
+   "questoes": null,
+   "por_disciplina": {
+    "Clínica Médica": null,
+    "Dermatologia": null,
+    "Inglês": null
+   },
+   "duracao": "3 h (janela das 8h às 12h)",
+   "edital": "Edital nº 1130, de 25/11/2025 (BUFRJ de 26/11/2025), prorrogado pelo Edital nº 12, de 06/01/2026",
+   "fonte": "https://www.medicina.ufrj.br/images/SEI_6121594_Edital_1130_FM.pdf",
+   "arquivo_local": "provas/ufrj/2026/original/edital-1130-2025_medicina-ufrj.pdf",
+   "observacao": "Turma 2026. Inscrições de 05/12/2025 a 05/01/2026, prorrogadas de 06 a 09/01/2026; taxa R$ 1.100,00 (depósito na conta COPPETEC, só no caixa do banco); prova escrita em 13/01/2026 no HUCFF (5º andar, sala 05 B 11), resultado no mesmo dia; entrevista e inglês em 14/01/2026, 8h; resultado final em 15/01/2026. 9 vagas; mensalidade R$ 4.500,00; 3 anos, integral; início em 02/03/2026. A partir deste edital a 1ª fase é dita 'eliminatória' e a 2ª 'classificatória'."
+  }
+ ],
+ "edital_2027": {
+  "situacao": "não publicado até 01/12/2026",
+  "onde_conferi": [
+   "https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao (as 40 páginas de informes; só há os de 2026, artigos 1910 e 1916)",
+   "https://www.medicina.ufrj.br/destaque/noticias, /destaque/oportunidades e /destaque/eventos (último artigo do site: nº 2003)",
+   "Boletim de Serviço Eletrônico da UFRJ (https://sei.ufrj.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_pesquisar&id_orgao_publicacao=0), busca por 'Especialização em Dermatologia' no inteiro teor: o documento mais novo da unidade CCS/FM/DAPG/CPPAS/DERMT é o Edital 12, de 06/01/2026"
+  ],
+  "indicio": "O CEPG homologou 'Curso de Especialização em Dermatologia - FM/CCS: Abertura de Turma - Deferido' (processo 230005/2023-51) nos atos publicados no BUFRJ em 03/06/2026, o que indica que haverá turma nova.",
+  "historico_de_publicacao": "Turma 2025: edital datado de 23/10/2024, publicado no BUFRJ em 03/12/2024. Turma 2026: edital datado de 25/11/2025, publicado no BUFRJ em 26/11/2025 e no site da FM em 03/12/2025. O lugar onde o edital aparece primeiro é o BUFRJ (busca pública, sem login)."
+ },
+ "canais": {
+  "ate_2025": "https://www.hucff.ufrj.br/editais/ (edital, ficha e listas de classificados)",
+  "desde_2026": "https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao",
+  "boletim": "BUFRJ / SEI-UFRJ, unidade CCS/FM/DAPG/CPPAS/DERMT"
+ },
+ "lacunas": [
+  "Nenhum caderno de prova, gabarito ou espelho de correção publicado em nenhum ano (site da FM, site do HUCFF, BUFRJ/SEI, Internet Archive de hucff.ufrj.br, medicina.ufrj.br e ppgfm.medicina.ufrj.br).",
+  "Editais de 2015 a 2018, 2022 e 2023 não localizados (achados: 2019, 2021, 2024, 2025 e 2026; de 2020 só a chamada com datas e vagas).",
+  "Número de questões, tipo de prova e nota de corte não constam em nenhum edital."
+ ],
+ "contato": "Secretaria do Serviço de Dermatologia do HUCFF, 5º andar, sala 5B11 (o e-mail de inscrição consta no edital)",
+ "lai_2025": {
+  "protocolo": "23546.011215/2025-51",
+  "orgao": "UFRJ (Fala.BR / Busca de Pedidos e Respostas da CGU)",
+  "endereco": "https://buscalai.cgu.gov.br/ (buscar pelo protocolo; detalhe público em https://api-laibr.cgu.gov.br/publico/busca/pedidos/8303733)",
+  "registro": "2025-02-03",
+  "resultado": "A UFRJ não respondeu no prazo; o pedido subiu até a CGU (3ª instância), que deu provimento em 27/05/2025 (Parecer nº 648/2025/CGRAI/DIRAI/SNAI/CGU). A coordenação do curso entregou 4 anexos em 02/06/2025.",
+  "o_que_foi_pedido": "Notas, pesos e critérios da seleção da turma 2025. O pedido NÃO pediu o caderno de prova nem o gabarito, e eles não foram entregues.",
+  "anexos_baixados": [
+   "provas/ufrj/2025/original/LAI-23546.011215-2025-51_anexo1-ata-final-do-concurso-2025_buscalai-cgu.pdf",
+   "provas/ufrj/2025/original/LAI-23546.011215-2025-51_anexo2-analise-curricular_buscalai-cgu.pdf",
+   "provas/ufrj/2025/original/LAI-23546.011215-2025-51_anexo3-notas-1a-fase-com-tarja_buscalai-cgu.pdf",
+   "provas/ufrj/2025/original/LAI-23546.011215-2025-51_anexo4-notas-2a-fase-com-tarja_buscalai-cgu.pdf",
+   "provas/ufrj/2025/original/LAI-23546.011215-2025-51_parecer-CGU-648-2025_buscalai-cgu.pdf"
+  ],
+  "criterios_entrevista_cv": [
+   "Formação acadêmica (0 a 10)",
+   "Experiência médica prévia (0 a 10): residência ou especialização, ambulatórios, emergência, especialidades afins, estágios",
+   "Atividades extracurriculares e científicas (0 a 10): publicações, congressos, iniciação científica, liga acadêmica",
+   "Clareza e coerência na motivação para o curso (0 a 10)",
+   "Perfil profissional e postura (0 a 10)",
+   "Perspectiva de aproveitamento da formação e contribuição futura (0 a 10)"
+  ],
+  "utilidade": "Precedente: a CGU mandou a UFRJ entregar documentos desta seleção. Um pedido novo, específico para o caderno de questões e o gabarito das provas de 2025 e 2026, tem base no mesmo precedente (a usuária é quem decide se registra; esta busca não registrou pedido nenhum)."
+ }
+}
