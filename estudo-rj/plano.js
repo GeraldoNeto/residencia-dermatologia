@@ -22,8 +22,15 @@
     const primeira = provasOrd[0].data;
     const ingles = provasOrd.some(p => (p.pontos && p.pontos['Inglês']) || /ingl[eê]s/i.test(p.extra || ''));
     // provas anteriores disponíveis para simulado, mais antigas primeiro (a mais recente fica para a reta final)
-    const fila = {}; for (const a of [...anteriores].sort((x, y) => x.ano - y.ano)) (fila[a.inst] ||= []).push(a);
+    const fila = {}; for (const a of [...anteriores].filter(a => !a.parecida).sort((x, y) => x.ano - y.ano)) (fila[a.inst] ||= []).push(a);
     const pegaProva = (inst, recente) => { const f = fila[inst]; if (!f || !f.length) return null; return recente ? f.pop() : f.shift(); };
+    // prova parecida (outra banca, ex.: UFF): vira o simulado de dois dias antes das provas em que a disciplina dela vale 1/3 ou mais
+    const parecidas = [...anteriores].filter(a => a.parecida && a.fonte_prova).sort((x, y) => y.ano - x.ano);
+    const discDa = a => Object.entries(a.por_disciplina || {}).sort((x, y) => y[1] - x[1])[0]?.[0] || 'Dermatologia';
+    const pegaParecida = alvo => {
+      const f = alvo.pontos; if (!f) return null; const t = Object.values(f).reduce((s, v) => s + v, 0);
+      const i = parecidas.findIndex(a => (f[discDa(a)] || 0) / t >= 0.33); return i < 0 ? null : parecidas.splice(i, 1)[0];
+    };
 
     // 1) papel de cada dia
     const dias = [];
@@ -90,8 +97,10 @@
       if (x.tipo === 'simulado' || x.tipo === 'simulado-semanal') {
         const alvo = x.tipo === 'simulado' ? prox : prox;
         const pa = pegaProva(alvo.inst, x.tipo === 'simulado');
-        const dur = arred(Math.min(resta - 60, /12h|11h30|13h/.test(alvo.horario || '') ? 180 : 150));
-        add({tipo: 'simulado', titulo: pa ? `Simulado: prova ${alvo.nome} ${pa.ano}, com tempo de prova` : `Simulado no formato ${alvo.nome}: ${alvo.composicao || alvo.questoes + ' questões'}; use questões de banco (residência e Dermatologia), com tempo de prova`, min: dur, inst: alvo.inst, ano: pa ? pa.ano : null});
+        const pp = !pa && x.tipo === 'simulado' ? pegaParecida(alvo) : null;
+        const dur = arred(Math.min(resta - 60, pp ? 180 : /12h|11h30|13h/.test(alvo.horario || '') ? 180 : 150));
+        if (pp) add({tipo: 'simulado', titulo: `Simulado com prova real: ${pp.nome} ${pp.ano}, ${pp.validas} questões de ${discDa(pp)}, com tempo de prova. É de outra banca, mas é prova de especialização do RJ`, min: dur, inst: pp.inst, ano: pp.ano, link: pp.fonte_prova, gabarito: pp.fonte_gabarito || null});
+        else add({tipo: 'simulado', titulo: pa ? `Simulado: prova ${alvo.nome} ${pa.ano}, com tempo de prova` : `Simulado no formato ${alvo.nome}: ${alvo.composicao || alvo.questoes + ' questões'}; use questões de banco (residência e Dermatologia), com tempo de prova`, min: dur, inst: alvo.inst, ano: pa ? pa.ano : null});
         add({tipo: 'correcao', titulo: 'Corrigir, registrar acertos por assunto e reler o que errou', min: arred(Math.min(90, resta))});
       }
       if (x.tipo === 'vespera') {
@@ -171,7 +180,7 @@
     md += `\n## Dia a dia\n`;
     for (const d of plano.dias) {
       md += `\n### ${d.semana}, ${fD(d.data)} · ${ROT[d.tipo]}${d.min ? ` · ${h(d.min)}` : ''}\n\n`;
-      md += d.blocos.length ? d.blocos.map(b => `- ${b.min ? `**${h(b.min)}** ` : ''}${b.titulo}`).join('\n') + '\n' : '- Descanso\n';
+      md += d.blocos.length ? d.blocos.map(b => `- ${b.min ? `**${h(b.min)}** ` : ''}${b.titulo}${b.link ? ` ([prova](${b.link})${b.gabarito ? `, [gabarito](${b.gabarito})` : ''})` : ''}`).join('\n') + '\n' : '- Descanso\n';
     }
     return md;
   }

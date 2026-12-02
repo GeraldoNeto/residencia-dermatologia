@@ -227,7 +227,7 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
       <div class="filtros" id="fil-disc" aria-label="Disciplina"></div>
       <div class="filtros" id="fil-prova" aria-label="Prova" style="margin-top:8px"></div>
     </div>
-    <div class="card tab-wrap"><table class="rk"><thead><tr><th>Assunto</th><th>Prioridade</th><th>Peso</th><th class="n" id="rk-col">Caiu</th><th>Situação</th><th>Questões</th></tr></thead><tbody id="rk"></tbody></table></div>
+    <div class="card tab-wrap"><table class="rk"><thead><tr><th>Assunto</th><th>Prioridade</th><th>Peso</th><th id="rk-col">Base do peso</th><th>Situação</th><th>Questões</th></tr></thead><tbody id="rk"></tbody></table></div>
   </section>
 
   <section class="vista" id="v-desempenho" hidden>
@@ -254,6 +254,7 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
     <div class="card"><h2>Como cada prova de 2027 se divide</h2><div class="tab-wrap"><table class="rk" id="divisao"></table></div><p class="sub" id="divisao-nota" style="margin:8px 0 0"></p></div>
     <div class="card"><h2 id="analisadas-t">Provas analisadas</h2><div class="tab-wrap" id="analisadas"></div></div>
     <div id="incid"></div>
+    <div class="card" id="temas" hidden></div>
     <div class="card" id="metodo"></div>
   </section>
 </main>
@@ -283,7 +284,9 @@ const SEM = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sába
 const fDia = s => `${SEM[new Date(s + 'T12:00:00Z').getUTCDay()]}, ${fD(s)}`;
 const pct = (x, d = 0) => (100 * x).toFixed(d).replace('.', ',') + ' %';
 const H = Plano.h;
-const NOME = Object.fromEntries(D.provas.map(p => [p.inst, p.nome]));
+const NOME = D.nomes || Object.fromEntries(D.provas.map(p => [p.inst, p.nome]));
+const BASE = D.base || {};
+const baseTxt = Object.entries(BASE).filter(([, b]) => b).map(([d, b]) => `${d}: ${b.n} questões da prova ${b.provas.join(', ')}`).join('; ');
 const ASS = Object.fromEntries(D.assuntos.map(a => [a.id, a]));
 ASS['ingles-compreensao-de-texto'] ||= {id: 'ingles-compreensao-de-texto', disciplina: 'Inglês', assunto: 'Compreensão de texto', prioridade: 'média', peso: 0};
 
@@ -378,11 +381,12 @@ function rProvas() {
     return `<div class="prova ${p === prox ? 'prox' : ''} ${n < 0 ? 'passou' : ''}"><b>${esc(p.nome)}</b><span class="d">${fD(p.data)} · ${n < 0 ? 'já foi' : n === 0 ? 'hoje' : n === 1 ? 'amanhã' : `faltam ${n} dias`}</span></div>`;
   }).join('');
 }
+const lkProva = b => b.link ? ` <span style="white-space:nowrap"><a href="${esc(b.link)}" target="_blank" rel="noopener">abrir a prova</a>${b.gabarito ? ` · <a href="${esc(b.gabarito)}" target="_blank" rel="noopener">gabarito</a>` : ''}</span>` : '';
 function listaBlocos(d, ed) {
   if (!d) return '<p class="vazio">Fora do período do plano.</p>';
   if (!d.blocos.length) return `<p class="vazio">${d.tipo === 'folga' ? 'Folga marcada. Descanse.' : 'Sem estudo marcado.'}</p>`;
   return `<ul class="blocos">${d.blocos.map(b => { const k = chaveB(d.data, b), f = !!E.feito[k];
-    return `<li class="bloco k-${b.tipo} ${f ? 'feito' : ''}">${ed && b.tipo !== 'prova' ? `<input type="checkbox" data-feito="${esc(k)}" ${f ? 'checked' : ''} aria-label="Feito: ${esc(b.titulo)}">` : '<span></span>'}<span class="t">${b.min ? H(b.min) : ''}</span><span class="x"><span class="tipo">${ROT_T[b.tipo] || b.tipo}</span>${esc(b.titulo)}</span></li>`; }).join('')}</ul>`;
+    return `<li class="bloco k-${b.tipo} ${f ? 'feito' : ''}">${ed && b.tipo !== 'prova' ? `<input type="checkbox" data-feito="${esc(k)}" ${f ? 'checked' : ''} aria-label="Feito: ${esc(b.titulo)}">` : '<span></span>'}<span class="t">${b.min ? H(b.min) : ''}</span><span class="x"><span class="tipo">${ROT_T[b.tipo] || b.tipo}</span>${esc(b.titulo)}${lkProva(b)}</span></li>`; }).join('')}</ul>`;
 }
 function rHoje() {
   const h = hojeISO(), d = P.dias.find(x => x.data === h), am = P.dias.find(x => x.data === Plano.soma(h, 1));
@@ -416,7 +420,7 @@ function rCronograma() {
     return `<details class="sem" ${aberta ? 'open' : ''}><summary><b>${fD(s.de)} a ${fD(s.ate)}</b><span class="sub">${H(s.min)} · Clínica ${H(s.porDisc['Clínica Médica'] || 0)} · Derma ${H(s.porDisc['Dermatologia'] || 0)}${s.provas.length ? ` · provas: ${esc(s.provas.join(', '))}` : ''}</span></summary>
       <div class="sem-dias">${dias.map(d => `<div class="sem-dia ${d.data === h ? 'hoje' : ''}"><h4>${fDia(d.data)}${d.data === h ? ' (hoje)' : ''} <span class="pill ${d.tipo === 'prova' || d.tipo.startsWith('simulado') ? 'p-alta' : d.tipo === 'folga' ? 'p-baixa' : 'p-media'}">${ROT_D[d.tipo]}${d.min ? ' · ' + H(d.min) : ''}</span>
         ${d.tipo !== 'prova' ? `<button class="btn min" type="button" data-folga="${d.data}" aria-pressed="${E.cfg.folgas.includes(d.data)}">${E.cfg.folgas.includes(d.data) ? 'Desfazer folga' : 'Folga'}</button>` : ''}</h4>
-        ${d.blocos.length ? `<ul>${d.blocos.map(b => `<li class="${E.feito[chaveB(d.data, b)] ? 'feito' : ''}">${b.min ? `<b class="num">${H(b.min)}</b> ` : ''}${esc(b.titulo)}</li>`).join('')}</ul>` : '<p class="vazio" style="padding:0">Descanso.</p>'}</div>`).join('')}</div></details>`;
+        ${d.blocos.length ? `<ul>${d.blocos.map(b => `<li class="${E.feito[chaveB(d.data, b)] ? 'feito' : ''}">${b.min ? `<b class="num">${H(b.min)}</b> ` : ''}${esc(b.titulo)}${lkProva(b)}</li>`).join('')}</ul>` : '<p class="vazio" style="padding:0">Descanso.</p>'}</div>`).join('')}</div></details>`;
   }).join('') || '<div class="card vazio">As provas já passaram.</div>';
 }
 let fDisc = '', fProva = '';
@@ -429,21 +433,20 @@ function rPrioridades() {
   const peso = a => fProva ? (a.porProva[fProva] || 0) : a.peso;
   const l = D.assuntos.filter(a => !fDisc || a.disciplina === fDisc).filter(a => !fProva || peso(a) > 0).sort((a, b) => peso(b) - peso(a));
   const max = Math.max(...l.map(peso), 0.0001);
-  const nAnos = D.anos_analisados.length, semProvas = !D.anteriores.length;
-  $('#rk-expl').textContent = semProvas
-    ? 'Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027, pelos pontos de cada disciplina e pelos temas de cada edital (as instituições não publicam provas antigas). Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.'
-    : 'Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027, pelo que caiu nas provas anteriores. Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.';
-  $('#rk-col').textContent = semProvas ? 'No edital de' : 'Caiu';
-  $('#rk-col').className = semProvas ? '' : 'n';
+  const nAnos = D.anos_analisados.length;
+  $('#rk-expl').textContent = 'Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027. Vem dos pontos de cada disciplina e dos temas de cada edital'
+    + (baseTxt ? `, ajustado pelo que caiu em prova onde há prova (${baseTxt}; é de outra banca e conta pela metade).` : ' (as instituições não publicam provas antigas).')
+    + ' Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.';
+  $('#rk-col').textContent = 'Base do peso';
   $('#rk').innerHTML = l.map(a => {
     const t = taxa(a.id), q = E.q[a.id] || {f: 0, a: 0};
     const priP = fProva ? (peso(a) >= 0.04 ? 'alta' : peso(a) >= 0.015 ? 'média' : 'baixa') : a.prioridade;
     return `<tr><td><b>${esc(a.assunto)}</b> <span class="sub">${esc(a.disciplina)}</span>${a.subs && a.subs.length ? `<div class="det">Mais cobrado: ${a.subs.slice(0, 4).map(([s, n]) => `${esc(s)} (${n})`).join('; ')}</div>` : ''}</td>
       <td data-r="Prioridade"><span class="pill p-${priP === 'média' ? 'media' : priP}">${priP}</span>${fr.has(a.id) ? ' <span class="pill p-fraco">reforçar</span>' : ''}</td>
       <td data-r="Peso"><span class="peso"><span class="tr" title="${pct(peso(a), 1)} da nota"><i style="width:${(peso(a) / max * 100).toFixed(1)}%"></i></span><span class="num">${pct(peso(a), 1)}</span></span></td>
-      ${semProvas
-        ? `<td data-r="No edital de" style="font-size:13px">${a.edital && a.edital.length ? esc(a.edital.map(i => NOME[i] || i).join(', ')) : '—'}</td>`
-        : `<td class="n" data-r="Caiu">${a.n} ${a.n === 1 ? 'questão' : 'questões'}${nAnos ? `<div class="det">${a.anos} de ${nAnos} anos${a.tendencia === 'subindo' ? ' · subindo' : ''}</div>` : ''}</td>`}
+      <td data-r="Base do peso" style="font-size:13px">${BASE[a.disciplina]
+        ? `<b class="num">${a.n}</b> de ${BASE[a.disciplina].n} questões${nAnos > 1 ? `, em ${a.anos} de ${nAnos} anos` : ''}${a.tendencia === 'subindo' ? ' · subindo' : ''}<div class="det">${esc(BASE[a.disciplina].provas.join(', '))}</div>`
+        : `só edital${a.edital && a.edital.length ? `<div class="det">${esc(a.edital.map(i => NOME[i] || i).join(', '))}</div>` : ''}`}</td>
       <td data-r="Situação"><select data-st="${a.id}" aria-label="Situação de ${esc(a.assunto)}">${SIT.map((s, i) => `<option value="${i}" ${(E.status[a.id] || 0) === i ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
       <td data-r="Questões"><span class="q"><input type="number" min="0" data-qa="${a.id}" value="${q.a}" aria-label="Acertos em ${esc(a.assunto)}"> de <input type="number" min="0" data-qf="${a.id}" value="${q.f}" aria-label="Questões feitas em ${esc(a.assunto)}"></span>${t != null ? `<div class="det">${pct(t)} de acertos</div>` : ''}</td></tr>`;
   }).join('') || '<tr><td colspan="6" class="vazio">Nenhum assunto com peso para essa prova.</td></tr>';
@@ -478,7 +481,7 @@ function rDesempenho() {
   $('#taxas').innerHTML = l.length ? l.map(x => { const k = x.t < 0.65 ? 'crit' : x.t < 0.75 ? 'warn' : 'ok', rot = k === 'crit' ? 'fraco' : k === 'warn' ? 'atenção' : 'bom';
     return `<div class="barra" title="${esc(x.a.assunto)}: ${pct(x.t)} de ${x.f} questões (${rot})"><span class="r">${esc(x.a.assunto)} <span class="sub">· ${rot}</span></span><span class="trilho"><span class="ench k-${k}" style="width:${(x.t * 100).toFixed(1)}%"></span><span class="marca" style="left:65%" aria-hidden="true"></span></span><span class="v">${pct(x.t)}</span></div>`; }).join('')
     : '<p class="vazio">Ainda não há assunto com 5 questões registradas. Registre em Hoje ou em Prioridades.</p>';
-  $('#fs-p').innerHTML = D.provas.map(p => `<optgroup label="${esc(p.nome)}">${D.anteriores.filter(a => a.inst === p.inst).map(a => `<option>${esc(p.nome)} ${a.ano}</option>`).join('')}<option>Formato ${esc(p.nome)}</option></optgroup>`).join('') + '<option>Outro simulado</option>';
+  $('#fs-p').innerHTML = D.provas.map(p => `<optgroup label="${esc(p.nome)}">${D.anteriores.filter(a => a.inst === p.inst).map(a => `<option>${esc(p.nome)} ${a.ano}</option>`).join('')}<option>Formato ${esc(p.nome)}</option></optgroup>`).join('') + (D.anteriores.some(a => a.parecida) ? `<optgroup label="Provas reais de outras bancas">${D.anteriores.filter(a => a.parecida).map(a => `<option>${esc(a.nome)} ${a.ano}</option>`).join('')}</optgroup>` : '') + '<option>Outro simulado</option>';
   if (!$('#fs-d').value) $('#fs-d').value = hojeISO();
 }
 function rAntigas() {
@@ -486,30 +489,40 @@ function rAntigas() {
   $('#divisao').innerHTML = `<thead><tr><th>Prova</th><th>Data</th><th class="n">Questões</th>${ds.map(d => `<th class="n">${d}</th>`).join('')}</tr></thead><tbody>${D.provas.map(p => { const t = p.pontos ? Object.values(p.pontos).reduce((s, v) => s + v, 0) : 0;
     return `<tr><td><b>${esc(p.nome)}</b>${p.extra ? `<div class="det">${esc(p.extra)}</div>` : ''}</td><td data-r="Data">${fD(p.data)}, ${esc(p.horario)}</td><td class="n" data-r="Questões">${p.questoes}</td>${ds.map(d => `<td class="n" data-r="${d}">${p.pontos && p.pontos[d] ? pct(p.pontos[d] / t) : '—'}</td>`).join('')}</tr>`; }).join('')}</tbody>`;
   $('#divisao-nota').textContent = 'Percentual dos pontos da prova objetiva. ' + D.provas.filter(p => p.divisao && p.divisao !== 'edital 2027').map(p => `${p.nome}: ${p.divisao}.`).join(' ');
-  if (!D.anteriores.length && D.coleta) {
-    $('#analisadas-t').textContent = 'Provas antigas: nenhuma instituição publica';
-    $('#analisadas').innerHTML = `<p style="margin:0 0 10px;max-width:70ch">Nenhuma das cinco instituições publica o caderno de questões, e a busca em fontes não oficiais (sites de questões, Scribd, Studocu, Passei Direto, Google Drive, Reddit, YouTube, Instagram aberto, cursinhos) também não achou nenhuma prova aberta. Por isso não dá para contar quais assuntos mais caíram: a prioridade usa só o oficial, isto é, quanto cada disciplina vale em cada prova e os temas de cada edital. Se você conseguir provas antigas com quem já fez, elas entram no cálculo.</p>
-      <table class="rk"><thead><tr><th>Instituição</th><th>O que existe</th><th>Por quê</th><th>Onde pedir</th></tr></thead><tbody>${D.provas.map(p => { const c = D.coleta[p.inst]; return c ? `<tr><td><b>${esc(p.nome)}</b><div class="det">procurado: ${esc(c.periodo)}</div></td><td data-r="O que existe">${esc(c.achou)}</td><td data-r="Por quê">${esc(c.por_que)}</td><td data-r="Onde pedir">${c.contato ? esc(c.contato) : '—'}${c.fonte ? `<div class="det"><a href="${esc(c.fonte)}" target="_blank" rel="noopener">página oficial</a></div>` : ''}${c.fechadas ? `<div class="det">Material pago ou fechado: ${esc(c.fechadas)}</div>` : ''}</td></tr>` : ''; }).join('')}</tbody></table>
-      ${D.poucas && D.poucas.length ? `<p class="sub" style="margin:10px 0 0">Questões soltas achadas: ${esc(D.poucas.map(q => `${NOME[q.inst] || q.inst} ${q.ano}, ${q.n} (${q.assuntos.join(', ')})`).join('; '))}. São poucas demais para medir o que mais cai e ficam fora do cálculo.</p>` : ''}`;
-  } else
-  $('#analisadas').innerHTML = D.anteriores.length ? `<table class="rk"><thead><tr><th>Instituição</th><th class="n">Ano</th><th class="n">Questões</th><th>Gabarito</th><th>Fonte</th></tr></thead><tbody>${D.anteriores.map(a => `<tr><td>${esc(NOME[a.inst] || a.inst)}</td><td class="n" data-r="Ano">${a.ano}</td><td class="n" data-r="Questões">${a.validas}${a.anuladas ? ` <span class="sub">(+${a.anuladas} anulada${a.anuladas > 1 ? 's' : ''})</span>` : ''}</td><td data-r="Gabarito">${a.gabarito ? 'sim' : 'sem gabarito'}</td><td data-r="Fonte">${a.fonte_prova ? `<a href="${esc(a.fonte_prova)}" target="_blank" rel="noopener">${a.selo === 'secundaria' ? 'cópia não oficial' : 'prova oficial'}</a>` : '—'}${a.selo === 'secundaria' ? `<div class="det">${a.onde_achou ? esc(a.onde_achou) + ' · ' : ''}${a.parcial ? 'questões soltas · ' : ''}${esc(a.autenticidade || 'autenticidade não conferida')}</div>` : ''}</td></tr>`).join('')}</tbody></table>`
-    + (D.provas.filter(p => !D.anteriores.some(a => a.inst === p.inst)).length ? `<p class="sub" style="margin:8px 0 0">Sem prova anterior encontrada: ${esc(D.provas.filter(p => !D.anteriores.some(a => a.inst === p.inst)).map(p => p.nome).join(', '))}. Nelas vale a média das outras instituições.</p>` : '')
-    : '<p class="vazio">Nenhuma prova anterior encontrada ainda.</p>';
+  const temDados = Object.entries(BASE).filter(([, b]) => b).map(([d]) => d), semDados = ['Clínica Médica', 'Dermatologia'].filter(d => !BASE[d]);
+  $('#analisadas-t').textContent = D.anteriores.length ? 'Provas com questões analisadas' : 'Provas antigas: nenhuma instituição publica';
+  const intro = D.anteriores.length
+    ? `<p style="margin:0 0 10px;max-width:70ch">Das cinco provas com data marcada, nenhuma tem o caderno de questões público. A única prova inteira achada foi a da ${esc(D.anteriores.map(a => `${a.nome} ${a.ano}`).join(', '))}, que é de outra banca. Ela entra de dois jeitos: como simulado com prova real, e no peso dos assuntos de ${esc(temDados.join(' e '))}, contando pela metade.${semDados.length ? ` ${esc(semDados.join(' e '))} continua só pelo edital.` : ''}</p>`
+    : `<p style="margin:0 0 10px;max-width:70ch">Nenhuma das cinco instituições publica o caderno de questões, e a busca em fontes não oficiais também não achou nenhuma prova aberta. Por isso não dá para contar quais assuntos mais caíram: a prioridade usa só o oficial, isto é, quanto cada disciplina vale em cada prova e os temas de cada edital. Se você conseguir provas antigas com quem já fez, elas entram no cálculo.</p>`;
+  const tabAnt = D.anteriores.length ? `<table class="rk"><thead><tr><th>Prova</th><th class="n">Questões</th><th>Disciplinas</th><th>Arquivos</th></tr></thead><tbody>${D.anteriores.map(a => `<tr><td><b>${esc(a.nome || NOME[a.inst] || a.inst)} ${a.ano}</b>${a.parecida ? '<div class="det">outra banca: prova parecida</div>' : ''}</td><td class="n" data-r="Questões">${a.validas}${a.anuladas ? ` <span class="sub">(+${a.anuladas} anulada${a.anuladas > 1 ? 's' : ''})</span>` : ''}</td><td data-r="Disciplinas">${a.por_disciplina ? esc(Object.entries(a.por_disciplina).map(([d, n]) => `${d} ${n}`).join(', ')) : '—'}</td><td data-r="Arquivos">${a.fonte_prova ? `<a href="${esc(a.fonte_prova)}" target="_blank" rel="noopener">${a.selo === 'secundaria' ? 'cópia não oficial' : 'prova oficial'}</a>` : '—'}${a.fonte_gabarito ? ` · <a href="${esc(a.fonte_gabarito)}" target="_blank" rel="noopener">gabarito</a>` : ''}${a.selo === 'secundaria' ? `<div class="det">${a.onde_achou ? esc(a.onde_achou) + ' · ' : ''}${a.parcial ? 'questões soltas · ' : ''}${esc(a.autenticidade || 'autenticidade não conferida')}</div>` : ''}</td></tr>`).join('')}</tbody></table>` : '';
+  const insts = D.coleta ? Object.keys(D.coleta).filter(k => !k.startsWith('_')) : [];
+  const tabCol = insts.length ? `<h3 style="margin:18px 0 8px">O que existe de cada instituição</h3>
+      <p class="sub" style="margin:0 0 8px;max-width:70ch">Busca feita nos sites oficiais, em cópias arquivadas da web e em fontes não oficiais: sites de questões, repositórios de documentos, Google Drive, Reddit, Telegram aberto, YouTube, Instagram aberto e cursinhos.</p>
+      <table class="rk"><thead><tr><th>Instituição</th><th>O que existe</th><th>Por quê</th><th>Onde pedir</th></tr></thead><tbody>${insts.map(i => { const c = D.coleta[i]; return `<tr><td><b>${esc(NOME[i] || i)}</b><div class="det">procurado: ${esc(c.periodo)}</div></td><td data-r="O que existe">${esc(c.achou)}</td><td data-r="Por quê">${esc(c.por_que)}</td><td data-r="Onde pedir">${c.contato ? esc(c.contato) : '—'}${c.fonte ? `<div class="det"><a href="${esc(c.fonte)}" target="_blank" rel="noopener">página oficial</a></div>` : ''}${c.fechadas ? `<div class="det">Fechado, pago ou para salvar: ${esc(c.fechadas)}</div>` : ''}</td></tr>`; }).join('')}</tbody></table>` : '';
+  const soltas = D.poucas && D.poucas.length ? `<p class="sub" style="margin:10px 0 0">Questões soltas achadas: ${esc(D.poucas.map(q => `${NOME[q.inst] || q.inst} ${q.ano}, ${q.n} (${q.assuntos.join(', ')})`).join('; '))}. São poucas demais para medir o que mais cai e ficam fora do cálculo.</p>` : '';
+  $('#analisadas').innerHTML = intro + tabAnt + tabCol + soltas;
   const tot = d => D.assuntos.filter(a => a.disciplina === d).reduce((t, a) => t + a.n, 0);
   $('#incid').innerHTML = ds.filter(d => tot(d)).map(d => { const l = D.assuntos.filter(a => a.disciplina === d).sort((a, b) => b.n - a.n), T = tot(d), mx = Math.max(...l.map(a => a.n));
-    return `<div class="card" style="margin-bottom:16px"><h2>${d}: o que mais caiu</h2><p class="sub" style="margin:2px 0 12px">${T} questões nas provas analisadas. Percentual dentro da disciplina.</p><div class="barras">${l.map(a => `<div class="barra" title="${esc(a.assunto)}: ${a.n} questões, ${pct(a.n / T, 1)}; caiu em ${a.anos} de ${D.anos_analisados.length} anos"><span class="r">${esc(a.assunto)}</span><span class="trilho"><span class="ench" style="width:${(a.n / mx * 100).toFixed(1)}%"></span></span><span class="v">${a.n ? pct(a.n / T) : '0'}</span></div>`).join('')}</div>
-      ${l.some(a => !a.n) ? `<p class="sub" style="margin:10px 0 0">Não caíram nas provas analisadas, mas fazem parte do conteúdo e estão no plano: ${esc(l.filter(a => !a.n).map(a => a.assunto).join(', '))}.</p>` : ''}</div>`; }).join('');
-  $('#metodo').innerHTML = !D.anteriores.length ? `<h2>Como a prioridade é calculada</h2><ul style="margin:6px 0 0;padding-left:18px;font-size:14.5px">
-    <li>O peso de um assunto numa prova é a parte dos pontos da disciplina (pelo edital 2027) dividida pelos temas que o edital dessa prova lista na disciplina. O peso final é a média entre as provas.</li>
-    <li>Por isso a Clínica Médica fica no topo: vale 70 % na UERJ, 67 % no Azulay e 86 % na HCE. A HCAP fica fora da conta porque o edital não diz quantas questões há de cada área.</li>
-    <li>Os assuntos que somam a primeira metade do peso são prioridade alta; até 85 %, média; o resto, baixa. Baixa continua no plano, com menos tempo.</li>
-    <li>Dentro da mesma disciplina os assuntos ficam empatados. Quem desempata é o seu desempenho: assunto com menos de 65 % de acertos vira ponto fraco e ganha mais tempo quando você refaz o plano.</li></ul>`
-  : `<h2>Como a prioridade é calculada</h2><ul style="margin:6px 0 0;padding-left:18px;font-size:14.5px">
-    <li>Cada questão das provas anteriores foi classificada por disciplina, assunto e subassunto, na mesma tabela para todas as instituições. Anuladas ficam fora.</li>
-    <li>O peso de um assunto é a média, entre as provas de 2027, da parte da nota que ele deve valer: a parte da prova na disciplina vezes a frequência do assunto nas provas anteriores daquela instituição.</li>
-    <li>Assunto que caiu em mais anos ganha um pouco mais; o que subiu nos dois últimos anos, também.</li>
-    <li>Os assuntos que somam a primeira metade do peso são prioridade alta; até 85 %, média; o resto, baixa. Prioridade baixa continua no plano com tempo mínimo: o que caiu pouco também pode cair.</li></ul>
-    ${D.avisos && D.avisos.length ? `<p class="aviso" style="margin-top:12px">${D.avisos.map(esc).join('<br>')}</p>` : ''}`;
+    return `<div class="card" style="margin-bottom:16px"><h2>${d}: o que mais caiu</h2><p class="sub" style="margin:2px 0 12px">${T} questões${BASE[d] ? ` da prova ${esc(BASE[d].provas.join(', '))}` : ''}. Percentual dentro da disciplina. É um ano só, de outra banca: mostra o estilo, não uma tendência.</p><div class="barras">${l.map(a => `<div class="barra" title="${esc(a.assunto)}: ${a.n} questões, ${pct(a.n / T, 1)}${a.subs && a.subs.length ? '. ' + esc(a.subs.map(s => s[0]).join('; ')) : ''}"><span class="r">${esc(a.assunto)}</span><span class="trilho"><span class="ench" style="width:${(a.n / mx * 100).toFixed(1)}%"></span></span><span class="v">${a.n ? pct(a.n / T) : '0'}</span></div>`).join('')}</div>
+      ${l.some(a => !a.n) ? `<p class="sub" style="margin:10px 0 0">Não caíram nessa prova, mas fazem parte do conteúdo e estão no plano: ${esc(l.filter(a => !a.n).map(a => a.assunto).join(', '))}.</p>` : ''}</div>`; }).join('');
+  // relatos do que cai (não é prova, não entra no peso)
+  const T2 = D.temas || [];
+  if (T2.length) {
+    const rj = T2.filter(t => t.inst !== 'geral'), ger = T2.filter(t => t.inst === 'geral');
+    const porAss = {}; for (const t of ger) (porAss[t.assunto || t.disciplina] ||= []).push(t.tema);
+    const fontes = [...new Map(T2.map(t => [t.fonte, t.tipo_fonte])).entries()];
+    $('#temas').hidden = false;
+    $('#temas').innerHTML = `<h2>O que dizem que cai</h2><p class="sub" style="margin:2px 0 12px;max-width:70ch">Relatos de aprovadas e aulas abertas de cursinhos. São lembranças, sem ano confirmado: não são prova e não entram no peso. Servem para conferir se você não está esquecendo algum tema.</p>
+      ${rj.length ? `<h3 style="margin-bottom:6px">Sobre as provas do RJ</h3><ul style="margin:0 0 14px;padding-left:18px;font-size:14.5px">${rj.map(t => `<li><b>${esc(NOME[t.inst] || t.inst)}:</b> ${esc(t.tema)}</li>`).join('')}</ul>` : ''}
+      ${ger.length ? `<details><summary style="cursor:pointer;font-weight:600">Temas citados para provas de especialização em geral (${ger.length})</summary><ul style="margin:8px 0 0;padding-left:18px;font-size:14.5px">${Object.entries(porAss).map(([a, l]) => `<li><b>${esc(a)}:</b> ${esc(l.join('; '))}</li>`).join('')}</ul></details>` : ''}
+      <p class="sub" style="margin:12px 0 0">Fontes: ${fontes.map(([u, t], i) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc((t || 'fonte ' + (i + 1)).split('(')[0].trim())}</a>`).join(' · ')}</p>`;
+  }
+  $('#metodo').innerHTML = `<h2>Como a prioridade é calculada</h2><ul style="margin:6px 0 0;padding-left:18px;font-size:14.5px">
+    <li>O peso de um assunto numa prova é a parte dos pontos da disciplina (pelo edital 2027) repartida entre os temas que o edital dessa prova lista. O peso final é a média entre as provas.</li>
+    ${temDados.length ? `<li>Em ${esc(temDados.join(' e '))}, a repartição também usa o que caiu em prova (${esc(baseTxt)}). Como é de outra banca e um ano só, conta pela metade e é misturada com o edital: assunto que não caiu ali continua com peso.</li>` : ''}
+    <li>A Clínica Médica fica no topo porque vale 70 % na UERJ, 67 % no Azulay e 86 % na HCE. A HCAP fica fora da conta porque o edital não diz quantas questões há de cada área.</li>
+    <li>Os assuntos que somam a primeira metade do peso são prioridade alta; até 85 %, média; o resto, baixa. Baixa continua no plano, com menos tempo: o que caiu pouco também pode cair.</li>
+    <li>${semDados.length ? `Em ${esc(semDados.join(' e '))}, os assuntos ficam quase empatados. ` : ''}Quem ajusta o resto é o seu desempenho: assunto com menos de 65 % de acertos vira ponto fraco e ganha mais tempo quando você refaz o plano.</li></ul>`;
   $('#gerado').textContent = fD(D.gerado_em) + '/' + D.gerado_em.slice(0, 4);
 }
 

@@ -115,9 +115,34 @@
    "contato": "pos@unifase-rj.edu.br",
    "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
    "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar"
+  },
+  "uff": {
+   "periodo": "2014 a 2026",
+   "achou": "Caderno completo e gabarito oficial da prova de 2026 (50 questões de Dermatologia, 24/02/2026), convertido e classificado; gabaritos oficiais de 2022, 2023 e 2024 (só a letra); editais de vários anos. A prova da UFF é toda de Dermatologia, sem Clínica Médica",
+   "por_que": "A Faculdade de Medicina da UFF libera prova e gabarito junto com o resultado da 1ª etapa, por poucos dias, para recurso; depois tira o link da página. O arquivo de 2026 continuava no servidor e foi achado pelo índice do Bing. O de 2025 saiu numa pasta do Google Drive que hoje pede login",
+   "contato": "concursos.cmm@id.uff.br ou mpd.cmm@id.uff.br",
+   "fonte": "https://editais.uff.br/tags/dermatologia",
+   "fechadas": "Pasta do Google Drive com o caderno e o gabarito de 2025 (https://drive.google.com/drive/folders/1eBfe1ZmtRdYv99P27TKGpqC5jPhoI99t), fechada desde 17/02/2025; vale pedir à secretaria. Na seleção de 2027, salvar prova e gabarito assim que saírem no portal de editais",
+   "_acrescentado_por": "frente 'repositorios' da busca profunda, 01/12/2026"
   }
  },
  "so_gabarito": [
+  {
+   "inst": "azulay",
+   "ano": 2007
+  },
+  {
+   "inst": "azulay",
+   "ano": 2008
+  },
+  {
+   "inst": "azulay",
+   "ano": 2009
+  },
+  {
+   "inst": "azulay",
+   "ano": 2012
+  },
   {
    "inst": "azulay",
    "ano": 2016
@@ -159,6 +184,26 @@
    "ano": 2026
   },
   {
+   "inst": "hce",
+   "ano": 2020
+  },
+  {
+   "inst": "hce",
+   "ano": 2022
+  },
+  {
+   "inst": "hce",
+   "ano": 2023
+  },
+  {
+   "inst": "hce",
+   "ano": 2024
+  },
+  {
+   "inst": "hce",
+   "ano": 2026
+  },
+  {
    "inst": "uerj",
    "ano": 2021
   },
@@ -173,6 +218,18 @@
   {
    "inst": "uerj",
    "ano": 2026
+  },
+  {
+   "inst": "uff",
+   "ano": 2022
+  },
+  {
+   "inst": "uff",
+   "ano": 2023
+  },
+  {
+   "inst": "uff",
+   "ano": 2024
   }
  ],
  "poucas": [
@@ -186,7 +243,474 @@
    ]
   }
  ],
- "anteriores": [],
+ "nomes": {
+  "uerj": "UERJ",
+  "hcap": "HCAP / Instituto Carlos Chagas",
+  "azulay": "Azulay (Santa Casa)",
+  "pgrj": "Policlínica Geral do RJ",
+  "hce": "HCE / UNIFASE",
+  "uff": "UFF (HUAP)",
+  "ufrj": "UFRJ (HUCFF)"
+ },
+ "base": {
+  "Clínica Médica": null,
+  "Dermatologia": {
+   "n": 50,
+   "provas": [
+    "UFF (HUAP) 2026"
+   ]
+  },
+  "Inglês": null
+ },
+ "temas": [
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Fenômenos e sinais com epônimo (Koebner, Renbök, Wolf, Nikolsky, Darier, patergia, Zileri, tríplice reação de Lewis)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Curetagem metódica de Brocq (sinal da vela, membrana de Duncan, orvalho sangrante)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Dermatopatologia e Exames complementares",
+   "tema": "Lâmpada de Wood: cor da fluorescência em cada dermatose",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Doenças bolhosas autoimunes",
+   "tema": "Pênfigo vulgar x foliáceo (desmogleínas 3 e 1, mucosa, variantes vegetante, fogo selvagem, Senear-Usher)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Doenças bolhosas autoimunes",
+   "tema": "Penfigoide bolhoso: bolha tensa e imunofluorescência linear na membrana basal",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Manifestações cutâneas de doenças sistêmicas",
+   "tema": "Porfiria cutânea tardia: gatilhos (álcool, hemocromatose, hepatite C)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Lúpus cutâneo: subtipos e chance de evoluir para lúpus sistêmico",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Lúpus: autoanticorpos (anti-Ro/SSA, anti-La/SSB, anti-dsDNA, anti-Sm)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Terapêutica dermatológica e Cirurgia",
+   "tema": "Imunobiológicos (indicações e alvos)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Dermatomiosite: pápulas de Gottron, heliotropo, calcinose na forma juvenil",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Esclerose sistêmica limitada: síndrome CREST e autoanticorpos (anticentrômero, anti-Scl-70)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Morfeia linear em golpe de sabre e síndrome de Parry-Romberg",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Hanseníase",
+   "tema": "Hanseníase: estados reacionais (tipo 1 e tipo 2) x recidiva",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Hanseníase",
+   "tema": "Efeitos adversos da poliquimioterapia (rifampicina, dapsona, clofazimina)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Infecções virais e IST",
+   "tema": "Herpes-zóster: síndrome de Ramsay Hunt e sinal de Hutchinson; herpesvírus humanos por número",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Infecções virais e IST",
+   "tema": "Molusco contagioso (poxvírus; diferenciais no imunossuprimido)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "Leishmaniose tegumentar: ciclo, úlcera de borda emoldurada, L. braziliensis, tratamento",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Eczemas e Dermatites",
+   "tema": "Dermatite atópica: critérios diagnósticos, Dennie-Morgan, sinal de Hertoghe",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Psoríase: drogas que exacerbam; pustulosa generalizada após retirada de corticoide",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Psoríase: imunobiológicos e a interleucina que cada um inibe",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Cabelos e Unhas",
+   "tema": "Psoríase ungueal: pitting e mancha de óleo",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Pitiríase rósea: etiologia (herpesvírus 6 e 7), medalhão",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "tema": "Erupção fixa medicamentosa (imagem)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "tema": "DRESS associada a anticonvulsivantes",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Tinha do couro cabeludo: microspórica x tricofítica; griseofulvina x terbinafina",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Paracoccidioidomicose: estomatite moriforme, roda de leme",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Esporotricose: forma linfocutânea (imagem)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Esporotricose: tratamento (itraconazol, iodeto de potássio, anfotericina B)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "PLECT: diagnóstico diferencial das lesões verrucosas",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Câncer de pele não melanoma",
+   "tema": "Carcinoma verrucoso: subtipos (papilomatose oral florida, Buschke-Löwenstein, epitelioma cuniculatum)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Câncer de pele não melanoma",
+   "tema": "Carcinoma basocelular: área H e critérios de alto risco",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Melanoma",
+   "tema": "Melanoma: índice de Breslow e sinal de Hutchinson ungueal",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Perfil da prova: quadro clínico e diagnóstico diferencial pesam mais que tratamento",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Dermatopatologia e Exames complementares",
+   "tema": "Perfil da prova: histopatologia pouco cobrada (exceção: buloses)",
+   "fonte": "https://www.youtube.com/watch?v=Yz64EJbrTDQ",
+   "tipo_fonte": "aula aberta de cursinho (MedCof Derma A.Prova, masterclass no YouTube, 09/2024; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Pitiríase versicolor: sinal de Zileri e micológico direto",
+   "fonte": "https://www.youtube.com/watch?v=OLmH6r-dkUY",
+   "tipo_fonte": "correção de simulado de cursinho (MedCof Derma A.Prova, YouTube, 08/2025; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Infecções bacterianas",
+   "tema": "Dermatoses por bactérias corineformes (eritrasma, tricomicose, ceratólise)",
+   "fonte": "https://www.youtube.com/watch?v=OLmH6r-dkUY",
+   "tipo_fonte": "correção de simulado de cursinho (MedCof Derma A.Prova, YouTube, 08/2025; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "Leishmaniose: anfotericina B como escolha na gestante",
+   "fonte": "https://www.youtube.com/watch?v=OLmH6r-dkUY",
+   "tipo_fonte": "correção de simulado de cursinho (MedCof Derma A.Prova, YouTube, 08/2025; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Semiologia: termos e fenômenos da parte introdutória",
+   "fonte": "https://www.youtube.com/watch?v=OLmH6r-dkUY",
+   "tipo_fonte": "correção de simulado de cursinho (MedCof Derma A.Prova, YouTube, 08/2025; legenda automática)"
+  },
+  {
+   "inst": "azulay",
+   "ano": null,
+   "disciplina": "Clínica Médica",
+   "assunto": "Oncologia clínica",
+   "tema": "Câncer de mama (questão isolada, fora do padrão Clínica + Dermato)",
+   "fonte": "https://www.youtube.com/watch?v=8w3tttIsdWQ",
+   "tipo_fonte": "podcast de mentoria com aprovada (IPM/Pedro Miranda, YouTube, 10/2023; legenda automática)"
+  },
+  {
+   "inst": "azulay",
+   "ano": null,
+   "disciplina": "Clínica Médica",
+   "assunto": "Farmacologia e Outros",
+   "tema": "Perfil da prova: só Clínica Médica e Dermatologia; sem GO, Pediatria e Preventiva",
+   "fonte": "https://www.youtube.com/watch?v=8w3tttIsdWQ",
+   "tipo_fonte": "podcast de mentoria com aprovada (IPM/Pedro Miranda, YouTube, 10/2023; legenda automática)"
+  },
+  {
+   "inst": "ufrj",
+   "ano": null,
+   "disciplina": "Outras",
+   "assunto": "Prova geral",
+   "tema": "Especialização da UFRJ: prova de todas as áreas, parecida com a de residência",
+   "fonte": "https://www.youtube.com/watch?v=8w3tttIsdWQ",
+   "tipo_fonte": "podcast de mentoria com aprovada (IPM/Pedro Miranda, YouTube, 10/2023; legenda automática)"
+  },
+  {
+   "inst": "azulay",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Perfil da prova: metade Clínica Médica, metade Dermatologia aprofundada; prova difícil",
+   "fonte": "https://www.youtube.com/watch?v=gnR3_F6cGjc",
+   "tipo_fonte": "vídeo de aprovada contando as provas do RJ (YouTube, 04/2020; legenda automática)"
+  },
+  {
+   "inst": "ufrj",
+   "ano": null,
+   "disciplina": "Inglês",
+   "assunto": "Compreensão de texto",
+   "tema": "Inglês: tradução de um caso clínico",
+   "fonte": "https://www.youtube.com/watch?v=gnR3_F6cGjc",
+   "tipo_fonte": "vídeo de aprovada contando as provas do RJ (YouTube, 04/2020; legenda automática)"
+  },
+  {
+   "inst": "ufrj",
+   "ano": null,
+   "disciplina": "Clínica Médica",
+   "assunto": "Prova geral",
+   "tema": "Especialização da UFRJ: muita Clínica Médica; não lembrou de Pediatria apesar do edital",
+   "fonte": "https://www.youtube.com/watch?v=gnR3_F6cGjc",
+   "tipo_fonte": "vídeo de aprovada contando as provas do RJ (YouTube, 04/2020; legenda automática)"
+  },
+  {
+   "inst": "pgrj",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Policlínica: bem mais Dermatologia do que Clínica Médica",
+   "fonte": "https://www.youtube.com/watch?v=gnR3_F6cGjc",
+   "tipo_fonte": "vídeo de aprovada contando as provas do RJ (YouTube, 04/2020; legenda automática)"
+  },
+  {
+   "inst": "uff",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Especialização da UFF: só Dermatologia e Clínica Médica; Dermato aprofundada, lesões complexas e diagnóstico diferencial",
+   "fonte": "https://www.youtube.com/watch?v=vUNhKx2ubqs",
+   "tipo_fonte": "vídeo de mentoria (Mentoria Residência, YouTube, 02/2023; legenda automática)"
+  },
+  {
+   "inst": "geral",
+   "ano": null,
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Perfil das provas de pós (cita Azulay e UFF): Dermatologia aprofundada, estilo diferente da residência",
+   "fonte": "https://www.reddit.com/r/MedicinaBrasil/comments/1tm8rzz/pós_de_dermato_certificadas_pela_sbd/",
+   "tipo_fonte": "tópico do Reddit r/MedicinaBrasil (lido pelo arquivo público pullpush.io)"
+  }
+ ],
+ "anteriores": [
+  {
+   "inst": "uff",
+   "ano": 2026,
+   "parecida": true,
+   "nome": "UFF (HUAP)",
+   "duracao": null,
+   "ingresso": 2026,
+   "total": 50,
+   "validas": 50,
+   "anuladas": 0,
+   "por_disciplina": {
+    "Dermatologia": 50
+   },
+   "selo": "oficial",
+   "fonte_prova": "https://www.editais.uff.br/sites/default/files/arquivos/Prova%20de%20Dermatologia%20%28%20Concurso%20Unificado-2026%29%20%281%29.pdf",
+   "fonte_gabarito": "https://editais.uff.br/sites/default/files/arquivos/Gabarito%20de%20Prova%20do%20Curso%20de%20Especializa%C3%A7%C3%A3o%20em%20Dermatologia%20%282026%29.pdf",
+   "gabarito": true,
+   "parcial": false,
+   "onde_achou": "Portal de Editais da UFF (servidor oficial; endereço do arquivo obtido no índice do Bing, pois o link saiu da página do edital)",
+   "autenticidade": "prova e gabarito do servidor oficial da UFF (editais.uff.br); as respostas do gabarito são coerentes com os enunciados nas questões conferidas (1, 2, 3, 4, 5, 7, 8, 15, 16, 17, 21, 25, 27, 28, 29, 35, 36, 50)",
+   "conferencia": null
+  }
+ ],
  "disciplinas": [
   "Clínica Médica",
   "Dermatologia",
@@ -199,7 +723,7 @@
    "assunto": "Cardiologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -228,7 +752,7 @@
    "assunto": "Pneumologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -257,7 +781,7 @@
    "assunto": "Gastroenterologia e Hepatologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -286,7 +810,7 @@
    "assunto": "Nefrologia e Distúrbios hidroeletrolíticos",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -315,7 +839,7 @@
    "assunto": "Reumatologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -344,7 +868,7 @@
    "assunto": "Infectologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -373,7 +897,7 @@
    "assunto": "Neurologia",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -402,7 +926,7 @@
    "assunto": "Farmacologia e Outros",
    "prioridade": "alta",
    "peso": 0.05364,
-   "score": 0.04559,
+   "score": 0.05364,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -431,7 +955,7 @@
    "assunto": "Endocrinologia e Metabologia",
    "prioridade": "alta",
    "peso": 0.03614,
-   "score": 0.03072,
+   "score": 0.03614,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -459,7 +983,7 @@
    "assunto": "Hematologia",
    "prioridade": "alta",
    "peso": 0.03614,
-   "score": 0.03072,
+   "score": 0.03614,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -487,7 +1011,7 @@
    "assunto": "Compreensão de texto",
    "prioridade": "média",
    "peso": 0.03571,
-   "score": 0.03036,
+   "score": 0.03571,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -513,7 +1037,7 @@
    "assunto": "Emergência e Terapia intensiva",
    "prioridade": "média",
    "peso": 0.03281,
-   "score": 0.02789,
+   "score": 0.03281,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -539,7 +1063,7 @@
    "assunto": "Psiquiatria",
    "prioridade": "média",
    "peso": 0.03281,
-   "score": 0.02789,
+   "score": 0.03281,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -560,191 +1084,25 @@
    "subs": []
   },
   {
-   "id": "dermatologia-semiologia-e-lesoes-elementares",
-   "disciplina": "Dermatologia",
-   "assunto": "Semiologia e Lesões elementares",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-eczemas-e-dermatites",
-   "disciplina": "Dermatologia",
-   "assunto": "Eczemas e Dermatites",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-psoriase-e-erupcoes-eritematoescamosas",
-   "disciplina": "Dermatologia",
-   "assunto": "Psoríase e Erupções eritematoescamosas",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-acne-rosacea-e-anexos-glandulares",
-   "disciplina": "Dermatologia",
-   "assunto": "Acne, Rosácea e Anexos glandulares",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-discromias",
-   "disciplina": "Dermatologia",
-   "assunto": "Discromias",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-urticaria-reacoes-a-drogas-e-farmacodermias",
-   "disciplina": "Dermatologia",
-   "assunto": "Urticária, Reações a drogas e Farmacodermias",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
    "id": "dermatologia-doencas-bolhosas-autoimunes",
    "disciplina": "Dermatologia",
    "assunto": "Doenças bolhosas autoimunes",
    "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.03111,
+   "score": 0.03111,
+   "n": 5,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0.2,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 5
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
+    "uerj": 0.025,
+    "azulay": 0.02857,
+    "pgrj": 0.07086,
     "hce": 0
    },
    "edital": [
@@ -753,82 +1111,49 @@
     "pgrj",
     "azulay"
    ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-colagenoses-e-vasculites-cutaneas",
-   "disciplina": "Dermatologia",
-   "assunto": "Colagenoses e Vasculites cutâneas",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-infeccoes-bacterianas",
-   "disciplina": "Dermatologia",
-   "assunto": "Infecções bacterianas",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
+   "subs": [
+    [
+     "Pênfigo vulgar: histopatologia",
+     1
+    ],
+    [
+     "Dermatose por IgA linear induzida por droga: histopatologia",
+     1
+    ],
+    [
+     "Dermatose por IgA linear: imunofluorescência",
+     1
+    ],
+    [
+     "Dermatose por IgA linear induzida por vancomicina: tratamento",
+     1
+    ],
+    [
+     "Imunobuloses: antígenos, epidemiologia e tratamento",
+     1
+    ]
+   ]
   },
   {
    "id": "dermatologia-micoses-superficiais-e-profundas",
    "disciplina": "Dermatologia",
    "assunto": "Micoses superficiais e profundas",
    "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.03111,
+   "score": 0.03111,
+   "n": 5,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0.4,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 5
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
+    "uerj": 0.025,
+    "azulay": 0.02857,
+    "pgrj": 0.07086,
     "hce": 0
    },
    "edital": [
@@ -837,26 +1162,49 @@
     "pgrj",
     "azulay"
    ],
-   "subs": []
+   "subs": [
+    [
+     "Dermatofitoses: agentes e tratamento",
+     1
+    ],
+    [
+     "Micoses subcutâneas e oportunistas: clínica",
+     1
+    ],
+    [
+     "Micetomas: clínica e tratamento",
+     1
+    ],
+    [
+     "Paracoccidioidomicose: formas clínicas e sequelas",
+     1
+    ],
+    [
+     "Esporotricose: diagnóstico",
+     1
+    ]
+   ]
   },
   {
-   "id": "dermatologia-hanseniase",
+   "id": "dermatologia-psoriase-e-erupcoes-eritematoescamosas",
    "disciplina": "Dermatologia",
-   "assunto": "Hanseníase",
+   "assunto": "Psoríase e Erupções eritematoescamosas",
    "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.02587,
+   "score": 0.02587,
+   "n": 4,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 4
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
+    "uerj": 0.02071,
+    "azulay": 0.02381,
+    "pgrj": 0.05896,
     "hce": 0
    },
    "edital": [
@@ -865,26 +1213,45 @@
     "pgrj",
     "azulay"
    ],
-   "subs": []
+   "subs": [
+    [
+     "Dermatoses eritematoescamosas: diagnóstico diferencial clínico",
+     1
+    ],
+    [
+     "Psoríase: formas clínicas e desencadeantes",
+     1
+    ],
+    [
+     "Psoríase: tratamento sistêmico e imunobiológicos",
+     1
+    ],
+    [
+     "Eritrodermia: causas",
+     1
+    ]
+   ]
   },
   {
-   "id": "dermatologia-leishmaniose-e-doencas-tropicais",
+   "id": "dermatologia-colagenoses-e-vasculites-cutaneas",
    "disciplina": "Dermatologia",
-   "assunto": "Leishmaniose e Doenças tropicais",
+   "assunto": "Colagenoses e Vasculites cutâneas",
    "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.02587,
+   "score": 0.02587,
+   "n": 4,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 4
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
+    "uerj": 0.02071,
+    "azulay": 0.02381,
+    "pgrj": 0.05896,
     "hce": 0
    },
    "edital": [
@@ -893,222 +1260,45 @@
     "pgrj",
     "azulay"
    ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-infeccoes-virais-e-ist",
-   "disciplina": "Dermatologia",
-   "assunto": "Infecções virais e IST",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-dermatozoonoses",
-   "disciplina": "Dermatologia",
-   "assunto": "Dermatozoonoses",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-tumores-benignos-e-lesoes-pre-malignas",
-   "disciplina": "Dermatologia",
-   "assunto": "Tumores benignos e Lesões pré-malignas",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-cancer-de-pele-nao-melanoma",
-   "disciplina": "Dermatologia",
-   "assunto": "Câncer de pele não melanoma",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-melanoma",
-   "disciplina": "Dermatologia",
-   "assunto": "Melanoma",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-linfomas-cutaneos-e-outros-tumores-malignos",
-   "disciplina": "Dermatologia",
-   "assunto": "Linfomas cutâneos e Outros tumores malignos",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-genodermatoses-e-dermatologia-pediatrica",
-   "disciplina": "Dermatologia",
-   "assunto": "Genodermatoses e Dermatologia pediátrica",
-   "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
-    "hce": 0
-   },
-   "edital": [
-    "uerj",
-    "hcap",
-    "pgrj",
-    "azulay"
-   ],
-   "subs": []
+   "subs": [
+    [
+     "Colagenoses: manifestações cutâneas e lúpus induzido por drogas",
+     1
+    ],
+    [
+     "Lúpus eritematoso cutâneo: formas clínicas e autoanticorpos",
+     1
+    ],
+    [
+     "Dermatomiosite: clínica",
+     1
+    ],
+    [
+     "Vasculites cutâneas: associações",
+     1
+    ]
+   ]
   },
   {
    "id": "dermatologia-manifestacoes-cutaneas-de-doencas-sistemicas",
    "disciplina": "Dermatologia",
    "assunto": "Manifestações cutâneas de doenças sistêmicas",
    "prioridade": "média",
-   "peso": 0.01721,
-   "score": 0.01463,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.02063,
+   "score": 0.02063,
+   "n": 3,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0.33,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 3
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0.01667,
-    "pgrj": 0.03968,
+    "uerj": 0.01643,
+    "azulay": 0.01905,
+    "pgrj": 0.04705,
     "hce": 0
    },
    "edital": [
@@ -1117,7 +1307,373 @@
     "pgrj",
     "azulay"
    ],
-   "subs": []
+   "subs": [
+    [
+     "Necrobiose lipoídica: clínica e complicações",
+     1
+    ],
+    [
+     "Dermatoses metabólicas: porfiria e xantomas",
+     1
+    ],
+    [
+     "Diabetes mellitus: manifestações cutâneas",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-dermatopatologia-e-exames-complementares",
+   "disciplina": "Dermatologia",
+   "assunto": "Dermatopatologia e Exames complementares",
+   "prioridade": "média",
+   "peso": 0.01661,
+   "score": 0.01661,
+   "n": 3,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 3
+   },
+   "porProva": {
+    "uerj": 0.01643,
+    "azulay": 0.01429,
+    "pgrj": 0.03571,
+    "hce": 0
+   },
+   "edital": [
+    "uerj"
+   ],
+   "subs": [
+    [
+     "Psoríase: histopatologia",
+     1
+    ],
+    [
+     "Granuloma anular: histopatologia",
+     1
+    ],
+    [
+     "Esclerodermia: histopatologia",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-cabelos-e-unhas",
+   "disciplina": "Dermatologia",
+   "assunto": "Cabelos e Unhas",
+   "prioridade": "média",
+   "peso": 0.01661,
+   "score": 0.01661,
+   "n": 3,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 3
+   },
+   "porProva": {
+    "uerj": 0.01643,
+    "azulay": 0.01429,
+    "pgrj": 0.03571,
+    "hce": 0
+   },
+   "edital": [
+    "uerj"
+   ],
+   "subs": [
+    [
+     "Semiologia ungueal: sinais e causas",
+     1
+    ],
+    [
+     "Tumores ungueais",
+     1
+    ],
+    [
+     "Alopecias e doenças do couro cabeludo",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-acne-rosacea-e-anexos-glandulares",
+   "disciplina": "Dermatologia",
+   "assunto": "Acne, Rosácea e Anexos glandulares",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Acne: epidemiologia e variantes",
+     1
+    ],
+    [
+     "Acne induzida por drogas",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-infeccoes-bacterianas",
+   "disciplina": "Dermatologia",
+   "assunto": "Infecções bacterianas",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0.5,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Piodermites e outras infecções bacterianas: agentes e clínica",
+     1
+    ],
+    [
+     "Tuberculose cutânea: formas clínicas",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-hanseniase",
+   "disciplina": "Dermatologia",
+   "assunto": "Hanseníase",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Hanseníase: formas clínicas e alteração de sensibilidade",
+     1
+    ],
+    [
+     "Reação hansênica tipo 2: indicações de corticoide",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-infeccoes-virais-e-ist",
+   "disciplina": "Dermatologia",
+   "assunto": "Infecções virais e IST",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Sífilis: história natural e sorologia",
+     1
+    ],
+    [
+     "Dermatoviroses: clínica",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-tumores-benignos-e-lesoes-pre-malignas",
+   "disciplina": "Dermatologia",
+   "assunto": "Tumores benignos e Lesões pré-malignas",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 1,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Nevo recorrente: características e diferencial com melanoma",
+     1
+    ],
+    [
+     "Tumores cutâneos benignos dolorosos",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-cancer-de-pele-nao-melanoma",
+   "disciplina": "Dermatologia",
+   "assunto": "Câncer de pele não melanoma",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Carcinoma espinocelular: fatores de alto risco",
+     1
+    ],
+    [
+     "Carcinoma basocelular: estratificação de risco",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-linfomas-cutaneos-e-outros-tumores-malignos",
+   "disciplina": "Dermatologia",
+   "assunto": "Linfomas cutâneos e Outros tumores malignos",
+   "prioridade": "média",
+   "peso": 0.01539,
+   "score": 0.01539,
+   "n": 2,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 2
+   },
+   "porProva": {
+    "uerj": 0.01214,
+    "azulay": 0.01429,
+    "pgrj": 0.03515,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Micose fungoide: variantes e prognóstico",
+     1
+    ],
+    [
+     "Sarcoma de Kaposi: histopatologia e imuno-histoquímica",
+     1
+    ]
+   ]
   },
   {
    "id": "clinica-medica-oncologia-clinica",
@@ -1125,7 +1681,7 @@
    "assunto": "Oncologia clínica",
    "prioridade": "baixa",
    "peso": 0.01531,
-   "score": 0.01301,
+   "score": 0.01531,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -1150,7 +1706,7 @@
    "assunto": "Geriatria",
    "prioridade": "baixa",
    "peso": 0.01531,
-   "score": 0.01301,
+   "score": 0.01531,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -1170,88 +1726,322 @@
    "subs": []
   },
   {
+   "id": "dermatologia-semiologia-e-lesoes-elementares",
+   "disciplina": "Dermatologia",
+   "assunto": "Semiologia e Lesões elementares",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 1,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Estrutura da pele: células e matriz extracelular",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-eczemas-e-dermatites",
+   "disciplina": "Dermatologia",
+   "assunto": "Eczemas e Dermatites",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Dermatite de contato: alérgica × irritativa",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-urticaria-reacoes-a-drogas-e-farmacodermias",
+   "disciplina": "Dermatologia",
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 1,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Farmacodermias graves: DRESS, AGEP e NET",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-leishmaniose-e-doencas-tropicais",
+   "disciplina": "Dermatologia",
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 1,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Leishmaniose tegumentar: clínica e tratamento",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-dermatozoonoses",
+   "disciplina": "Dermatologia",
+   "assunto": "Dermatozoonoses",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Escabiose: clínica e transmissão",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-melanoma",
+   "disciplina": "Dermatologia",
+   "assunto": "Melanoma",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Melanoma: biópsia, estadiamento e terapia-alvo",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-genodermatoses-e-dermatologia-pediatrica",
+   "disciplina": "Dermatologia",
+   "assunto": "Genodermatoses e Dermatologia pediátrica",
+   "prioridade": "baixa",
+   "peso": 0.01016,
+   "score": 0.01016,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 1,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00952,
+    "pgrj": 0.02324,
+    "hce": 0
+   },
+   "edital": [
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
+   ],
+   "subs": [
+    [
+     "Genodermatoses: características clínicas",
+     1
+    ]
+   ]
+  },
+  {
    "id": "dermatologia-terapeutica-dermatologica-e-cirurgia",
    "disciplina": "Dermatologia",
    "assunto": "Terapêutica dermatológica e Cirurgia",
    "prioridade": "baixa",
-   "peso": 0.01305,
-   "score": 0.01109,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
+   "peso": 0.00897,
+   "score": 0.00897,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
    "tendencia": "poucos anos para dizer",
-   "dificil": null,
+   "dificil": 0,
    "imagem": 0,
-   "porInst": {},
+   "porInst": {
+    "uff": 1
+   },
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0,
-    "pgrj": 0.03968,
+    "uerj": 0.00786,
+    "azulay": 0.00476,
+    "pgrj": 0.02324,
     "hce": 0
    },
    "edital": [
     "uerj",
     "pgrj"
    ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-dermatopatologia-e-exames-complementares",
-   "disciplina": "Dermatologia",
-   "assunto": "Dermatopatologia e Exames complementares",
-   "prioridade": "baixa",
-   "peso": 0.00312,
-   "score": 0.00266,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0,
-    "pgrj": 0,
-    "hce": 0
-   },
-   "edital": [
-    "uerj"
-   ],
-   "subs": []
-  },
-  {
-   "id": "dermatologia-cabelos-e-unhas",
-   "disciplina": "Dermatologia",
-   "assunto": "Cabelos e Unhas",
-   "prioridade": "baixa",
-   "peso": 0.00312,
-   "score": 0.00266,
-   "n": 0,
-   "anos": 0,
-   "recorrencia": 0,
-   "tendencia": "poucos anos para dizer",
-   "dificil": null,
-   "imagem": 0,
-   "porInst": {},
-   "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0,
-    "pgrj": 0,
-    "hce": 0
-   },
-   "edital": [
-    "uerj"
-   ],
-   "subs": []
+   "subs": [
+    [
+     "Imunossupressores e outras drogas sistêmicas: efeitos adversos",
+     1
+    ]
+   ]
   },
   {
    "id": "dermatologia-fotobiologia-e-cosmiatria",
    "disciplina": "Dermatologia",
    "assunto": "Fotobiologia e Cosmiatria",
    "prioridade": "baixa",
-   "peso": 0.00312,
-   "score": 0.00266,
+   "peso": 0.00613,
+   "score": 0.00613,
+   "n": 1,
+   "anos": 1,
+   "recorrencia": 1,
+   "tendencia": "poucos anos para dizer",
+   "dificil": 0,
+   "imagem": 0,
+   "porInst": {
+    "uff": 1
+   },
+   "porProva": {
+    "uerj": 0.00786,
+    "azulay": 0.00476,
+    "pgrj": 0.0119,
+    "hce": 0
+   },
+   "edital": [
+    "uerj"
+   ],
+   "subs": [
+    [
+     "Fotodermatoses: clínica",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dermatologia-discromias",
+   "disciplina": "Dermatologia",
+   "assunto": "Discromias",
+   "prioridade": "baixa",
+   "peso": 0.00492,
+   "score": 0.00492,
    "n": 0,
    "anos": 0,
    "recorrencia": 0,
@@ -1260,18 +2050,23 @@
    "imagem": 0,
    "porInst": {},
    "porProva": {
-    "uerj": 0.0125,
-    "azulay": 0,
-    "pgrj": 0,
+    "uerj": 0.00357,
+    "azulay": 0.00476,
+    "pgrj": 0.01134,
     "hce": 0
    },
    "edital": [
-    "uerj"
+    "uerj",
+    "hcap",
+    "pgrj",
+    "azulay"
    ],
    "subs": []
   }
  ],
- "anos_analisados": [],
+ "anos_analisados": [
+  2026
+ ],
  "avisos": [
   "HCAP / Instituto Carlos Chagas: divisão por disciplina desconhecida; a prova não entra no peso combinado"
  ]

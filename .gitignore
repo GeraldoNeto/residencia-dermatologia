@@ -15,3 +15,6 @@ dados/privado/
 estudo-rj/provas/
 estudo-rj/classificacao/
 estudo-rj/estudo-artifact.html
+
+# relatos do que caiu, com trechos de vídeos (uso pessoal); os temas sem trecho vão em dados-estudo.json
+estudo-rj/temas-lembrados/
