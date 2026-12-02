@@ -2182,7 +2182,7 @@
     "pontuacao": 0.878,
     "fonte_prova": "https://www.uepa.br/sites/default/files/editais/edital102023_boletimdequestoes.pdf",
     "fonte_gabarito": "https://www.uepa.br/sites/default/files/editais/edital102023_gabaritofinal.pdf",
-    "gabarito_preliminar": "https://www.uepa.br/sites/default/files/editais/edital102023_gabaritofinal.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Prova só de Dermatologia, 50 questões de 4 alternativas (a–d), sem imagem. Mistura casos clínicos curtos (diagnóstico ou conduta) com perguntas diretas de livro-texto e muitas questões de 'analise as afirmativas I a IV'; várias pedem a alternativa INCORRETA. Nível de residência/graduação avançada, menos detalhista que a UFF 2026: cobra clássicos (Wood, Brocq, Nikolsky, Koebner, Rollet, roda de leme, anti-histona, desmogleínas) e muita infecciosa/tropical (hanseníase, micoses, leishmaniose, IST), com bibliografia Azulay e Belda/Tratado."
@@ -2275,7 +2275,7 @@
     "pontuacao": 0.789,
     "fonte_prova": "https://portal.coseac.uff.br/wp-content/uploads/2025/09/UFF_Edital_2025_SUPERIOR_MEDICO_AREA_DERMATOLOGIA.pdf",
     "fonte_gabarito": "https://portal.coseac.uff.br/wp-content/uploads/2025/10/UFF_2025_gabarito_aposrecursos_Medico_Area_Dermatologia.pdf",
-    "gabarito_preliminar": "https://portal.coseac.uff.br/wp-content/uploads/2025/10/UFF_2025_gabarito_aposrecursos_Medico_Area_Dermatologia.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "35 questões de Dermatologia com 5 alternativas (A–E), sem imagem. Quase todas no formato 'assinale a correta sobre X', com cinco afirmações soltas de detalhe de livro-texto (Sampaio-Rivitti e Azulay são citados nos pareceres dos recursos), além de epônimos e sinais (Zileri, Pautrier, corimbiformes, nevo de Ota), lacunas, I–V e um 'exceto'. Só 3 casos clínicos, dois deles compartilhados (esporotricose 33–34; penfigoide por gliptina 37–39, na sequência histopatologia → IF → tratamento). Nível alto: cobra raridades (pitiríase rotunda, sarcoma epitelioide, degeneração mixoide)."
@@ -2428,7 +2428,7 @@
     "pontuacao": 0.573,
     "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf",
     "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
-    "gabarito_preliminar": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Perguntas curtas e diretas, muitas sem caso clínico ('Qual é o tratamento de escolha...'), 4 alternativas. Em 2026 a banca pôs uma sequência de Dermatologia pediátrica de ectoparasitoses (escabiose, piolho, larva migrans, tungíase) e cobrou interação medicamentosa no tratamento da onicomicose."
@@ -2457,7 +2457,7 @@
     "pontuacao": 0.53,
     "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2025.pdf",
     "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
-    "gabarito_preliminar": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Banca própria da UEPA com 5 alternativas, muitas perguntas diretas ('no que se refere a..., assinale a correta') e casos curtos. Dermatologia concentrada em hanseníase (3 questões, com detalhe de baciloscopia, globias, lesões foveolares e reações) e sífilis, ambas dentro do bloco de Preventiva; alternativas recheadas de epônimos dermatológicos (Auspitz, Zileri, Brocq)."
@@ -2487,7 +2487,7 @@
     "pontuacao": 0.528,
     "fonte_prova": "https://conhecimento.fgv.br/sites/default/files/concursos/101-prova-geral-nsc101-tipo-1.pdf",
     "fonte_gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
-    "gabarito_preliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "FGV: 20 questões por área, 5 alternativas, casos curtos e objetivos; usa afirmativas I/II/III e 'está correto o que se afirma em'. Dermatologia concentrada em Pediatria (dermatoses do recém-nascido, exantemas, escabiose) e Cirurgia (margem do melanoma), com sinais cutâneos como pista em Clínica."
@@ -2546,7 +2546,7 @@
     "pontuacao": 0.517,
     "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf",
     "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
-    "gabarito_preliminar": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Mesma banca da UEPA, mas em 2026 os casos ficaram longos e laboratoriais, com 5 alternativas. A Dermatologia migrou da Preventiva (hanseníase em 2025) para a Clínica: farmacodermia grave com eosinofilia e HHV-6, angioedema, vasculite crioglobulinêmica e pele do diabético."
@@ -2573,7 +2573,7 @@
     "pontuacao": 0.515,
     "fonte_prova": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
     "fonte_gabarito": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
-    "gabarito_preliminar": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Formato próprio: situações-problema com 3 questões encadeadas; 1–45 de múltipla escolha (4 alternativas) e 46–75 de resposta curta escrita, corrigida por padrão de resposta. Dermatologia aparece como bloco inteiro de um caso (urticária aguda, sífilis na gestação, sarampo), cobrando mecanismo, conduta e protocolo do Ministério da Saúde."
@@ -2604,7 +2604,7 @@
     "pontuacao": 0.51,
     "fonte_prova": "https://www.residencia.ufrj.br/images/2024/PROVAS/QUADROI/PROVA_DE_CONHECIMENTOS_GERAIS_2024_-_FINAL_compressed.pdf",
     "fonte_gabarito": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
-    "gabarito_preliminar": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas; o caderno não traz títulos de área). Em Clínica Médica, 14 de 30 são casos clínicos (enunciado médio de ~300 caracteres) e o resto pergunta direta ('Pode-se afirmar...'), 2 no formato 'Analise as afirmativas I-III', 2 com figura. Dermatologia aparece dentro de Clínica (bulose com histopatologia e IFD; sarcoidose) e Pediatria (pitiríase rósea, farmacodermia), sempre como caso curto com diagnóstico."
@@ -2661,7 +2661,7 @@
     "pontuacao": 0.491,
     "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-2025-ACESSO-DIRETO-E-PROVA-DE-AUTOAVALIACAO-1o-EDITAL.pdf",
     "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
-    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Mesmo padrão FUNDMED: casos de UBS e emergência, 4 alternativas, muitas 'assinale a assertiva correta' e questões de associar colunas. Dermatologia concentrada no bloco de Medicina de Família (dermatite seborreica, úlcera genital, dermatoses ocupacionais), com dose e esquema do Ministério da Saúde."
@@ -2748,7 +2748,7 @@
     "pontuacao": 0.481,
     "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2025-A4-DIREITO-AUTORAL.pdf",
     "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
-    "gabarito_preliminar": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Mesmo formato Nucvest: 20 por área, 4 alternativas, enunciados curtos e perguntas de memorização, às vezes em par (diagnóstico numa questão e agente na seguinte). Dermatologia cobrada no nível do generalista: hanseníase em afirmativas, exantemas clássicos, sífilis com testes discordantes."
@@ -2861,7 +2861,7 @@
     "pontuacao": 0.422,
     "fonte_prova": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/PROVA_CLINICA_MEDICA.pdf",
     "fonte_gabarito": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
-    "gabarito_preliminar": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Prova só de Clínica Médica (o comunicado nº 02 tirou o conteúdo de SUS), 50 questões de 5 alternativas (A–E), sem imagem. Casos clínicos curtos ambientados em Recife e no interior de PE, perguntando conduta inicial, exame confirmatório ou diagnóstico, e muitas questões 'é INCORRETO afirmar'. Cobra diretrizes recentes (EULAR/ACR 2019, ACLS, rastreamento de câncer colorretal) em nível de residência; quase nada de Dermatologia."
@@ -2889,7 +2889,7 @@
     "pontuacao": 0.407,
     "fonte_prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/133876/fgv-2024-ebserh-acesso-direto-prova.pdf",
     "fonte_gabarito": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
-    "gabarito_preliminar": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "secundaria",
     "estilo": "FGV: casos longos e ricos em dados, 5 alternativas longas (frases inteiras, várias condutas combinadas). Dermatologia em casos clássicos bem descritos (DRESS por alopurinol, zóster no imunossuprimido, melanoma com linfonodo, exantema súbito), sem foto; a dificuldade está em descartar alternativas parcialmente certas."
@@ -2918,7 +2918,7 @@
     "pontuacao": 0.407,
     "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto.pdf",
     "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
-    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Casos clínicos médios com 4 alternativas e assertivas a julgar ('assinale a assertiva correta'). Dermatologia de ambulatório (UBS): diagnóstico clínico pela descrição, tratamento de primeira linha com dose e tempo, e mecanismo de reação a droga. Sem fotos dermatológicas."
@@ -2974,7 +2974,7 @@
     "pontuacao": 0.402,
     "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf",
     "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
-    "gabarito_preliminar": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Enunciados curtos ('Leia o caso a seguir'), 4 alternativas, cobrança direta de reconhecimento clássico. Dermatologia pede o diagnóstico pela descrição típica (células muriformes, dobras flexurais) e a conduta-padrão de biópsia do melanoma."
@@ -3002,7 +3002,7 @@
     "pontuacao": 0.402,
     "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-E-ESPECIALIZACAO-MEDICA-2025-ACESSO-DIRETOICSANTA-CASA-1o-EDITAL.pdf",
     "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
-    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Prova com áreas tituladas (Clínica 1–20, Pediatria 21–40, Preventiva 41–60, GO 61–80, Cirurgia 81–100), 4 alternativas, várias questões de afirmativas I–IV. Dermatologia curta e direta: descrição clássica (sinal do orvalho sangrante, púrpura palpável, eritema tóxico) e um detalhe de associação."
@@ -3029,7 +3029,7 @@
     "pontuacao": 0.395,
     "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2025/10/1022.0011_Acesso_Direto_NS_DM_POS-PRELO.pdf",
     "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
-    "gabarito_preliminar": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "secundaria",
     "estilo": "60 questões, 5 alternativas, blocos de 12 por área. Mistura casos clínicos (Clínica, Cirurgia) com enunciados-aula seguidos de pergunta direta ou 'NÃO está de acordo' (Pediatria, Preventiva). Dermatologia no nível do generalista: IST ulcerativa, exantema infantil e micose superficial."
@@ -3219,7 +3219,7 @@
     "pontuacao": 0.382,
     "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf",
     "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
-    "gabarito_preliminar": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Mesmo formato do Enamed 2026: casos de atenção primária, 4 alternativas. Dermatologia com raciocínio de generalista: lesão após arranhadura de gato com histologia (corpos asteroides) e manejo coletivo de surto de escabiose."
@@ -3273,7 +3273,7 @@
     "pontuacao": 0.37,
     "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2023/12/100-121_ACESSO_DIRETO_Selecao_Publica_RM-2024_SES-SP_SUS-SP.pdf",
     "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
-    "gabarito_preliminar": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "secundaria",
     "estilo": "Quadrix: 5 alternativas, muitas questões em formato 'assinale a correta' com afirmativas longas, situação hipotética curta e imagens de ECG/ultrassom. Dermatologia aparece como farmacodermia (alternativas que testam definição de DRESS e o limite de 30% da NET) e tratamento de IST; cobra definição de livro."
@@ -3485,7 +3485,7 @@
     "pontuacao": 0.332,
     "fonte_prova": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_prova.pdf",
     "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_gabarito_apos_recursos.pdf",
-    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_gabarito_apos_recursos.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "Prova curta (50 questões, 10 por área, 5 alternativas A–E, sem imagem). Em Clínica Médica metade é pergunta direta de diretriz ou conceito (critérios de Light, asma, síndrome metabólica em V/F, indicação de endoscopia) e metade é caso curto de 1 parágrafo com 'diagnóstico/exame' ou 'conduta'; há questões com 'exceto/incorreta' e alternativas longas, quase textuais de manual. Dermatologia só aparece de passagem, dentro de GO (IST, sífilis)."
@@ -3512,7 +3512,7 @@
     "pontuacao": 0.327,
     "fonte_prova": "http://www.coseac.uff.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf (baixado do espelho https://www.coseacuff.net.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf)",
     "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
-    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "100 questões, 20 por área, A–E, sem imagem. Clínica Médica muito ancorada em diretrizes brasileiras citadas no enunciado (SBC hipertensão e dislipidemia, GOLD) e em casos encadeados ('leia o caso e responda às questões 9 e 10'), com perguntas de conduta/tratamento. Dermatologia aparece só como achado clínico dentro de Pediatria, GO e Infectologia, em nível fácil a médio."
@@ -3539,7 +3539,7 @@
     "pontuacao": 0.32,
     "fonte_prova": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_prova.pdf",
     "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
-    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "90 questões, 18 por área, A–E, sem imagem. Clínica Médica com predomínio de caso clínico curto (13 de 18 começam com idade/sexo) pedindo diagnóstico ou conduta; poucas negativas. Alternativas em geral curtas em CM e muito longas em Preventiva. A única questão dermatológica pura (hanseníase) vem em Preventiva, no formato 'qual afirmação é evidência para a prática', copiando trechos de manual do MS."
@@ -3592,7 +3592,7 @@
     "pontuacao": 0.295,
     "fonte_prova": "https://www.residencia.ufrj.br/images/2025/conhecimentos_compressed.pdf",
     "fonte_gabarito": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
-    "gabarito_preliminar": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
+    "gabarito_preliminar": null,
     "gabarito_tipo": "definitivo",
     "selo": "oficial",
     "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas). Em Clínica Médica, 17 de 30 são casos clínicos curtos (~250 caracteres) e o resto pergunta direta de fato isolado ('Pode-se afirmar...', 'É contraindicação absoluta...'), 1 no formato de afirmativas e 3 com figura. Pouca Dermatologia: só uma questão clara (foto de tinha do couro cabeludo, conduta)."

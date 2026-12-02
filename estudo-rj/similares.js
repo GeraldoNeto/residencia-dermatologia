@@ -71,7 +71,7 @@ for (const p of provas) {
   const idp = p.id || p.arquivo.replace('.json', '');
   linhas.push({id: idp, frente: p.frente, instituicao: curto(idp, p.instituicao), instituicao_oficial: p.instituicao, uf: curto(idp, p.instituicao).includes('(') ? null : (p.uf || null), banca: p.banca || null, ano: p.ano, tipo: p.tipo,
     total: p.total_questoes ?? null, n, anuladas, dist, cobertura: n ? cobertas / n : null, semelUff, iguais, cobr, niv,
-    fonte_prova: p.fonte_prova || null, fonte_gabarito: p.gabarito_definitivo_url || p.fonte_gabarito || null, gabarito_preliminar: definitivo && p.gabarito_definitivo_url ? p.fonte_gabarito : null,
+    fonte_prova: p.fonte_prova || null, fonte_gabarito: p.gabarito_definitivo_url || p.fonte_gabarito || null, gabarito_preliminar: definitivo && p.gabarito_definitivo_url && p.fonte_gabarito && p.fonte_gabarito !== p.gabarito_definitivo_url ? p.fonte_gabarito : null,
     gabarito_tipo: definitivo ? 'definitivo' : (p.gabarito_definitivo_url || p.fonte_gabarito) ? (p.gabarito_tipo || 'sem indicação') : 'sem gabarito', selo: p.selo || null, estilo: p.estilo || null, obs: p.obs || null,
     temas: Object.entries(dist).sort((a, b) => b[1] - a[1]).map(([a, k]) => `${a} (${k})`)});
 }
