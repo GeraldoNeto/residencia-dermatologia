@@ -202,6 +202,8 @@ details.mais-card[open]>summary h2::before{content:"▾"}
 .reco-item .acoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .conta #conta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 /* campos nunca mais largos que a tela (a lista de assuntos tem nomes compridos) */
+section.vista{grid-template-columns:minmax(0,1fr)}
+section.vista>*,.card{min-width:0}
 label.cmp{min-width:0;max-width:100%}
 select{max-width:100%}
 .form>*{min-width:0;max-width:100%}
