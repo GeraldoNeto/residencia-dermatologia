@@ -179,6 +179,36 @@ dialog.dlg p{font-size:14.5px;margin:0 0 10px}
 dialog.dlg input{width:100%;font-size:16px;padding:9px 11px}
 .acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--muted);font-size:13px}
+/* simplicidade: frase de cada página, guia, blocos recolhidos, provas recomendadas, menu em grade no celular */
+.para{margin:0;font-size:15.5px;color:var(--muted);max-width:72ch}
+.guia h2{margin-bottom:4px}
+.guia ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.guia li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border-radius:10px;background:var(--surface-2)}
+.guia li.ok{opacity:.75}
+.guia .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13.5px;background:var(--accent);color:var(--accent-ink)}
+.guia li.ok .n{background:var(--ok);color:var(--surface)}
+.guia li b{display:block}
+.guia .acoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+details.mais summary{cursor:pointer;margin-top:10px;font-size:14px;font-weight:600;color:var(--accent)}
+details.mais-card>summary{cursor:pointer;list-style:none;display:grid;gap:2px}
+details.mais-card>summary::-webkit-details-marker{display:none}
+details.mais-card>summary h2{display:flex;align-items:center;gap:8px;margin:0}
+details.mais-card>summary h2::before{content:"▸";color:var(--muted);font-size:15px}
+details.mais-card[open]>summary h2::before{content:"▾"}
+.reco{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.reco-item{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:6px;align-content:start;background:var(--surface)}
+.reco-item b{font-size:15px}
+.reco-item .quando{font-size:13px;font-weight:600;color:var(--accent)}
+.reco-item .acoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.conta #conta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bloco input{width:22px;height:22px}
+@media (max-width:640px){
+  nav.tabs .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+  nav.tabs a{text-align:center;padding:11px 4px;font-size:13.5px;line-height:1.25}
+  .bloco{grid-template-columns:auto minmax(0,1fr)}
+  .bloco .t{grid-column:2;grid-row:1;padding:0}
+  .bloco .x{grid-column:2}
+}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 
@@ -187,33 +217,36 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
     <div>
       <div class="eyebrow">Especializações em Dermatologia · Rio de Janeiro</div>
       <h1>Plano de estudo <span>Dermato RJ</span></h1>
-      <p>Feito a partir dos editais de 2027: mais tempo para o que vale mais pontos em cada prova, sem pular nada do conteúdo. Ajusta-se ao seu desempenho nas questões e nos simulados.</p>
+      <p>Seu plano até as provas de janeiro e fevereiro. Todo dia, abra <b>Hoje</b>, estude o que aparece e marque o que fez.</p>
     </div>
-    <div class="conta" id="conta"></div>
+    <div class="conta"><span id="conta"></span><button class="btn min" type="button" data-guia>Como usar</button></div>
   </div>
-  <div class="provas" id="provas" role="group" aria-label="Provas: toque para ver o resumo"></div>
+  <div class="provas" id="provas" role="group" aria-label="Suas provas: toque em uma para ver data, inscrição e simulado"></div>
   <div class="prova-det" id="prova-det" hidden></div>
 </div></header>
-<nav class="tabs" aria-label="Seções"><div class="wrap">
-  <a href="#hoje">Hoje</a><a href="#cronograma">Cronograma</a><a href="#prioridades">Prioridades</a><a href="#desempenho">Desempenho</a><a href="#provas-antigas">Provas antigas</a><a href="#treino" id="nav-treino" hidden>Treino extra</a>
+<nav class="tabs" aria-label="Menu"><div class="wrap">
+  <a href="#hoje">Hoje</a><a href="#calendario">Meu calendário</a><a href="#assuntos">Assuntos</a><a href="#resultados">Meus resultados</a><a href="#treinar">Provas para treinar</a>
 </div></nav>
 
 <main class="wrap">
   <section class="vista" id="v-hoje">
+    <p class="para">O que estudar hoje. Marque cada item quando terminar: o plano cuida do resto.</p>
+    <div class="card guia" id="guia" hidden></div>
     <div class="grade">
       <div class="card" id="hoje-card"></div>
       <div style="display:grid;gap:16px">
         <div class="card"><h2>Quanto já estudou</h2><div class="barras" id="prog-disc"></div><p class="sub" id="prog-txt" style="margin:10px 0 0"></p></div>
-        <div class="card"><h2>Pontos fracos</h2><div id="fracos"></div></div>
+        <div class="card"><h2>Assuntos para reforçar</h2><div id="fracos"></div></div>
       </div>
     </div>
-    <div class="card">
-      <h2>Registrar questões</h2>
+    <div class="card" id="anotar">
+      <h2>Fez questões? Anote aqui</h2>
+      <p class="sub" style="margin:0 0 10px">Assim o plano descobre em que você erra mais e dá mais tempo a isso.</p>
       <form class="form" id="f-q">
         <label class="cmp" for="fq-a">Assunto<select id="fq-a" required></select></label>
-        <label class="cmp" for="fq-f">Fiz<input id="fq-f" type="number" min="1" max="500" required></label>
-        <label class="cmp" for="fq-c">Acertei<input id="fq-c" type="number" min="0" max="500" required></label>
-        <button class="btn prim" type="submit">Somar</button>
+        <label class="cmp" for="fq-f">Quantas fiz<input id="fq-f" type="number" inputmode="numeric" min="1" max="500" required></label>
+        <label class="cmp" for="fq-c">Quantas acertei<input id="fq-c" type="number" inputmode="numeric" min="0" max="500" required></label>
+        <button class="btn prim" type="submit">Anotar</button>
         <span class="sub" id="fq-msg" role="status"></span>
       </form>
     </div>
@@ -221,67 +254,76 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
   </section>
 
   <section class="vista" id="v-cronograma" hidden>
+    <p class="para">Todos os dias até as provas. Toque num dia para ver o que estudar. Não vai poder estudar num dia? Toque em <b>Folga</b> nele.</p>
     <div class="card">
-      <h2>Ajustar o plano</h2>
+      <h2>Suas horas de estudo</h2>
       <div class="form" style="margin-top:6px">
-        <label class="cmp" for="cfg-h">Horas por semana<input id="cfg-h" type="number" min="5" max="70" step="1"></label>
-        <button class="btn" type="button" id="refaz">Refazer a partir de hoje</button>
+        <label class="cmp" for="cfg-h">Horas por semana que você consegue estudar<input id="cfg-h" type="number" inputmode="numeric" min="5" max="70" step="1"></label>
+        <button class="btn" type="button" id="refaz">Reorganizar a partir de hoje</button>
         <span class="sub" id="cfg-msg" role="status"></span>
       </div>
-      <p class="sub" style="margin:10px 0 0">“Refazer a partir de hoje” tira do plano os assuntos que você marcou como estudados e dá mais tempo aos pontos fracos. Para tirar um dia (viagem, plantão, festa), toque em “Folga” no dia: o plano se reorganiza sozinho.</p>
+      <p class="sub" style="margin:10px 0 0">Atrasou, ou já estudou algum assunto? Toque em <b>Reorganizar a partir de hoje</b>: o plano recomeça de hoje, sem os assuntos que você marcou como estudados e com mais tempo para os que você está errando.</p>
     </div>
     <div id="semanas"></div>
   </section>
 
   <section class="vista" id="v-prioridades" hidden>
+    <p class="para">Todos os assuntos das provas, do mais importante para o menos. Marque o que já estudou e quantas questões acertou.</p>
     <div class="card">
-      <h2>O que estudar mais</h2>
-      <p class="sub" style="margin:4px 0 12px" id="rk-expl"></p>
-      <div class="filtros" id="fil-disc" aria-label="Disciplina"></div>
-      <div class="filtros" id="fil-prova" aria-label="Prova" style="margin-top:8px"></div>
+      <div class="filtros" id="fil-disc" aria-label="Matéria"></div>
+      <div class="form" style="margin-top:10px">
+        <label class="cmp" for="fil-prova-sel">Ver a importância para<select id="fil-prova-sel"></select></label>
+      </div>
+      <details class="mais"><summary>Como a importância foi calculada</summary><p class="sub" id="rk-expl" style="margin:8px 0 0"></p></details>
     </div>
-    <div class="card tab-wrap"><table class="rk"><thead><tr><th>Assunto</th><th>Prioridade</th><th>Peso</th><th id="rk-col">Base do peso</th><th>Situação</th><th>Questões</th></tr></thead><tbody id="rk"></tbody></table></div>
+    <div class="card tab-wrap"><table class="rk"><thead><tr><th>Assunto</th><th>Importância</th><th>Já estudou?</th><th>Questões</th></tr></thead><tbody id="rk"></tbody></table></div>
   </section>
 
   <section class="vista" id="v-desempenho" hidden>
+    <p class="para">Anote os simulados que fizer. O plano mostra onde você está errando mais e dá mais tempo a isso.</p>
     <div class="card">
-      <h2>Registrar simulado</h2>
+      <h2>Anotar um simulado</h2>
       <form class="form" id="f-s">
-        <label class="cmp" for="fs-d">Data<input id="fs-d" type="date" required></label>
-        <label class="cmp" for="fs-p">Prova usada<select id="fs-p"></select></label>
-        <label class="cmp" for="fs-cma">Clínica Médica: acertos<input id="fs-cma" type="number" min="0" max="200"></label>
-        <label class="cmp" for="fs-cmt">de<input id="fs-cmt" type="number" min="0" max="200"></label>
-        <label class="cmp" for="fs-dea">Dermatologia: acertos<input id="fs-dea" type="number" min="0" max="200"></label>
-        <label class="cmp" for="fs-det">de<input id="fs-det" type="number" min="0" max="200"></label>
-        <label class="cmp" for="fs-ina">Inglês: acertos<input id="fs-ina" type="number" min="0" max="50"></label>
-        <label class="cmp" for="fs-int">de<input id="fs-int" type="number" min="0" max="50"></label>
+        <label class="cmp" for="fs-d">Dia<input id="fs-d" type="date" required></label>
+        <label class="cmp" for="fs-p">Qual prova<select id="fs-p"></select></label>
+        <label class="cmp" for="fs-cma">Clínica Médica: acertei<input id="fs-cma" type="number" inputmode="numeric" min="0" max="200"></label>
+        <label class="cmp" for="fs-cmt">de<input id="fs-cmt" type="number" inputmode="numeric" min="0" max="200"></label>
+        <label class="cmp" for="fs-dea">Dermatologia: acertei<input id="fs-dea" type="number" inputmode="numeric" min="0" max="200"></label>
+        <label class="cmp" for="fs-det">de<input id="fs-det" type="number" inputmode="numeric" min="0" max="200"></label>
+        <label class="cmp" for="fs-ina">Inglês: acertei<input id="fs-ina" type="number" inputmode="numeric" min="0" max="50"></label>
+        <label class="cmp" for="fs-int">de<input id="fs-int" type="number" inputmode="numeric" min="0" max="50"></label>
         <button class="btn prim" type="submit">Guardar</button>
         <span class="sub" id="fs-msg" role="status"></span>
       </form>
+      <p class="sub" style="margin:10px 0 0">Preencha só as matérias que a prova tinha.</p>
     </div>
-    <div class="card"><h2>Evolução nos simulados</h2><p class="sub" style="margin:2px 0 10px">Percentual de acertos em cada simulado. A linha tracejada marca 70 %, a nota mínima de UERJ e HCAP.</p><div class="multi" id="evol"></div><div id="sims"></div></div>
-    <div class="card"><h2>Acertos por assunto</h2><p class="sub" style="margin:2px 0 10px">Do pior para o melhor, só assuntos com 5 ou mais questões registradas. Abaixo de 65 % vira ponto fraco e ganha mais tempo ao refazer o plano.</p><div class="barras" id="taxas"></div></div>
-  </section>
-
-  <section class="vista" id="v-provas-antigas" hidden>
-    <div class="card"><h2>Como cada prova de 2027 se divide</h2><div class="tab-wrap"><table class="rk" id="divisao"></table></div><p class="sub" id="divisao-nota" style="margin:8px 0 0"></p></div>
-    <div class="card"><h2 id="analisadas-t">Provas analisadas</h2><div class="tab-wrap" id="analisadas"></div></div>
-    <div id="incid"></div>
-    <div class="card" id="temas" hidden></div>
-    <div class="card" id="metodo"></div>
+    <div class="card"><h2>Como você está indo</h2><p class="sub" style="margin:2px 0 10px">Acertos em cada simulado. A linha tracejada marca 70 %, a nota mínima da UERJ e da HCAP.</p><div class="multi" id="evol"></div><div id="sims"></div></div>
+    <div class="card"><h2>Onde você acerta e onde erra</h2><p class="sub" style="margin:2px 0 10px">Do pior para o melhor, com os assuntos em que você anotou 5 ou mais questões. Abaixo de 65 % de acertos, o assunto vai para "Assuntos para reforçar".</p><div class="barras" id="taxas"></div></div>
   </section>
 
   <section class="vista" id="v-treino" hidden>
-    <div class="card"><h2>Provas parecidas para treinar Dermatologia</h2><p class="sub" id="tr-intro" style="margin:4px 0 0;max-width:72ch"></p></div>
-    <div class="card"><h2>Ranking</h2><p class="sub" style="margin:2px 0 10px;max-width:72ch" id="tr-como"></p><div class="tab-wrap"><table class="rk" id="tr-rank"></table></div></div>
-    <div class="grade">
-      <div class="card"><h2>O que mais cai, por categoria</h2><p class="sub" style="margin:2px 0 10px" id="tr-cat-sub"></p><div class="barras" id="tr-cat"></div></div>
-      <div style="display:grid;gap:16px">
-        <div class="card"><h2>Toda banca cobra</h2><div id="tr-transv"></div></div>
-        <div class="card"><h2>Pode passar despercebido</h2><div id="tr-desp"></div></div>
+    <p class="para">Provas de verdade, com o gabarito, para fazer em casa com tempo de prova. As do seu calendário já estão marcadas nos domingos e dois dias antes de cada prova.</p>
+    <div class="card"><h2>Provas do seu calendário</h2><div class="reco" id="tr-reco"></div></div>
+    <details class="card mais-card"><summary><h2>Todas as provas parecidas (<span id="tr-n"></span>)</h2><span class="sub">Lista completa, da mais parecida com as do RJ para a menos</span></summary>
+      <p class="sub" id="tr-intro" style="margin:10px 0 0;max-width:72ch"></p><p class="sub" style="margin:6px 0 10px;max-width:72ch" id="tr-como"></p><div class="tab-wrap"><table class="rk" id="tr-rank"></table></div>
+    </details>
+    <details class="card mais-card"><summary><h2>O que todas as bancas cobram</h2><span class="sub">Os temas que mais aparecem nessas provas</span></summary>
+      <div class="grade" style="margin-top:12px">
+        <div><h3 style="margin-bottom:6px">Por área</h3><p class="sub" style="margin:2px 0 10px" id="tr-cat-sub"></p><div class="barras" id="tr-cat"></div></div>
+        <div style="display:grid;gap:16px;align-content:start">
+          <div><h3 style="margin-bottom:6px">Toda banca cobra</h3><div id="tr-transv"></div></div>
+          <div><h3 style="margin-bottom:6px">Pode passar despercebido</h3><div id="tr-desp"></div></div>
+        </div>
       </div>
-    </div>
-    <div class="card"><h2>Subtemas que se repetem</h2><div id="tr-subs"></div></div>
+      <h3 style="margin:16px 0 6px">Temas que se repetem</h3><div id="tr-subs"></div>
+    </details>
+    <details class="card mais-card"><summary><h2>Sobre as 5 provas do RJ</h2><span class="sub">Como cada uma se divide, o que existe de prova antiga e como o plano foi feito</span></summary>
+      <h3 style="margin:14px 0 8px">Como cada prova de 2027 se divide</h3><div class="tab-wrap"><table class="rk" id="divisao"></table></div><p class="sub" id="divisao-nota" style="margin:8px 0 0"></p>
+      <h3 style="margin:18px 0 8px" id="analisadas-t">Provas antigas</h3><div class="tab-wrap" id="analisadas"></div>
+      <div id="incid" style="margin-top:16px"></div>
+      <div id="temas" hidden style="margin-top:16px"></div>
+      <div id="metodo" style="margin-top:16px"></div>
+    </details>
   </section>
 </main>
 <footer><div class="wrap">Dados das provas: editais e provas oficiais de cada instituição; cálculo em <span id="gerado"></span>. Confirme datas e horários no edital. Feito por Geraldo Brito Neto · <a href="https://github.com/GeraldoNeto" target="_blank" rel="noopener">github.com/GeraldoNeto</a> · <a href="https://residencia-dermatologia.vercel.app/" target="_blank" rel="noopener">painel de residência</a></div></footer>
@@ -426,7 +468,7 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
       const capRev = Math.min(arred(x.min * 0.25), resta); let usadoRev = 0;
       for (const r of rev) {
         if (usadoRev + r.m > capRev) { const nd = soma(x.data, 1); if (nd < fim) (revisoes.get(nd) || revisoes.set(nd, []).get(nd)).push(r); continue; }
-        add({tipo: 'revisao', titulo: `Revisão (${r.n} dia${r.n > 1 ? 's' : ''} depois): ${titulo(r.a)}`, min: r.m, assunto: r.a.id}); usadoRev += r.m;
+        add({tipo: 'revisao', titulo: `Revisar ${titulo(r.a)}, estudado há ${r.n} dia${r.n > 1 ? 's' : ''}`, min: r.m, assunto: r.a.id}); usadoRev += r.m;
       }
       if (ingles && /terça|sexta/.test(x.semana) && resta >= 30) add({tipo: 'ingles', titulo: 'Inglês: ler um resumo de artigo de Dermatologia e responder 5 perguntas', min: 30, assunto: 'ingles-compreensao-de-texto'});
       if (x.semana === 'sábado') x._margem = Math.min(arred(x.min * 0.25), resta);
@@ -438,20 +480,20 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
           if (item.resta - m > 0 && item.resta - m < 60 && item.resta <= conteudo) m = item.resta; // não deixa sobra pequena para o dia seguinte
           if (m < item.resta && m < 45 && x.blocos.some(b => b.assunto === item.a.id)) break;
           const teo = m < 45 ? 0 : arred(m * 0.55), q = m - teo; // sobra curta vira só questões
-          if (teo) add({tipo: 'teoria', titulo: `Teoria: ${titulo(item.a)}`, min: teo, assunto: item.a.id});
-          if (q) add({tipo: 'questoes', titulo: `Questões: ${titulo(item.a)}`, min: q, assunto: item.a.id});
+          if (teo) add({tipo: 'teoria', titulo: `Estudar ${titulo(item.a)}`, min: teo, assunto: item.a.id});
+          if (q) add({tipo: 'questoes', titulo: `Fazer questões de ${titulo(item.a)}`, min: q, assunto: item.a.id});
           item.resta -= m; conteudo -= m; dado[item.a.disciplina] = (dado[item.a.disciplina] || 0) + m; alocado[item.a.id] = (alocado[item.a.id] || 0) + m;
           if (item.resta <= 0) { porDisc[item.a.disciplina].shift(); fimPass1[item.a.id] = x.data; agendaRev(item.a, x.data); }
         } else {
           const a = proximoDa2a(prox); if (!a) break;
           const m = Math.min(90, conteudo);
-          add({tipo: 'questoes', titulo: `Aprofundar com questões: ${titulo(a)}${fraco.has(a.id) ? ' (ponto fraco)' : ''}`, min: m, assunto: a.id});
+          add({tipo: 'questoes', titulo: `Mais questões de ${titulo(a)}${fraco.has(a.id) ? ' (você está errando bastante aqui)' : ''}`, min: m, assunto: a.id});
           conteudo -= m; dado2[a.id] = (dado2[a.id] || 0) + m; alocado[a.id] = (alocado[a.id] || 0) + m;
         }
       }
       // junta teoria e questões do mesmo assunto no dia
       const junta = []; for (const b of x.blocos) { const j = (b.tipo === 'teoria' || b.tipo === 'questoes') && junta.find(y => y.tipo === b.tipo && y.assunto === b.assunto); if (j) j.min += b.min; else junta.push(b); } x.blocos = junta;
-      if (x._margem) add({tipo: 'margem', titulo: 'Margem: recuperar o que atrasou na semana (ou adiantar a próxima)', min: x._margem});
+      if (x._margem) add({tipo: 'margem', titulo: 'Tempo livre: ponha em dia o que atrasou na semana (ou adiante a próxima)', min: x._margem});
       delete x._margem;
     }
     const naoCoube = Object.values(porDisc).flat().map(x => x.a.id);
@@ -564,6 +606,7 @@ function rConta(st) {
   box.innerHTML = codigo
     ? `<span>${st === 'erro' ? 'Sem conexão: salvo neste aparelho.' : `Plano ligado ao código <b>••••${esc(codigo.slice(-3))}</b>`}</span><button class="btn min" type="button" data-cod>Trocar</button>`
     : `<span>Salvo neste aparelho.</span><button class="btn min prim" type="button" data-cod>Usar em outro aparelho</button>`;
+  if (typeof rGuia === 'function' && document.getElementById('guia')) rGuia();
 }
 (async () => {
   if (window.claude?.use) {
@@ -638,13 +681,13 @@ function listaBlocos(d, ed) {
   if (!d) return '<p class="vazio">Fora do período do plano.</p>';
   if (!d.blocos.length) return `<p class="vazio">${d.tipo === 'folga' ? 'Folga marcada. Descanse.' : 'Sem estudo marcado.'}</p>`;
   return `<ul class="blocos">${d.blocos.map(b => { const k = chaveB(d.data, b), f = !!E.feito[k];
-    return `<li class="bloco k-${b.tipo} ${f ? 'feito' : ''}">${ed && b.tipo !== 'prova' ? `<input type="checkbox" data-feito="${esc(k)}" ${f ? 'checked' : ''} aria-label="Feito: ${esc(b.titulo)}">` : '<span></span>'}<span class="t">${b.min ? H(b.min) : ''}</span><span class="x"><span class="tipo">${ROT_T[b.tipo] || b.tipo}</span>${esc(b.titulo)}${lkProva(b)}</span></li>`; }).join('')}</ul>`;
+    return `<li class="bloco k-${b.tipo} ${f ? 'feito' : ''}">${ed && b.tipo !== 'prova' ? `<input type="checkbox" data-feito="${esc(k)}" ${f ? 'checked' : ''} aria-label="Terminei: ${esc(b.titulo)}">` : '<span></span>'}<span class="t">${b.min ? H(b.min) : ''}</span><span class="x">${esc(b.titulo)}${lkProva(b)}</span></li>`; }).join('')}</ul>`;
 }
 function rHoje() {
   const h = hojeISO(), d = P.dias.find(x => x.data === h), am = P.dias.find(x => x.data === Plano.soma(h, 1));
   const feitos = d ? d.blocos.filter(b => E.feito[chaveB(d.data, b)]).reduce((t, b) => t + b.min, 0) : 0;
   $('#hoje-card').innerHTML = `<div class="dia-cab"><h2>Hoje, ${fDia(h)}</h2><span class="sub">${d ? `${ROT_D[d.tipo]}${d.min ? ` · ${H(feitos)} de ${H(d.min)} feitos` : ''}` : ''}</span></div>${listaBlocos(d, true)}
-    ${d && d.blocos.length ? '<p class="sub" style="margin:10px 0 0">Marque cada bloco ao terminar. Depois de estudar um assunto, mude a situação dele em Prioridades.</p>' : ''}`;
+    ${d && d.blocos.length ? '<p class="sub" style="margin:10px 0 0">Terminou um item? Marque o quadradinho. Terminou um assunto inteiro? Em <a href="#assuntos">Assuntos</a>, marque “Estudei”.</p>' : ''}`;
   $('#amanha-card').innerHTML = `<div class="dia-cab"><h2>Amanhã, ${fDia(Plano.soma(h, 1))}</h2><span class="sub">${am ? ROT_D[am.tipo] : ''}</span></div>${listaBlocos(am, false)}`;
   // progresso por disciplina: assunto estudado vale 1, em estudo vale 0,5, ponderado pelas horas do plano
   const disc = ['Clínica Médica', 'Dermatologia'];
@@ -659,8 +702,27 @@ function rHoje() {
   const fr = fracos();
   $('#fracos').innerHTML = fr.length
     ? `<ul style="margin:0;padding-left:18px">${fr.map(id => `<li><b>${esc(ASS[id].assunto)}</b> <span class="sub">${esc(ASS[id].disciplina)} · ${pct(taxa(id))} de ${E.q[id].f} questões</span></li>`).join('')}</ul>
-       ${fr.some(id => !E.plano.reforco.includes(id)) ? '<p class="sub" style="margin:8px 0 0">Em Cronograma, “Refazer a partir de hoje” dá mais tempo a eles.</p>' : ''}`
-    : '<p class="vazio">Nenhum ainda. Registre as questões que fizer (acima ou em Prioridades): assunto com 10 ou mais questões e menos de 65 % de acertos aparece aqui.</p>';
+       ${fr.some(id => !E.plano.reforco.includes(id)) ? '<p class="sub" style="margin:8px 0 0">Para dar mais tempo a eles, vá em <a href="#calendario">Meu calendário</a> e toque em “Reorganizar a partir de hoje”.</p>' : ''}`
+    : '<p class="vazio">Nenhum por enquanto. Quando você anotar 10 ou mais questões de um assunto e acertar menos de 65 %, ele aparece aqui.</p>';
+  rGuia();
+}
+/* primeiros passos: some quando tudo estiver feito ou quando a pessoa esconder; volta pelo botão "Como usar" */
+function rGuia() {
+  const box = $('#guia');
+  const passos = [
+    {ok: !!E.cfg.horasOk, t: 'Confira quantas horas por semana você consegue estudar', d: `O plano está com ${E.cfg.horas} horas por semana. Se for diferente, ajuste: o calendário se refaz sozinho.`,
+      acoes: `<button class="btn min prim" type="button" data-horas-ok>Está certo</button><a class="btn min" href="#calendario" data-ir-horas>Mudar as horas</a>`},
+    {ok: Object.keys(E.feito).length > 0, t: 'Todo dia, abra Hoje e marque o que terminou', d: 'A lista de hoje está logo abaixo. Marque o quadradinho de cada item ao terminar.'},
+    {ok: Object.keys(E.q).length > 0, t: 'Fez questões? Anote quantas acertou', d: 'É assim que o plano descobre em que você erra mais.', acoes: '<button class="btn min" type="button" data-ir-anotar>Anotar agora</button>'},
+    {ok: !!codigo || origem === 'claude', t: 'Opcional: use o mesmo plano no celular e no computador', d: 'Escolha um código seu e digite o mesmo nos dois aparelhos.', acoes: origem === 'codigo' ? '<button class="btn min" type="button" data-cod>Usar em outro aparelho</button>' : ''},
+  ];
+  const todos = passos.every(p => p.ok);
+  if (E.guiaFechado || (todos && !E.guiaAberto)) { box.hidden = true; return; }
+  box.hidden = false;
+  box.innerHTML = `<h2>Primeiros passos</h2><p class="sub" style="margin:0">Quatro coisas para começar. Os itens feitos ganham ✓.</p>
+    <ol>${passos.map((p, i) => `<li class="${p.ok ? 'ok' : ''}"><span class="n" aria-hidden="true">${p.ok ? '✓' : i + 1}</span><div><b>${p.ok ? '<span class="sr">Feito: </span>' : ''}${p.t}</b><span class="sub">${p.d}</span>${!p.ok && p.acoes ? `<div class="acoes">${p.acoes}</div>` : ''}</div></li>`).join('')}</ol>
+    <p class="sub" style="margin:10px 0 0">Dica: toque em uma prova lá no alto para ver a data, a inscrição e o simulado de treino dela.</p>
+    <div class="acoes" style="display:flex;margin-top:8px"><button class="btn min" type="button" data-guia-fecha>Esconder o guia</button></div>`;
 }
 function rCronograma() {
   $('#cfg-h').value = E.cfg.horas;
@@ -676,32 +738,28 @@ function rCronograma() {
   }).join('') || '<div class="card vazio">As provas já passaram.</div>';
 }
 let fDisc = '', fProva = '';
-const SIT = ['Não comecei', 'Estudando', 'Estudado', 'Revisado'];
+const SIT = ['Ainda não', 'Estudando', 'Estudei', 'Já revisei'];
 function rPrioridades() {
   const discs = [...new Set(D.assuntos.map(a => a.disciplina))];
-  $('#fil-disc').innerHTML = ['', ...discs].map(d => `<button class="chip" type="button" data-fd="${esc(d)}" aria-pressed="${fDisc === d}">${esc(d || 'Todas as disciplinas')}</button>`).join('');
-  $('#fil-prova').innerHTML = ['', ...D.provas.filter(p => p.pontos).map(p => p.inst)].map(i => `<button class="chip" type="button" data-fp="${esc(i)}" aria-pressed="${fProva === i}">${esc(i ? 'Para ' + NOME[i] : 'Todas as provas')}</button>`).join('');
+  $('#fil-disc').innerHTML = ['', ...discs].map(d => `<button class="chip" type="button" data-fd="${esc(d)}" aria-pressed="${fDisc === d}">${esc(d || 'Todas as matérias')}</button>`).join('');
+  $('#fil-prova-sel').innerHTML = ['', ...D.provas.filter(p => p.pontos).map(p => p.inst)].map(i => `<option value="${esc(i)}" ${fProva === i ? 'selected' : ''}>${esc(i ? NOME[i] : 'Todas as provas juntas')}</option>`).join('');
   const fr = new Set(fracos());
   const peso = a => fProva ? (a.porProva[fProva] || 0) : a.peso;
   const l = D.assuntos.filter(a => !fDisc || a.disciplina === fDisc).filter(a => !fProva || peso(a) > 0).sort((a, b) => peso(b) - peso(a));
   const max = Math.max(...l.map(peso), 0.0001);
   const nAnos = D.anos_analisados.length;
-  $('#rk-expl').textContent = 'Peso = quanto da nota o assunto deve valer, em média, nas provas de 2027. Vem dos pontos de cada disciplina e dos temas de cada edital'
+  $('#rk-expl').textContent = 'A importância é quanto da nota o assunto deve valer, em média, nas provas de 2027. Vem dos pontos de cada matéria e dos temas de cada edital'
     + (baseTxt ? `. Onde existe prova, o peso também usa o que caiu nela (${baseTxt}; é de outra banca e conta pela metade).` : ' (as instituições não publicam provas antigas).')
-    + ' Prioridade baixa não é para pular: o assunto entra no plano com menos tempo.';
-  $('#rk-col').textContent = 'Base do peso';
+    + ' “Menos cobrado” não é para pular: o assunto entra no plano com menos tempo.';
+  const IMP = {alta: 'Muito importante', 'média': 'Importante', baixa: 'Menos cobrado'};
   $('#rk').innerHTML = l.map(a => {
     const t = taxa(a.id), q = E.q[a.id] || {f: 0, a: 0};
     const priP = fProva ? (peso(a) >= 0.04 ? 'alta' : peso(a) >= 0.015 ? 'média' : 'baixa') : a.prioridade;
-    return `<tr><td><b>${esc(a.assunto)}</b> <span class="sub">${esc(a.disciplina)}</span>${a.subs && a.subs.length ? `<div class="det">Mais cobrado: ${a.subs.slice(0, 4).map(([s, n]) => `${esc(s)} (${n})`).join('; ')}</div>` : ''}</td>
-      <td data-r="Prioridade"><span class="pill p-${priP === 'média' ? 'media' : priP}">${priP}</span>${fr.has(a.id) ? ' <span class="pill p-fraco">reforçar</span>' : ''}</td>
-      <td data-r="Peso"><span class="peso"><span class="tr" title="${pct(peso(a), 1)} da nota"><i style="width:${(peso(a) / max * 100).toFixed(1)}%"></i></span><span class="num">${pct(peso(a), 1)}</span></span></td>
-      <td data-r="Base do peso" style="font-size:13px">${BASE[a.disciplina]
-        ? `<b class="num">${a.n}</b> de ${BASE[a.disciplina].n} questões${nAnos > 1 ? `, em ${a.anos} de ${nAnos} anos` : ''}${a.tendencia === 'subindo' ? ' · subindo' : ''}<div class="det">${esc(BASE[a.disciplina].provas.join(', '))}</div>`
-        : `só edital${a.edital && a.edital.length ? `<div class="det">${esc(a.edital.map(i => NOME[i] || i).join(', '))}</div>` : ''}`}</td>
-      <td data-r="Situação"><select data-st="${a.id}" aria-label="Situação de ${esc(a.assunto)}">${SIT.map((s, i) => `<option value="${i}" ${(E.status[a.id] || 0) === i ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
-      <td data-r="Questões"><span class="q"><input type="number" min="0" data-qa="${a.id}" value="${q.a}" aria-label="Acertos em ${esc(a.assunto)}"> de <input type="number" min="0" data-qf="${a.id}" value="${q.f}" aria-label="Questões feitas em ${esc(a.assunto)}"></span>${t != null ? `<div class="det">${pct(t)} de acertos</div>` : ''}</td></tr>`;
-  }).join('') || '<tr><td colspan="6" class="vazio">Nenhum assunto com peso para essa prova.</td></tr>';
+    return `<tr><td><b>${esc(a.assunto)}</b> <span class="sub">${esc(a.disciplina)}</span>${a.subs && a.subs.length ? `<div class="det">O que mais cai: ${a.subs.slice(0, 3).map(([s]) => esc(s)).join('; ')}</div>` : ''}</td>
+      <td data-r="Importância"><span class="pill p-${priP === 'média' ? 'media' : priP}">${IMP[priP]}</span>${fr.has(a.id) ? ' <span class="pill p-fraco">reforçar</span>' : ''}<div class="det">vale cerca de ${pct(peso(a), 1)} da nota</div></td>
+      <td data-r="Já estudou?"><select data-st="${a.id}" aria-label="Já estudou ${esc(a.assunto)}?">${SIT.map((s, i) => `<option value="${i}" ${(E.status[a.id] || 0) === i ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+      <td data-r="Questões"><span class="q">acertei <input type="number" inputmode="numeric" min="0" data-qa="${a.id}" value="${q.a}" aria-label="Questões que acertou em ${esc(a.assunto)}"> de <input type="number" inputmode="numeric" min="0" data-qf="${a.id}" value="${q.f}" aria-label="Questões que fez em ${esc(a.assunto)}"></span>${t != null ? `<div class="det">${pct(t)} de acertos</div>` : ''}</td></tr>`;
+  }).join('') || '<tr><td colspan="4" class="vazio">Nenhum assunto cai nessa prova.</td></tr>';
 }
 function serie(svgW, pts, titulo, chave) {
   // pts: [{x: data, y: fração}]; eixo y fixo de 0 a 100 %
@@ -780,8 +838,18 @@ function rAntigas() {
 
 function rTreino() {
   const S = D.similares;
+  // provas do calendário: na ordem em que aparecem nos simulados
+  const T = D.treino || [];
+  const quando = id => { const d = P && P.dias.find(x => x.blocos.some(b => b.tipo === 'simulado' && b.inst === id)); return d ? d.data : null; };
+  const lT = T.map(t => ({...t, dia: quando(t.id)})).sort((a, b) => (a.dia || '9999').localeCompare(b.dia || '9999'));
+  $('#tr-reco').innerHTML = lT.length ? lT.map(t => `<div class="reco-item">
+      ${t.dia ? `<span class="quando">${esc(fDia(t.dia))}${t.dia < hojeISO() ? ' (já passou)' : ''}</span>` : '<span class="quando">Extra, se sobrar tempo</span>'}
+      <b>${esc(t.nome)} ${t.ano}</b>
+      <span class="sub">${esc(t.instrucao)}.</span>
+      <div class="acoes">${t.fonte_prova ? `<a class="btn min prim" href="${esc(t.fonte_prova)}" target="_blank" rel="noopener">Abrir a prova</a>` : ''}${t.fonte_gabarito && t.fonte_gabarito !== t.fonte_prova ? `<a class="btn min" href="${esc(t.fonte_gabarito)}" target="_blank" rel="noopener">Abrir o gabarito</a>` : t.fonte_gabarito ? '<span class="sub">O gabarito está no fim do mesmo arquivo.</span>' : '<span class="sub">Sem gabarito publicado.</span>'}</div>
+    </div>`).join('') : '<p class="vazio">Nenhuma prova escolhida ainda.</p>';
   if (!S || !S.provas || !S.provas.length) return;
-  $('#nav-treino').hidden = false;
+  $('#tr-n').textContent = S.provas.length;
   $('#tr-intro').textContent = `As cinco provas do RJ não publicam caderno. Estas são provas públicas de outras instituições, com caderno e gabarito, em que achamos questões de Dermatologia: ${S.total_provas} provas e ${S.total_questoes} questões de Dermatologia classificadas por assunto. Use para treinar e para ver o que todas as bancas cobram.`;
   $('#tr-como').textContent = 'Ordem pela soma de: tipo de prova (pós em Dermatologia vale mais que título de especialista, que vale mais que acesso direto), semelhança dos assuntos com a prova da UFF 2026, quantos assuntos batem com os editais do RJ, número de questões de Dermatologia, ano e se tem gabarito definitivo. Tudo medido nas questões classificadas.';
   const g = v => v === 'alta' ? 'p-ok' : v === 'média' ? 'p-media' : 'p-baixa';
@@ -805,12 +873,13 @@ function rTreino() {
 document.addEventListener('change', e => {
   const t = e.target;
   if (t.dataset.feito) { if (t.checked) E.feito[t.dataset.feito] = 1; else delete E.feito[t.dataset.feito]; salva(); rHoje(); }
+  else if (t.id === 'fil-prova-sel') { fProva = t.value; rPrioridades(); }
   else if (t.dataset.st) { E.status[t.dataset.st] = +t.value; salva(); rHoje(); }
   else if (t.dataset.qa || t.dataset.qf) {
     const id = t.dataset.qa || t.dataset.qf, q = E.q[id] || {f: 0, a: 0};
     if (t.dataset.qa) q.a = Math.max(0, +t.value || 0); else q.f = Math.max(0, +t.value || 0);
     q.a = Math.min(q.a, q.f); E.q[id] = q; salva(); rPrioridades(); rHoje();
-  } else if (t.id === 'cfg-h') { E.cfg.horas = Math.min(70, Math.max(5, +t.value || 35)); salva(); calcula(); rCronograma(); rHoje(); $('#cfg-msg').textContent = 'Plano refeito com ' + E.cfg.horas + ' h por semana.'; }
+  } else if (t.id === 'cfg-h') { E.cfg.horas = Math.min(70, Math.max(5, +t.value || 35)); E.cfg.horasOk = true; salva(); calcula(); rCronograma(); rHoje(); $('#cfg-msg').textContent = 'Plano refeito com ' + E.cfg.horas + ' h por semana.'; }
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
@@ -819,7 +888,11 @@ document.addEventListener('click', e => {
   else if (b.dataset.fp != null) { fProva = b.dataset.fp; rPrioridades(); }
   else if (b.dataset.prova) { provaSel = provaSel === b.dataset.prova ? null : b.dataset.prova; rProvas(); }
   else if (b.dataset.provaFecha != null) { const q = provaSel; provaSel = null; rProvas(); document.querySelector(`[data-prova="${q}"]`)?.focus(); }
-  else if (b.dataset.irPrio) { fProva = b.dataset.irPrio; fDisc = ''; location.hash = 'prioridades'; rPrioridades(); }
+  else if (b.dataset.irPrio) { fProva = b.dataset.irPrio; fDisc = ''; location.hash = 'assuntos'; rPrioridades(); }
+  else if (b.dataset.horasOk != null) { E.cfg.horasOk = true; salva(); rGuia(); }
+  else if (b.dataset.irAnotar != null) { $('#anotar').scrollIntoView({block: 'start'}); $('#fq-a').focus({preventScroll: true}); }
+  else if (b.dataset.guiaFecha != null) { E.guiaFechado = true; E.guiaAberto = false; salva(); rGuia(); }
+  else if (b.dataset.guia != null) { E.guiaFechado = false; E.guiaAberto = true; salva(); if (location.hash !== '#hoje') location.hash = 'hoje'; rGuia(); $('#guia').scrollIntoView({block: 'start'}); }
   else if (b.dataset.apagaSim != null) { E.sims.splice(+b.dataset.apagaSim, 1); salva(); rDesempenho(); }
   else if (b.id === 'refaz') {
     E.cfg.inicio = hojeISO(); E.plano.estudados = D.assuntos.filter(a => (E.status[a.id] || 0) >= 2).map(a => a.id); E.plano.reforco = fracos();
@@ -841,11 +914,16 @@ $('#f-s').addEventListener('submit', e => {
 });
 
 /* ---------- navegação ---------- */
-const VISTAS = ['hoje', 'cronograma', 'prioridades', 'desempenho', 'provas-antigas', 'treino'];
+// endereço (o que aparece na barra) → seção da página; os nomes antigos continuam funcionando em links já enviados
+const ROTA = {hoje: 'hoje', calendario: 'cronograma', assuntos: 'prioridades', resultados: 'desempenho', treinar: 'treino',
+  cronograma: 'cronograma', prioridades: 'prioridades', desempenho: 'desempenho', 'provas-antigas': 'treino', treino: 'treino'};
+const NOVO = {cronograma: 'calendario', prioridades: 'assuntos', desempenho: 'resultados', treino: 'treinar', 'provas-antigas': 'treinar'};
+const VISTAS = ['hoje', 'cronograma', 'prioridades', 'desempenho', 'treino'];
 function mostra() {
-  const v = VISTAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'hoje';
+  const h = location.hash.slice(1), v = ROTA[h] || 'hoje', canon = NOVO[h] || (ROTA[h] ? h : 'hoje');
   VISTAS.forEach(x => $('#v-' + x).hidden = x !== v);
-  $$('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + v ? 'page' : 'false'));
+  $$('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + canon ? 'page' : 'false'));
+  if (h === 'calendario' && document.activeElement?.dataset?.irHoras != null) $('#cfg-h').focus();
 }
 window.addEventListener('hashchange', () => { mostra(); scrollTo(0, 0); });
 function tudo() {

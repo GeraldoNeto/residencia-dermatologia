@@ -126,7 +126,7 @@
       const capRev = Math.min(arred(x.min * 0.25), resta); let usadoRev = 0;
       for (const r of rev) {
         if (usadoRev + r.m > capRev) { const nd = soma(x.data, 1); if (nd < fim) (revisoes.get(nd) || revisoes.set(nd, []).get(nd)).push(r); continue; }
-        add({tipo: 'revisao', titulo: `Revisão (${r.n} dia${r.n > 1 ? 's' : ''} depois): ${titulo(r.a)}`, min: r.m, assunto: r.a.id}); usadoRev += r.m;
+        add({tipo: 'revisao', titulo: `Revisar ${titulo(r.a)}, estudado há ${r.n} dia${r.n > 1 ? 's' : ''}`, min: r.m, assunto: r.a.id}); usadoRev += r.m;
       }
       if (ingles && /terça|sexta/.test(x.semana) && resta >= 30) add({tipo: 'ingles', titulo: 'Inglês: ler um resumo de artigo de Dermatologia e responder 5 perguntas', min: 30, assunto: 'ingles-compreensao-de-texto'});
       if (x.semana === 'sábado') x._margem = Math.min(arred(x.min * 0.25), resta);
@@ -138,20 +138,20 @@
           if (item.resta - m > 0 && item.resta - m < 60 && item.resta <= conteudo) m = item.resta; // não deixa sobra pequena para o dia seguinte
           if (m < item.resta && m < 45 && x.blocos.some(b => b.assunto === item.a.id)) break;
           const teo = m < 45 ? 0 : arred(m * 0.55), q = m - teo; // sobra curta vira só questões
-          if (teo) add({tipo: 'teoria', titulo: `Teoria: ${titulo(item.a)}`, min: teo, assunto: item.a.id});
-          if (q) add({tipo: 'questoes', titulo: `Questões: ${titulo(item.a)}`, min: q, assunto: item.a.id});
+          if (teo) add({tipo: 'teoria', titulo: `Estudar ${titulo(item.a)}`, min: teo, assunto: item.a.id});
+          if (q) add({tipo: 'questoes', titulo: `Fazer questões de ${titulo(item.a)}`, min: q, assunto: item.a.id});
           item.resta -= m; conteudo -= m; dado[item.a.disciplina] = (dado[item.a.disciplina] || 0) + m; alocado[item.a.id] = (alocado[item.a.id] || 0) + m;
           if (item.resta <= 0) { porDisc[item.a.disciplina].shift(); fimPass1[item.a.id] = x.data; agendaRev(item.a, x.data); }
         } else {
           const a = proximoDa2a(prox); if (!a) break;
           const m = Math.min(90, conteudo);
-          add({tipo: 'questoes', titulo: `Aprofundar com questões: ${titulo(a)}${fraco.has(a.id) ? ' (ponto fraco)' : ''}`, min: m, assunto: a.id});
+          add({tipo: 'questoes', titulo: `Mais questões de ${titulo(a)}${fraco.has(a.id) ? ' (você está errando bastante aqui)' : ''}`, min: m, assunto: a.id});
           conteudo -= m; dado2[a.id] = (dado2[a.id] || 0) + m; alocado[a.id] = (alocado[a.id] || 0) + m;
         }
       }
       // junta teoria e questões do mesmo assunto no dia
       const junta = []; for (const b of x.blocos) { const j = (b.tipo === 'teoria' || b.tipo === 'questoes') && junta.find(y => y.tipo === b.tipo && y.assunto === b.assunto); if (j) j.min += b.min; else junta.push(b); } x.blocos = junta;
-      if (x._margem) add({tipo: 'margem', titulo: 'Margem: recuperar o que atrasou na semana (ou adiantar a próxima)', min: x._margem});
+      if (x._margem) add({tipo: 'margem', titulo: 'Tempo livre: ponha em dia o que atrasou na semana (ou adiante a próxima)', min: x._margem});
       delete x._margem;
     }
     const naoCoube = Object.values(porDisc).flat().map(x => x.a.id);
