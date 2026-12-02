@@ -299,7 +299,7 @@ const pct = (x, d = 0) => (100 * x).toFixed(d).replace('.', ',') + ' %';
 const H = Plano.h;
 const NOME = D.nomes || Object.fromEntries(D.provas.map(p => [p.inst, p.nome]));
 const BASE = D.base || {};
-const baseTxt = Object.entries(BASE).filter(([, b]) => b).map(([d, b]) => `${d}: ${b.n} questões da prova ${b.provas.join(', ')}`).join('; ');
+const baseTxt = Object.entries(BASE).filter(([, b]) => b).map(([d, b]) => `${d}: ${b.n} questões ${b.provas.length > 1 ? 'das provas' : 'da prova'} ${b.provas.join(', ')}`).join('; ');
 const ASS = Object.fromEntries(D.assuntos.map(a => [a.id, a]));
 ASS['ingles-compreensao-de-texto'] ||= {id: 'ingles-compreensao-de-texto', disciplina: 'Inglês', assunto: 'Compreensão de texto', prioridade: 'média', peso: 0};
 
