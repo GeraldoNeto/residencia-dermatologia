@@ -191,13 +191,21 @@ Caem em 2 ou mais provas parecidas, mas não caíram na UFF 2026:
 
 ## Perfil das bancas
 
-### CEPUERJ (UERJ) (referência: UERJ)
+### Especialização da UERJ (comissão do curso de Dermatologia, FCM/HUPE) (referência: UERJ)
+
+- **Provas:** Nenhum caderno público; gabaritos de 2021, 2024, 2025 e 2026 (só letras)
+- **Estilo:** Pelo edital: 50 questões de múltipla escolha, 35 de Clínica Médica e 15 de Dermatologia, nota mínima 7; inglês à parte. A inscrição é pelo site do CEPUERJ, mas a prova é do curso.
+- **Dermatologia:** Sem prova pública para comparar.
+- **Repete padrões?** Sem caderno para conferir.
+- **Para a preparação:** Treinar Clínica Médica com caso clínico (residências do Rio, como a da UERJ) e Dermatologia com as provas de pós (UFF, UEPA, UNITAU).
+
+### CEPUERJ (residência da UERJ)
 
 - **Provas:** Residência UERJ 2021–2027 e pré-requisito de Clínica Médica 2027
 - **Estilo:** 4 alternativas, sem imagem. Clínica Médica quase toda em caso clínico longo (400 a 700 caracteres), com sinais vitais e exames numéricos e comando duplo (diagnóstico e conduta). Quase nunca usa EXCETO. Segue diretriz atual, mas já seguiu o livro citado no enunciado contra o protocolo do Ministério (hanseníase em 2024).
 - **Dermatologia:** 0 a 4 questões por prova de residência, como pista dentro de caso de Clínica ou Pediatria (endocardite com estigmas cutâneos, gonococcemia, dermatomiosite, exantemas).
 - **Repete padrões?** Repete o formato todo ano e temas de Clínica (endocardite, gonococcemia com pústulas, asma, hipoventilação do obeso, doença de Paget).
-- **Para a preparação:** As 35 de Clínica da pós da UERJ devem vir no molde CEPUERJ. Melhor treino de Clínica: o caderno do pré-requisito de Clínica Médica 2027. As 15 de Dermatologia são da comissão do Serviço de Dermatologia do HUPE: sem prova pública para comparar.
+- **Para a preparação:** Não é a banca da especialização da UERJ: pelo edital 2027, o CEPUERJ só cuida da inscrição e do pagamento, e a prova (35 de Clínica Médica e 15 de Dermatologia) é do próprio curso de Dermatologia da FCM/HUPE, sem caderno público. Ainda assim, as provas de residência da UERJ servem de treino de Clínica Médica de uma instituição do Rio; a mais densa é a do pré-requisito de Clínica Médica 2027.
 
 ### COSEAC / Faculdade de Medicina da UFF (referência: UFF (prova parecida))
 

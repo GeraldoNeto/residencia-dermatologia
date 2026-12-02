@@ -179,7 +179,7 @@ function inscricaoDe(inst) {
 // ---------- provas reais para os simulados ----------
 // "pre": simulado de 2 dias antes daquela prova; "semanal": domingos, nesta ordem (Dermatologia e Clínica Médica alternadas).
 const TREINO_SPEC = [
-  {id: 'bancas-uerj-prereq-cm-2027', uso: 'pre-uerj', instrucao: '50 questões de Clínica Médica no molde da banca da UERJ (caso clínico longo, 4 alternativas)'},
+  {id: 'bancas-uerj-prereq-cm-2027', uso: 'pre-uerj', instrucao: '50 questões de Clínica Médica da residência da UERJ (caso clínico longo, 4 alternativas); é outra banca (CEPUERJ), mas é a mesma universidade'},
   {id: 'acesso-sesrj-2026', uso: 'pre-hcap', instrucao: '60 questões de todas as áreas, perto das 55 da HCAP, que também cobra Pediatria, Cirurgia e GO'},
   {id: 'uff-2026', uso: 'pre-azulay', instrucao: '50 questões de Dermatologia de uma pós do RJ'},
   {id: 'pos-unitau-2023', uso: 'pre-pgrj', instrucao: '30 questões de Dermatologia; não há gabarito publicado, então corrija pelos livros'},
@@ -187,7 +187,7 @@ const TREINO_SPEC = [
   {id: 'pos-uepa-2023', uso: 'semanal', instrucao: '50 questões de Dermatologia de uma pós credenciada'},
   {id: 'pos-ceder-2025', uso: 'semanal', instrucao: '50 questões de Clínica Médica'},
   {id: 'bancas-uff-medico-dermatologia-2025', uso: 'semanal', instrucao: 'as 35 questões de Dermatologia (Conhecimentos Específicos), mesma banca da pós da UFF'},
-  {id: 'bancas-uerj-2026', uso: 'semanal', instrucao: 'as questões de Clínica Médica e de Pediatria, no molde da banca da UERJ'},
+  {id: 'bancas-uerj-2026', uso: 'semanal', instrucao: 'as questões de Clínica Médica e de Pediatria da residência da UERJ (banca CEPUERJ, diferente da que faz a especialização)'},
   {id: 'pos-unitau-2022', uso: 'semanal', instrucao: '30 objetivas e 4 dissertativas de Dermatologia'},
   {id: 'ted-sbd-2025', uso: 'semanal', instrucao: '80 questões de Dermatologia; pule cirurgia reconstrutiva, laser e cosmiatria, que são fundos demais para a pós. O gabarito vem no mesmo PDF: não role até o fim antes de terminar'},
   {id: 'ted-sbd-2022', uso: 'semanal', instrucao: '80 questões de Dermatologia; pule cirurgia reconstrutiva, laser e cosmiatria. O gabarito vem no mesmo PDF: não role até o fim antes de terminar'},

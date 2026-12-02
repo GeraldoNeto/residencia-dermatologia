@@ -2568,7 +2568,7 @@
   {
    "id": "bancas-uerj-prereq-cm-2027",
    "uso": "pre-uerj",
-   "instrucao": "50 questões de Clínica Médica no molde da banca da UERJ (caso clínico longo, 4 alternativas)",
+   "instrucao": "50 questões de Clínica Médica da residência da UERJ (caso clínico longo, 4 alternativas); é outra banca (CEPUERJ), mas é a mesma universidade",
    "nome": "UERJ, pré-requisito de Clínica Médica",
    "ano": 2027,
    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/1f7fb618fe153934ab49914872e58529dcc3ff68179d67ed7b31169f286a1843.pdf",
@@ -2640,7 +2640,7 @@
   {
    "id": "bancas-uerj-2026",
    "uso": "semanal",
-   "instrucao": "as questões de Clínica Médica e de Pediatria, no molde da banca da UERJ",
+   "instrucao": "as questões de Clínica Médica e de Pediatria da residência da UERJ (banca CEPUERJ, diferente da que faz a especialização)",
    "nome": "UERJ, residência",
    "ano": 2026,
    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf",
@@ -4640,13 +4640,22 @@
   ],
   "bancas": [
    {
-    "banca": "CEPUERJ (UERJ)",
+    "banca": "Especialização da UERJ (comissão do curso de Dermatologia, FCM/HUPE)",
     "referencia": "UERJ",
+    "provas": "Nenhum caderno público; gabaritos de 2021, 2024, 2025 e 2026 (só letras)",
+    "estilo": "Pelo edital: 50 questões de múltipla escolha, 35 de Clínica Médica e 15 de Dermatologia, nota mínima 7; inglês à parte. A inscrição é pelo site do CEPUERJ, mas a prova é do curso.",
+    "dermatologia": "Sem prova pública para comparar.",
+    "repete": "Sem caderno para conferir.",
+    "para_a_prova": "Treinar Clínica Médica com caso clínico (residências do Rio, como a da UERJ) e Dermatologia com as provas de pós (UFF, UEPA, UNITAU)."
+   },
+   {
+    "banca": "CEPUERJ (residência da UERJ)",
+    "referencia": null,
     "provas": "Residência UERJ 2021–2027 e pré-requisito de Clínica Médica 2027",
     "estilo": "4 alternativas, sem imagem. Clínica Médica quase toda em caso clínico longo (400 a 700 caracteres), com sinais vitais e exames numéricos e comando duplo (diagnóstico e conduta). Quase nunca usa EXCETO. Segue diretriz atual, mas já seguiu o livro citado no enunciado contra o protocolo do Ministério (hanseníase em 2024).",
     "dermatologia": "0 a 4 questões por prova de residência, como pista dentro de caso de Clínica ou Pediatria (endocardite com estigmas cutâneos, gonococcemia, dermatomiosite, exantemas).",
     "repete": "Repete o formato todo ano e temas de Clínica (endocardite, gonococcemia com pústulas, asma, hipoventilação do obeso, doença de Paget).",
-    "para_a_prova": "As 35 de Clínica da pós da UERJ devem vir no molde CEPUERJ. Melhor treino de Clínica: o caderno do pré-requisito de Clínica Médica 2027. As 15 de Dermatologia são da comissão do Serviço de Dermatologia do HUPE: sem prova pública para comparar."
+    "para_a_prova": "Não é a banca da especialização da UERJ: pelo edital 2027, o CEPUERJ só cuida da inscrição e do pagamento, e a prova (35 de Clínica Médica e 15 de Dermatologia) é do próprio curso de Dermatologia da FCM/HUPE, sem caderno público. Ainda assim, as provas de residência da UERJ servem de treino de Clínica Médica de uma instituição do Rio; a mais densa é a do pré-requisito de Clínica Médica 2027."
    },
    {
     "banca": "COSEAC / Faculdade de Medicina da UFF",

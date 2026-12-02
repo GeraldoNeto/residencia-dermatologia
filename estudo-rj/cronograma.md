@@ -299,7 +299,7 @@ Em cada dia de estudo: revisões espaçadas primeiro (até 25 % do dia), depois 
 
 ### domingo, 27/12 · Simulado da semana · 5 h
 
-- **3 h** Simulado com prova real: UERJ, residência 2026, as questões de Clínica Médica e de Pediatria, no molde da banca da UERJ. Com tempo de prova ([prova](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf), [gabarito](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/ff8c5d9122e1b1e2c1e607802372101232687c89c72ded205740da5a8859db66.pdf))
+- **3 h** Simulado com prova real: UERJ, residência 2026, as questões de Clínica Médica e de Pediatria da residência da UERJ (banca CEPUERJ, diferente da que faz a especialização). Com tempo de prova ([prova](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf), [gabarito](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/ff8c5d9122e1b1e2c1e607802372101232687c89c72ded205740da5a8859db66.pdf))
 - **1 h 30** Corrigir, registrar acertos por assunto e reler o que errou
 - **30 min** Revisar Hematologia (Clínica Médica), estudado há 7 dias
 
@@ -367,7 +367,7 @@ Em cada dia de estudo: revisões espaçadas primeiro (até 25 % do dia), depois 
 
 ### segunda, 04/01 · Simulado · 5 h
 
-- **3 h** Simulado com prova real: UERJ, pré-requisito de Clínica Médica 2027, 50 questões de Clínica Médica no molde da banca da UERJ (caso clínico longo, 4 alternativas). Com tempo de prova (treino para UERJ) ([prova](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/1f7fb618fe153934ab49914872e58529dcc3ff68179d67ed7b31169f286a1843.pdf), [gabarito](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/3991c64d1f3a9a314e65cca6d2058ad9dfc11b30cdb6a7981a7d32c32bcc4378.pdf))
+- **3 h** Simulado com prova real: UERJ, pré-requisito de Clínica Médica 2027, 50 questões de Clínica Médica da residência da UERJ (caso clínico longo, 4 alternativas); é outra banca (CEPUERJ), mas é a mesma universidade. Com tempo de prova (treino para UERJ) ([prova](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/1f7fb618fe153934ab49914872e58529dcc3ff68179d67ed7b31169f286a1843.pdf), [gabarito](https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/3991c64d1f3a9a314e65cca6d2058ad9dfc11b30cdb6a7981a7d32c32bcc4378.pdf))
 - **1 h 30** Corrigir, registrar acertos por assunto e reler o que errou
 - **30 min** Revisar Colagenoses e Vasculites cutâneas (Dermatologia), estudado há 21 dias
 

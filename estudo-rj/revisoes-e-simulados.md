@@ -52,8 +52,8 @@ Cada assunto, ao terminar a primeira passada, ganha revisões 1, 7, 21 e 45 dias
 | domingo, 06/12 | Simulado com prova real: UEPA, pós em Dermatologia 2023, 50 questões de Dermatologia de uma pós credenciada. Com tempo de prova | 3 h |
 | domingo, 13/12 | Simulado com prova real: CEDER Recife, pós em Dermatologia (prova de Clínica) 2025, 50 questões de Clínica Médica. Com tempo de prova | 3 h |
 | domingo, 20/12 | Simulado com prova real: UFF, concurso de médico dermatologista 2025, as 35 questões de Dermatologia (Conhecimentos Específicos), mesma banca da pós da UFF. Com tempo de prova | 3 h |
-| domingo, 27/12 | Simulado com prova real: UERJ, residência 2026, as questões de Clínica Médica e de Pediatria, no molde da banca da UERJ. Com tempo de prova | 3 h |
-| segunda, 04/01 | Simulado com prova real: UERJ, pré-requisito de Clínica Médica 2027, 50 questões de Clínica Médica no molde da banca da UERJ (caso clínico longo, 4 alternativas). Com tempo de prova (treino para UERJ) | 3 h |
+| domingo, 27/12 | Simulado com prova real: UERJ, residência 2026, as questões de Clínica Médica e de Pediatria da residência da UERJ (banca CEPUERJ, diferente da que faz a especialização). Com tempo de prova | 3 h |
+| segunda, 04/01 | Simulado com prova real: UERJ, pré-requisito de Clínica Médica 2027, 50 questões de Clínica Médica da residência da UERJ (caso clínico longo, 4 alternativas); é outra banca (CEPUERJ), mas é a mesma universidade. Com tempo de prova (treino para UERJ) | 3 h |
 | sábado, 09/01 | Simulado com prova real: SES-RJ, residência 2026, 60 questões de todas as áreas, perto das 55 da HCAP, que também cobra Pediatria, Cirurgia e GO. Com tempo de prova (treino para HCAP / Instituto Carlos Chagas) | 3 h |
 | quarta, 13/01 | Simulado com prova real: UFF, pós em Dermatologia 2026, 50 questões de Dermatologia de uma pós do RJ. Com tempo de prova (treino para Azulay (Santa Casa)) | 3 h |
 | domingo, 17/01 | Simulado com prova real: UNITAU, pós em Dermatologia 2022, 30 objetivas e 4 dissertativas de Dermatologia. Com tempo de prova | 3 h |
