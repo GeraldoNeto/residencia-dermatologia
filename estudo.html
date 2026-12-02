@@ -204,8 +204,10 @@ details.mais-card[open]>summary h2::before{content:"▾"}
 /* campos nunca mais largos que a tela (a lista de assuntos tem nomes compridos) */
 section.vista{grid-template-columns:minmax(0,1fr)}
 section.vista>*,.card{min-width:0}
-label.cmp{min-width:0;max-width:100%}
-select{max-width:100%}
+label.cmp{min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}
+label.cmp>*{min-width:0}
+select{max-width:100%;min-width:0;text-overflow:ellipsis}
+@media (max-width:640px){label.cmp:has(select){flex:1 1 100%}label.cmp select{width:100%}}
 .form>*{min-width:0;max-width:100%}
 .bloco input{width:22px;height:22px}
 @media (max-width:640px){
