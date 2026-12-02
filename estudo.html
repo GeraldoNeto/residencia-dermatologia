@@ -201,6 +201,10 @@ details.mais-card[open]>summary h2::before{content:"▾"}
 .reco-item .quando{font-size:13px;font-weight:600;color:var(--accent)}
 .reco-item .acoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .conta #conta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* campos nunca mais largos que a tela (a lista de assuntos tem nomes compridos) */
+label.cmp{min-width:0;max-width:100%}
+select{max-width:100%}
+.form>*{min-width:0;max-width:100%}
 .bloco input{width:22px;height:22px}
 @media (max-width:640px){
   nav.tabs .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
@@ -904,7 +908,7 @@ $('#f-q').addEventListener('submit', e => {
   e.preventDefault(); const id = $('#fq-a').value, f = +$('#fq-f').value, a = +$('#fq-c').value;
   if (!(f > 0) || a < 0 || a > f) { $('#fq-msg').textContent = 'Os acertos precisam estar entre 0 e o número de questões.'; return; }
   const q = E.q[id] || {f: 0, a: 0}; q.f += f; q.a += a; E.q[id] = q; salva();
-  $('#fq-msg').textContent = `Somado: ${ASS[id].assunto} agora tem ${q.a} de ${q.f} (${pct(q.a / q.f)}).`; $('#fq-f').value = ''; $('#fq-c').value = ''; rHoje(); rPrioridades();
+  $('#fq-msg').textContent = `Anotado: ${ASS[id].assunto} agora tem ${q.a} de ${q.f} (${pct(q.a / q.f)}).`; $('#fq-f').value = ''; $('#fq-c').value = ''; rHoje(); rPrioridades();
 });
 $('#f-s').addEventListener('submit', e => {
   e.preventDefault(); const par = k => { const a = $('#fs-' + k + 'a').value, t = $('#fs-' + k + 't').value; return t !== '' && +t > 0 ? [Math.min(+a || 0, +t), +t] : null; };
