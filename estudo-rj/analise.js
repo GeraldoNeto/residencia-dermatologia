@@ -44,7 +44,14 @@ const lerDir = d => { const p = path.isAbsolute(d) ? d : R(d); return fs.existsS
 // só entram provas com o texto das questões classificado (gabarito sem caderno não diz o assunto)
 const lidas = lerDir(process.env.CLASSIF || 'classificacao').map(x => x.j);
 const soGabarito = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.length && !j.questoes.some(q => q.disciplina && q.assunto));
-const classificadas = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.some(q => q.disciplina && q.assunto)).map(j => ({...j, questoes: j.questoes.filter(q => q.disciplina && q.assunto)}));
+// Provas parecidas que entram no peso de Dermatologia (decisão do usuário em 02/12/2026): só as seleções de pós em
+// Dermatologia e o concurso de dermatologista, com 10+ questões de Dermatologia. TED e acesso direto ficam só como treino.
+const SIMIL = lerDir('similares').map(x => x.j);
+const NOME_SIMIL = {'pos-uepa': 'UEPA (pós)', 'pos-unitau': 'UNITAU (pós)', 'bancas-uff-medico-dermatologia': 'UFF (concurso de dermatologista)'};
+const similPeso = SIMIL.filter(j => ['pos-dermatologia', 'concurso-dermatologia'].includes(j.tipo) && (j.questoes_derm || []).filter(q => q && q.assunto && !q.anulada).length >= 10)
+  .map(j => { const inst = String(j.id).replace(/-\d{4}$/, ''); return {inst, ano: j.ano, parecida_externa: true, nome: NOME_SIMIL[inst] || j.instituicao, fonte_prova: j.fonte_prova, fonte_gabarito: j.gabarito_definitivo_url || j.fonte_gabarito,
+    selo: j.selo, por_disciplina: {'Dermatologia': (j.questoes_derm || []).length}, questoes: (j.questoes_derm || []).filter(q => q && q.assunto).map(q => ({...q, disciplina: 'Dermatologia'}))}; });
+const classificadas = lidas.filter(j => Array.isArray(j.questoes) && j.questoes.some(q => q.disciplina && q.assunto)).map(j => ({...j, questoes: j.questoes.filter(q => q.disciplina && q.assunto)})).concat(similPeso);
 // Por disciplina: com menos de MIN_QUESTOES questões com assunto, a contagem não mede incidência
 // (2 questões dobrariam o peso de um assunto por acaso). Essas ficam registradas, mas fora do cálculo.
 const MIN_QUESTOES = 15;
@@ -57,7 +64,7 @@ const poucas = classificadas.map(j => { const qs = j.questoes.filter(q => !discC
 // conta pela metade na distribuição dos assuntos, porque é outra banca.
 const INST_ALVO = new Set(PROVAS.map(p => p.inst));
 const PESO_PARECIDA = 0.5;
-const NOME_EXTRA = {uff: 'UFF (HUAP)', ufrj: 'UFRJ (HUCFF)'};
+const NOME_EXTRA = {uff: 'UFF (HUAP)', ufrj: 'UFRJ (HUCFF)', ...NOME_SIMIL};
 const editais = Object.fromEntries(lerDir('editais').map(x => [x.j.inst || x.f.replace('.json', ''), x.j]));
 // relatos públicos do que caiu (aprovadas, aulas abertas): não são prova e não entram no peso
 const temas = lerDir('temas-lembrados').flatMap(x => Array.isArray(x.j) ? x.j : (x.j.temas || [])).filter(t => t && t.tema);
@@ -81,6 +88,7 @@ for (const p of provasAnt) {
     }
     const s = assuntos.get(chave(d, a));
     s.n++; s.porInst[p.inst] = (s.porInst[p.inst] || 0) + 1; s.porAno[p.ano] = (s.porAno[p.ano] || 0) + 1;
+    (s.provasCom ||= new Set()).add(p.inst + '-' + p.ano);
     if (q.subassunto) s.subs[q.subassunto] = (s.subs[q.subassunto] || 0) + 1;
     if (q.nivel) { s.comNivel++; if (q.nivel === 'dificil') s.dificil++; }
     if (q.imagem) s.imagem++;
@@ -132,14 +140,19 @@ for (const s of assuntos.values()) {
   s.porProva = Object.fromEntries(provasComPeso.map(pr => [pr.inst, (pr.fracao[s.disciplina] || 0) * shareDe(pr.inst, s.disciplina, s.assunto)]));
   s.peso = provasComPeso.length ? Object.values(s.porProva).reduce((a, b) => a + b, 0) / provasComPeso.length : 0;
   s.anos = Object.keys(s.porAno).length;
-  s.recorrencia = anosOrd.length ? s.anos / anosOrd.length : 0;
+  // recorrência = em quantas das provas analisadas da disciplina o assunto caiu (provas de bancas diferentes não formam série de anos)
+  const nProvasDisc = provasAnt.filter(p => p.questoes.some(q => q.disciplina === s.disciplina)).length;
+  s.nProvas = s.provasCom ? s.provasCom.size : 0;
+  s.recorrencia = nProvasDisc ? s.nProvas / nProvasDisc : 0;
   const nRec = [...recentes].reduce((t, a) => t + (s.porAno[a] || 0), 0), nAnt = s.n - nRec;
-  s.tendencia = anosOrd.length < 4 ? 'poucos anos para dizer' : s.n < 3 ? 'pouco dado' : nRec / Math.max(1, recentes.size) > 1.4 * nAnt / Math.max(1, anosOrd.length - recentes.size) ? 'subindo' : nRec === 0 ? 'sumiu nos 2 últimos anos' : 'estável';
+  // tendência só faz sentido numa série da mesma banca; as provas analisadas são de bancas diferentes
+  const serieMesmaBanca = provasAnt.filter(p => INST_ALVO.has(p.inst)).map(p => p.ano);
+  s.tendencia = new Set(serieMesmaBanca).size < 4 ? 'sem série da mesma banca' : s.n < 3 ? 'pouco dado' : nRec / Math.max(1, recentes.size) > 1.4 * nAnt / Math.max(1, anosOrd.length - recentes.size) ? 'subindo' : nRec === 0 ? 'sumiu nos 2 últimos anos' : 'estável';
   s.difPct = s.comNivel ? s.dificil / s.comNivel : null;
   s.edital = Object.entries(mapaEdital).filter(([, l]) => l.includes(s.assunto)).map(([i]) => i);
   // a recorrência só ajusta a pontuação quando a disciplina tem questões contadas em 3 ou mais anos;
   // com menos, o ajuste premiaria quem tem dado contra quem só tem edital
-  const usaRec = discComDados.includes(s.disciplina) && anosOrd.length >= 3;
+  const usaRec = discComDados.includes(s.disciplina) && provasAnt.filter(p => p.questoes.some(q => q.disciplina === s.disciplina)).length >= 3;
   s.score = s.peso * (usaRec ? 0.85 + 0.3 * s.recorrencia : 1) * (s.tendencia === 'subindo' ? 1.1 : 1);
   s.subTop = Object.entries(s.subs).sort((a, b) => b[1] - a[1]).slice(0, 6);
 }
@@ -154,6 +167,31 @@ for (const s of lista) {
   // empate de pontuação fica na mesma faixa
   s.prioridade = ant && Math.abs(ant.score - s.score) < 1e-9 ? ant.prioridade : antes < 0.5 ? 'alta' : antes < 0.85 ? 'média' : 'baixa'; ant = s;
 }
+
+// ---------- provas reais para os simulados ----------
+// "pre": simulado de 2 dias antes daquela prova; "semanal": domingos, nesta ordem (Dermatologia e Clínica Médica alternadas).
+const TREINO_SPEC = [
+  {id: 'bancas-uerj-prereq-cm-2027', uso: 'pre-uerj', instrucao: '50 questões de Clínica Médica no molde da banca da UERJ (caso clínico longo, 4 alternativas)'},
+  {id: 'acesso-sesrj-2026', uso: 'pre-hcap', instrucao: '60 questões de todas as áreas, perto das 55 da HCAP, que também cobra Pediatria, Cirurgia e GO'},
+  {id: 'uff-2026', uso: 'pre-azulay', instrucao: '50 questões de Dermatologia de uma pós do RJ'},
+  {id: 'pos-unitau-2023', uso: 'pre-pgrj', instrucao: '30 questões de Dermatologia; não há gabarito publicado, então corrija pelos livros'},
+  {id: 'pos-ceder-2026', uso: 'pre-hce', instrucao: '50 questões só de Clínica Médica, como a prova do HCE'},
+  {id: 'pos-uepa-2023', uso: 'semanal', instrucao: '50 questões de Dermatologia de uma pós credenciada'},
+  {id: 'pos-ceder-2025', uso: 'semanal', instrucao: '50 questões de Clínica Médica'},
+  {id: 'bancas-uff-medico-dermatologia-2025', uso: 'semanal', instrucao: 'as 35 questões de Dermatologia (Conhecimentos Específicos), mesma banca da pós da UFF'},
+  {id: 'bancas-uerj-2026', uso: 'semanal', instrucao: 'as questões de Clínica Médica e de Pediatria, no molde da banca da UERJ'},
+  {id: 'pos-unitau-2022', uso: 'semanal', instrucao: '30 objetivas e 4 dissertativas de Dermatologia'},
+  {id: 'ted-sbd-2025', uso: 'semanal', instrucao: '80 questões de Dermatologia; pule cirurgia reconstrutiva, laser e cosmiatria, que são fundos demais para a pós. O gabarito vem no mesmo PDF: não role até o fim antes de terminar'},
+  {id: 'ted-sbd-2022', uso: 'semanal', instrucao: '80 questões de Dermatologia; pule cirurgia reconstrutiva, laser e cosmiatria. O gabarito vem no mesmo PDF: não role até o fim antes de terminar'},
+  {id: 'ted-sbd-2026', uso: 'semanal', instrucao: '80 questões de Dermatologia; pule cirurgia reconstrutiva, laser e cosmiatria'},
+];
+const NOME_TREINO = {'bancas-uerj-prereq-cm-2027': 'UERJ, pré-requisito de Clínica Médica', 'acesso-sesrj-2026': 'SES-RJ, residência', 'uff-2026': 'UFF, pós em Dermatologia',
+  'pos-unitau-2023': 'UNITAU, pós em Dermatologia', 'pos-ceder-2026': 'CEDER Recife, pós em Dermatologia (prova de Clínica)', 'pos-uepa-2023': 'UEPA, pós em Dermatologia',
+  'pos-ceder-2025': 'CEDER Recife, pós em Dermatologia (prova de Clínica)', 'bancas-uff-medico-dermatologia-2025': 'UFF, concurso de médico dermatologista', 'bancas-uerj-2026': 'UERJ, residência',
+  'pos-unitau-2022': 'UNITAU, pós em Dermatologia', 'ted-sbd-2025': 'SBD, Título de Especialista', 'ted-sbd-2022': 'SBD, Título de Especialista', 'ted-sbd-2026': 'SBD, Título de Especialista'};
+const fontesTreino = Object.fromEntries([...SIMIL.map(j => [j.id, j]), ...lidas.filter(j => j.inst && j.ano).map(j => [`${j.inst}-${j.ano}`, j])]);
+const TREINO = TREINO_SPEC.map(t => { const j = fontesTreino[t.id]; if (!j || !j.fonte_prova) { avisos.push(`simulado sem prova disponível: ${t.id}`); return null; }
+  return {...t, nome: NOME_TREINO[t.id] || j.instituicao, ano: +String(t.id).match(/(\d{4})$/)[1], fonte_prova: j.fonte_prova, fonte_gabarito: j.gabarito_definitivo_url || j.fonte_gabarito || null}; }).filter(Boolean);
 
 // ---------- saída ----------
 const hojeISO = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); // horário de Brasília
@@ -177,6 +215,7 @@ const dados = {
     n: s.n, anos: s.anos, recorrencia: +s.recorrencia.toFixed(2), tendencia: s.tendencia, dificil: s.difPct == null ? null : +s.difPct.toFixed(2), imagem: s.imagem,
     porInst: s.porInst, porProva: Object.fromEntries(Object.entries(s.porProva).map(([k, v]) => [k, +v.toFixed(5)])), edital: s.edital, subs: s.subTop})),
   anos_analisados: anosOrd,
+  treino: TREINO,
   // provas parecidas (gerado por similares.js); a página mostra na aba Treino extra
   similares: fs.existsSync(R('similares-dados.json')) ? JSON.parse(fs.readFileSync(R('similares-dados.json'), 'utf8')) : null,
   avisos,
@@ -194,7 +233,7 @@ for (const p of dados.anteriores) md += `| ${NOME[p.inst] || p.inst} | ${p.ano} 
 if (dados.coleta) {
   const insts = Object.keys(dados.coleta).filter(k => !k.startsWith('_'));
   md += provasAnt.length
-    ? `\n## O que existe de cada instituição\n\nDas cinco provas com data marcada, nenhuma tem caderno de questões público. A única prova inteira achada é de ${dados.anteriores.map(a => `${a.nome} ${a.ano}`).join(', ')}, uma prova parecida (outra banca): ela conta pela metade na distribuição dos assuntos${Object.entries(dados.base).filter(([, b]) => b).map(([d]) => ` de ${d}`).join(' e')}. ${DISC.filter(d => !dados.base[d] && d !== 'Inglês').join(' e ')} continua${DISC.filter(d => !dados.base[d] && d !== 'Inglês').length > 1 ? 'm' : ''} só pelo edital.\n\n`
+    ? `\n## O que existe de cada instituição\n\nDas cinco provas com data marcada, nenhuma tem caderno de questões público. Entram ${dados.anteriores.length} provas de seleção parecida, de outras bancas (${dados.anteriores.map(a => `${a.nome} ${a.ano}`).join(', ')}); cada uma conta pela metade na distribuição dos assuntos${Object.entries(dados.base).filter(([, b]) => b).map(([d]) => ` de ${d}`).join(' e')}. ${DISC.filter(d => !dados.base[d] && d !== 'Inglês').join(' e ')} continua${DISC.filter(d => !dados.base[d] && d !== 'Inglês').length > 1 ? 'm' : ''} só pelo edital.\n\n`
     : '\n**Nenhuma prova anterior com enunciado foi encontrada.** Nenhuma das cinco instituições publica o caderno de questões; sem o texto, não dá para saber o assunto de cada questão. Por isso não há contagem de incidência por assunto, e a prioridade usa só dados oficiais: quanto cada disciplina vale em cada prova de 2027 e os temas que cada edital lista.\n\n';
   md += '| Instituição | Período procurado | O que existe | Por quê | Onde pedir |\n|---|---|---|---|---|\n';
   for (const i of insts) { const c = dados.coleta[i]; md += `| ${NOME[i] || i} | ${c.periodo} | ${c.achou} | ${c.por_que} | ${c.contato || '—'} |\n`; }
@@ -241,7 +280,7 @@ for (const d of DISC) { const sel = lista.filter(s => s.disciplina === d); if (!
 fs.writeFileSync(R('ranking-prioridades.md'), rk);
 
 // ---------- cronograma ----------
-const plano = Plano.monta({assuntos: dados.assuntos, provas: dados.provas, inicio, horasSemana, folgas: [], anteriores: dados.anteriores});
+const plano = Plano.monta({assuntos: dados.assuntos, provas: dados.provas, inicio, horasSemana, folgas: [], anteriores: dados.anteriores, treino: dados.treino});
 fs.writeFileSync(R('cronograma.md'), Plano.markdown(plano, dados));
 fs.writeFileSync(R('revisoes-e-simulados.md'), Plano.markdownRevisoes(plano, dados));
 

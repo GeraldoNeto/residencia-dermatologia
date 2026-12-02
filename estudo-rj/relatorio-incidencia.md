@@ -1,16 +1,20 @@
 # Incidência dos assuntos nas provas anteriores
 
-Especializações em Dermatologia do RJ (pós-graduação credenciada pela SBD). Gerado em 02/12/2026 a partir de 1 provas (50 questões válidas, anuladas fora).
+Especializações em Dermatologia do RJ (pós-graduação credenciada pela SBD). Gerado em 02/12/2026 a partir de 5 provas (198 questões válidas, anuladas fora).
 
 ## Provas analisadas
 
 | Instituição | Ano | Questões válidas | Anuladas | Por disciplina | Gabarito | Fonte |
 |---|---|---|---|---|---|---|
+| UFF (concurso de dermatologista) | 2025 | 34 | 1 | Dermatologia 35 | sim | [prova](https://portal.coseac.uff.br/wp-content/uploads/2025/09/UFF_Edital_2025_SUPERIOR_MEDICO_AREA_DERMATOLOGIA.pdf) |
+| UEPA (pós) | 2023 | 50 | 0 | Dermatologia 50 | sim | [prova](https://www.uepa.br/sites/default/files/editais/edital102023_boletimdequestoes.pdf) |
+| UNITAU (pós) | 2022 | 34 | 0 | Dermatologia 34 | sim | [prova](https://unitau.br/arquivos/concursos/prova-aperfeicoamento-em-dermatologia-2022-1-fase.pdf) |
+| UNITAU (pós) | 2023 | 30 | 0 | Dermatologia 30 | sem gabarito | [prova](https://unitau.br/arquivos/concursos/prova-aperfeicoamento-em-dermatologia.pdf) |
 | UFF (HUAP) | 2026 | 50 | 0 | Dermatologia 50 | sim | [prova](https://www.editais.uff.br/sites/default/files/arquivos/Prova%20de%20Dermatologia%20%28%20Concurso%20Unificado-2026%29%20%281%29.pdf) |
 
 ## O que existe de cada instituição
 
-Das cinco provas com data marcada, nenhuma tem caderno de questões público. A única prova inteira achada é de UFF (HUAP) 2026, uma prova parecida (outra banca): ela conta pela metade na distribuição dos assuntos de Dermatologia. Clínica Médica continua só pelo edital.
+Das cinco provas com data marcada, nenhuma tem caderno de questões público. Entram 5 provas de seleção parecida, de outras bancas (UFF (concurso de dermatologista) 2025, UEPA (pós) 2023, UNITAU (pós) 2022, UNITAU (pós) 2023, UFF (HUAP) 2026); cada uma conta pela metade na distribuição dos assuntos de Dermatologia. Clínica Médica continua só pelo edital.
 
 | Instituição | Período procurado | O que existe | Por quê | Onde pedir |
 |---|---|---|---|---|
@@ -46,37 +50,37 @@ Questões soltas com enunciado achadas: Azulay (Santa Casa) 2015, 2 questões (H
 | Clínica Médica | Infectologia | sim | sim | sim | sim | sim | 5,4 % |
 | Clínica Médica | Neurologia | sim | sim | sim | sim | sim | 5,4 % |
 | Clínica Médica | Farmacologia e Outros | sim | sim | sim | sim | sim | 5,4 % |
+| Dermatologia | Micoses superficiais e profundas | sim | sim | sim | sim | — | 3,5 % |
+| Dermatologia | Infecções virais e IST | sim | sim | sim | sim | — | 3,5 % |
 | Clínica Médica | Endocrinologia e Metabologia | — | sim | sim | sim | sim | 3,6 % |
 | Clínica Médica | Hematologia | — | sim | sim | sim | sim | 3,6 % |
 | Inglês | Compreensão de texto | sim | — | — | — | sim | 3,6 % |
 | Clínica Médica | Emergência e Terapia intensiva | sim | — | — | — | sim | 3,3 % |
 | Clínica Médica | Psiquiatria | sim | — | — | — | sim | 3,3 % |
-| Dermatologia | Doenças bolhosas autoimunes | sim | sim | sim | sim | — | 3,1 % |
-| Dermatologia | Micoses superficiais e profundas | sim | sim | sim | sim | — | 3,1 % |
-| Dermatologia | Psoríase e Erupções eritematoescamosas | sim | sim | sim | sim | — | 2,6 % |
-| Dermatologia | Colagenoses e Vasculites cutâneas | sim | sim | sim | sim | — | 2,6 % |
-| Dermatologia | Manifestações cutâneas de doenças sistêmicas | sim | sim | sim | sim | — | 2,1 % |
-| Dermatologia | Dermatopatologia e Exames complementares | sim | — | — | — | — | 1,7 % |
-| Dermatologia | Cabelos e Unhas | sim | — | — | — | — | 1,7 % |
-| Dermatologia | Acne, Rosácea e Anexos glandulares | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Infecções bacterianas | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Hanseníase | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Infecções virais e IST | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Tumores benignos e Lesões pré-malignas | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Câncer de pele não melanoma | sim | sim | sim | sim | — | 1,5 % |
-| Dermatologia | Linfomas cutâneos e Outros tumores malignos | sim | sim | sim | sim | — | 1,5 % |
+| Dermatologia | Doenças bolhosas autoimunes | sim | sim | sim | sim | — | 2,8 % |
+| Dermatologia | Colagenoses e Vasculites cutâneas | sim | sim | sim | sim | — | 2,7 % |
+| Dermatologia | Infecções bacterianas | sim | sim | sim | sim | — | 2,2 % |
+| Dermatologia | Hanseníase | sim | sim | sim | sim | — | 1,8 % |
+| Dermatologia | Psoríase e Erupções eritematoescamosas | sim | sim | sim | sim | — | 1,7 % |
+| Dermatologia | Câncer de pele não melanoma | sim | sim | sim | sim | — | 1,7 % |
+| Dermatologia | Manifestações cutâneas de doenças sistêmicas | sim | sim | sim | sim | — | 1,8 % |
+| Dermatologia | Semiologia e Lesões elementares | sim | sim | sim | sim | — | 1,7 % |
+| Dermatologia | Urticária, Reações a drogas e Farmacodermias | sim | sim | sim | sim | — | 1,3 % |
 | Clínica Médica | Oncologia clínica | — | — | — | — | sim | 1,5 % |
 | Clínica Médica | Geriatria | — | — | — | — | sim | 1,5 % |
-| Dermatologia | Semiologia e Lesões elementares | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Eczemas e Dermatites | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Urticária, Reações a drogas e Farmacodermias | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Leishmaniose e Doenças tropicais | sim | sim | sim | sim | — | 1,0 % |
+| Dermatologia | Dermatopatologia e Exames complementares | sim | — | — | — | — | 1,4 % |
+| Dermatologia | Eczemas e Dermatites | sim | sim | sim | sim | — | 1,3 % |
+| Dermatologia | Cabelos e Unhas | sim | — | — | — | — | 1,2 % |
+| Dermatologia | Tumores benignos e Lesões pré-malignas | sim | sim | sim | sim | — | 1,2 % |
 | Dermatologia | Dermatozoonoses | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Melanoma | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Genodermatoses e Dermatologia pediátrica | sim | sim | sim | sim | — | 1,0 % |
-| Dermatologia | Terapêutica dermatológica e Cirurgia | sim | — | — | sim | — | 0,9 % |
-| Dermatologia | Fotobiologia e Cosmiatria | sim | — | — | — | — | 0,6 % |
-| Dermatologia | Discromias | sim | sim | sim | sim | — | 0,5 % |
+| Dermatologia | Terapêutica dermatológica e Cirurgia | sim | — | — | sim | — | 1,0 % |
+| Dermatologia | Genodermatoses e Dermatologia pediátrica | sim | sim | sim | sim | — | 0,8 % |
+| Dermatologia | Linfomas cutâneos e Outros tumores malignos | sim | sim | sim | sim | — | 0,8 % |
+| Dermatologia | Leishmaniose e Doenças tropicais | sim | sim | sim | sim | — | 0,7 % |
+| Dermatologia | Acne, Rosácea e Anexos glandulares | sim | sim | sim | sim | — | 0,7 % |
+| Dermatologia | Discromias | sim | sim | sim | sim | — | 0,7 % |
+| Dermatologia | Melanoma | sim | sim | sim | sim | — | 0,7 % |
+| Dermatologia | Fotobiologia e Cosmiatria | sim | — | — | — | — | 0,5 % |
 
 ## Como cada prova de 2027 se divide
 
@@ -90,49 +94,45 @@ Questões soltas com enunciado achadas: Azulay (Santa Casa) 2015, 2 questões (H
 
 Percentuais em pontos, não em número de questões (Azulay e HCE dão peso 2 à Clínica Médica).
 
-## Dermatologia: 50 questões (UFF (HUAP) 2026)
+## Dermatologia: 198 questões (UFF (HUAP) 2026, UFF (concurso de dermatologista) 2025, UEPA (pós) 2023, UNITAU (pós) 2022, UNITAU (pós) 2023)
 
 | Assunto | Questões | % da disciplina | Anos em que caiu | Instituições | Tendência | Difícil |
 |---|---|---|---|---|---|---|
-| Doenças bolhosas autoimunes | 5 | 10,0 % | 1 de 1 | UFF (HUAP) 5 | poucos anos para dizer | 20 % |
-| Micoses superficiais e profundas | 5 | 10,0 % | 1 de 1 | UFF (HUAP) 5 | poucos anos para dizer | 40 % |
-| Psoríase e Erupções eritematoescamosas | 4 | 8,0 % | 1 de 1 | UFF (HUAP) 4 | poucos anos para dizer | 0 % |
-| Colagenoses e Vasculites cutâneas | 4 | 8,0 % | 1 de 1 | UFF (HUAP) 4 | poucos anos para dizer | 0 % |
-| Manifestações cutâneas de doenças sistêmicas | 3 | 6,0 % | 1 de 1 | UFF (HUAP) 3 | poucos anos para dizer | 33 % |
-| Dermatopatologia e Exames complementares | 3 | 6,0 % | 1 de 1 | UFF (HUAP) 3 | poucos anos para dizer | 0 % |
-| Cabelos e Unhas | 3 | 6,0 % | 1 de 1 | UFF (HUAP) 3 | poucos anos para dizer | 0 % |
-| Acne, Rosácea e Anexos glandulares | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 0 % |
-| Infecções bacterianas | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 50 % |
-| Hanseníase | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 0 % |
-| Infecções virais e IST | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 0 % |
-| Tumores benignos e Lesões pré-malignas | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 100 % |
-| Câncer de pele não melanoma | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 0 % |
-| Linfomas cutâneos e Outros tumores malignos | 2 | 4,0 % | 1 de 1 | UFF (HUAP) 2 | poucos anos para dizer | 0 % |
-| Semiologia e Lesões elementares | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 100 % |
-| Eczemas e Dermatites | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 0 % |
-| Urticária, Reações a drogas e Farmacodermias | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 100 % |
-| Leishmaniose e Doenças tropicais | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 100 % |
-| Dermatozoonoses | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 0 % |
-| Melanoma | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 0 % |
-| Genodermatoses e Dermatologia pediátrica | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 100 % |
-| Terapêutica dermatológica e Cirurgia | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 0 % |
-| Fotobiologia e Cosmiatria | 1 | 2,0 % | 1 de 1 | UFF (HUAP) 1 | poucos anos para dizer | 0 % |
-| Discromias | 0 | 0,0 % | 0 de 1 | — | poucos anos para dizer | — |
+| Micoses superficiais e profundas | 20 | 10,1 % | 4 de 4 | UFF (HUAP) 5, UFF (concurso de dermatologista) 4, UEPA (pós) 7, UNITAU (pós) 4 | sem série da mesma banca | 30 % |
+| Infecções virais e IST | 20 | 10,1 % | 4 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 3, UEPA (pós) 6, UNITAU (pós) 9 | sem série da mesma banca | 10 % |
+| Doenças bolhosas autoimunes | 16 | 8,1 % | 4 de 4 | UFF (HUAP) 5, UFF (concurso de dermatologista) 4, UEPA (pós) 4, UNITAU (pós) 3 | sem série da mesma banca | 6 % |
+| Colagenoses e Vasculites cutâneas | 15 | 7,6 % | 4 de 4 | UFF (HUAP) 4, UFF (concurso de dermatologista) 2, UEPA (pós) 3, UNITAU (pós) 6 | sem série da mesma banca | 13 % |
+| Infecções bacterianas | 12 | 6,1 % | 4 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 1, UEPA (pós) 3, UNITAU (pós) 6 | sem série da mesma banca | 8 % |
+| Hanseníase | 10 | 5,1 % | 4 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 1, UEPA (pós) 4, UNITAU (pós) 3 | sem série da mesma banca | 10 % |
+| Manifestações cutâneas de doenças sistêmicas | 10 | 5,1 % | 3 de 4 | UFF (HUAP) 3, UFF (concurso de dermatologista) 5, UNITAU (pós) 2 | sem série da mesma banca | 30 % |
+| Psoríase e Erupções eritematoescamosas | 9 | 4,5 % | 4 de 4 | UFF (HUAP) 4, UFF (concurso de dermatologista) 1, UEPA (pós) 2, UNITAU (pós) 2 | sem série da mesma banca | 22 % |
+| Câncer de pele não melanoma | 9 | 4,5 % | 4 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 1, UEPA (pós) 3, UNITAU (pós) 3 | sem série da mesma banca | 22 % |
+| Semiologia e Lesões elementares | 9 | 4,5 % | 3 de 4 | UFF (HUAP) 1, UEPA (pós) 5, UNITAU (pós) 3 | sem série da mesma banca | 11 % |
+| Dermatopatologia e Exames complementares | 8 | 4,0 % | 4 de 4 | UFF (HUAP) 3, UFF (concurso de dermatologista) 3, UEPA (pós) 1, UNITAU (pós) 1 | sem série da mesma banca | 13 % |
+| Urticária, Reações a drogas e Farmacodermias | 7 | 3,5 % | 4 de 4 | UFF (HUAP) 1, UFF (concurso de dermatologista) 1, UEPA (pós) 3, UNITAU (pós) 2 | sem série da mesma banca | 29 % |
+| Eczemas e Dermatites | 7 | 3,5 % | 3 de 4 | UFF (HUAP) 1, UEPA (pós) 3, UNITAU (pós) 3 | sem série da mesma banca | 14 % |
+| Cabelos e Unhas | 7 | 3,5 % | 4 de 4 | UFF (HUAP) 3, UFF (concurso de dermatologista) 1, UNITAU (pós) 3 | sem série da mesma banca | 14 % |
+| Tumores benignos e Lesões pré-malignas | 6 | 3,0 % | 4 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 1, UNITAU (pós) 3 | sem série da mesma banca | 50 % |
+| Dermatozoonoses | 5 | 2,5 % | 2 de 4 | UFF (HUAP) 1, UEPA (pós) 2, UNITAU (pós) 2 | sem série da mesma banca | 0 % |
+| Terapêutica dermatológica e Cirurgia | 5 | 2,5 % | 3 de 4 | UFF (HUAP) 1, UFF (concurso de dermatologista) 1, UNITAU (pós) 3 | sem série da mesma banca | 40 % |
+| Genodermatoses e Dermatologia pediátrica | 4 | 2,0 % | 4 de 4 | UFF (HUAP) 1, UFF (concurso de dermatologista) 1, UNITAU (pós) 2 | sem série da mesma banca | 75 % |
+| Linfomas cutâneos e Outros tumores malignos | 4 | 2,0 % | 3 de 4 | UFF (HUAP) 2, UFF (concurso de dermatologista) 1, UNITAU (pós) 1 | sem série da mesma banca | 25 % |
+| Leishmaniose e Doenças tropicais | 3 | 1,5 % | 3 de 4 | UFF (HUAP) 1, UEPA (pós) 1, UNITAU (pós) 1 | sem série da mesma banca | 33 % |
+| Acne, Rosácea e Anexos glandulares | 3 | 1,5 % | 2 de 4 | UFF (HUAP) 2, UNITAU (pós) 1 | sem série da mesma banca | 0 % |
+| Discromias | 3 | 1,5 % | 2 de 4 | UFF (concurso de dermatologista) 2, UEPA (pós) 1 | sem série da mesma banca | 0 % |
+| Melanoma | 3 | 1,5 % | 2 de 4 | UFF (HUAP) 1, UEPA (pós) 2 | sem série da mesma banca | 0 % |
+| Fotobiologia e Cosmiatria | 3 | 1,5 % | 3 de 4 | UFF (HUAP) 1, UFF (concurso de dermatologista) 1, UNITAU (pós) 1 | sem série da mesma banca | 0 % |
 
 Subassuntos que mais se repetem:
 
-- **Doenças bolhosas autoimunes:** Pênfigo vulgar: histopatologia (1); Dermatose por IgA linear induzida por droga: histopatologia (1); Dermatose por IgA linear: imunofluorescência (1); Dermatose por IgA linear induzida por vancomicina: tratamento (1); Imunobuloses: antígenos, epidemiologia e tratamento (1)
-- **Micoses superficiais e profundas:** Dermatofitoses: agentes e tratamento (1); Micoses subcutâneas e oportunistas: clínica (1); Micetomas: clínica e tratamento (1); Paracoccidioidomicose: formas clínicas e sequelas (1); Esporotricose: diagnóstico (1)
-- **Psoríase e Erupções eritematoescamosas:** Dermatoses eritematoescamosas: diagnóstico diferencial clínico (1); Psoríase: formas clínicas e desencadeantes (1); Psoríase: tratamento sistêmico e imunobiológicos (1); Eritrodermia: causas (1)
-- **Colagenoses e Vasculites cutâneas:** Colagenoses: manifestações cutâneas e lúpus induzido por drogas (1); Lúpus eritematoso cutâneo: formas clínicas e autoanticorpos (1); Dermatomiosite: clínica (1); Vasculites cutâneas: associações (1)
-- **Manifestações cutâneas de doenças sistêmicas:** Necrobiose lipoídica: clínica e complicações (1); Dermatoses metabólicas: porfiria e xantomas (1); Diabetes mellitus: manifestações cutâneas (1)
-- **Dermatopatologia e Exames complementares:** Psoríase: histopatologia (1); Granuloma anular: histopatologia (1); Esclerodermia: histopatologia (1)
-- **Cabelos e Unhas:** Semiologia ungueal: sinais e causas (1); Tumores ungueais (1); Alopecias e doenças do couro cabeludo (1)
-- **Acne, Rosácea e Anexos glandulares:** Acne: epidemiologia e variantes (1); Acne induzida por drogas (1)
-
-Apareceram em um ano só (esporádicos): Doenças bolhosas autoimunes, Micoses superficiais e profundas, Psoríase e Erupções eritematoescamosas, Colagenoses e Vasculites cutâneas, Manifestações cutâneas de doenças sistêmicas, Dermatopatologia e Exames complementares, Cabelos e Unhas, Acne, Rosácea e Anexos glandulares, Infecções bacterianas, Hanseníase, Infecções virais e IST, Tumores benignos e Lesões pré-malignas, Câncer de pele não melanoma, Linfomas cutâneos e Outros tumores malignos, Semiologia e Lesões elementares, Eczemas e Dermatites, Urticária, Reações a drogas e Farmacodermias, Leishmaniose e Doenças tropicais, Dermatozoonoses, Melanoma, Genodermatoses e Dermatologia pediátrica, Terapêutica dermatológica e Cirurgia, Fotobiologia e Cosmiatria.
-
-Não caíram nas provas analisadas, mas estão no conteúdo e entram no plano com tempo mínimo: Discromias.
+- **Micoses superficiais e profundas:** Dermatofitoses: agentes e tratamento (1); Micoses subcutâneas e oportunistas: clínica (1); Micetomas: clínica e tratamento (1); Paracoccidioidomicose: formas clínicas e sequelas (1); Esporotricose: diagnóstico (1); Esporotricose disseminada: epidemiologia, formas extracutâneas e diagnóstico (1)
+- **Infecções virais e IST:** Sífilis: história natural e sorologia (1); Dermatoviroses: clínica (1); Dermatoviroses: Gianotti-Crosti, HHV-8/Kaposi, papulose bowenoide (1); Sífilis secundária na gestante alérgica: sorologia e tratamento (1); HPV de baixo risco oncogênico: tipos 6 e 11 (1); Úlceras genitais: sífilis, cancro mole, LGV, donovanose (1)
+- **Doenças bolhosas autoimunes:** Pênfigo vulgar: histopatologia (1); Dermatose por IgA linear induzida por droga: histopatologia (1); Dermatose por IgA linear: imunofluorescência (1); Dermatose por IgA linear induzida por vancomicina: tratamento (1); Imunobuloses: antígenos, epidemiologia e tratamento (1); Penfigoide bolhoso induzido por gliptina: histopatologia (1)
+- **Colagenoses e Vasculites cutâneas:** Colagenoses: manifestações cutâneas e lúpus induzido por drogas (1); Lúpus eritematoso cutâneo: formas clínicas e autoanticorpos (1); Dermatomiosite: clínica (1); Vasculites cutâneas: associações (1); Lúpus cutâneo: túmido, paniculite, bolhoso e lúpus induzido por drogas (1); Paniculite lobular com vasculite: eritema endurado de Bazin (1)
+- **Infecções bacterianas:** Piodermites e outras infecções bacterianas: agentes e clínica (1); Tuberculose cutânea: formas clínicas (1); Tricomicose axilar: agente (Corynebacterium tenuis) (1); Celulite após tinea pedis: tratamento (1); Furúnculo, impetigo não bolhoso e celulite: conceitos (1); Furúnculo e carbúnculo: conceito e tratamento (1)
+- **Hanseníase:** Hanseníase: formas clínicas e alteração de sensibilidade (1); Reação hansênica tipo 2: indicações de corticoide (1); Hanseníase: reações, nervos, esquema PQT e M. lepromatosis no fenômeno de Lúcio (1); Reação tipo 1 x recidiva após alta da PQT: conduta (1); Eritema nodoso hansênico pós-alta: talidomida (1); Hanseníase: Lucio, incapacidade, coinfecção HIV, nodular infantil (1)
+- **Manifestações cutâneas de doenças sistêmicas:** Necrobiose lipoídica: clínica e complicações (1); Dermatoses metabólicas: porfiria e xantomas (1); Diabetes mellitus: manifestações cutâneas (1); Dermatoses neutrofílicas: pioderma gangrenoso, Sweet, pustulose subcórnea (1); Síndrome antifosfolípide primária: livedo reticular (1); Hepatite C: associação com líquen plano (1)
+- **Psoríase e Erupções eritematoescamosas:** Dermatoses eritematoescamosas: diagnóstico diferencial clínico (1); Psoríase: formas clínicas e desencadeantes (1); Psoríase: tratamento sistêmico e imunobiológicos (1); Eritrodermia: causas (1); Psoríase: unha, gutata, artrite, anti-TNF e ciclosporina (1); Psoríase: índices, gutata, comorbidades, alvo dos biológicos (1)
 
 ## Temas lembrados (relatos, não prova)
 

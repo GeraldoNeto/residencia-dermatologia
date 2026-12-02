@@ -11,7 +11,7 @@
   const SEM = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
   const PISO = {alta: 180, 'média': 120, baixa: 60}; // minutos mínimos na 1ª passada
 
-  function monta({assuntos, provas, inicio, horasSemana = 35, folgas = [], estudados = [], reforco = [], anteriores = []}) {
+  function monta({assuntos, provas, inicio, horasSemana = 35, folgas = [], estudados = [], reforco = [], anteriores = [], treino = []}) {
     const provasOrd = provas.filter(p => p.data >= inicio).sort((a, b) => a.data.localeCompare(b.data));
     if (!provasOrd.length) return {dias: [], inicio, horasSemana, provas: provasOrd, alocado: {}};
     const fim = provasOrd[provasOrd.length - 1].data;
@@ -31,6 +31,10 @@
       const f = alvo.pontos; if (!f) return null; const t = Object.values(f).reduce((s, v) => s + v, 0);
       const i = parecidas.findIndex(a => (f[discDa(a)] || 0) / t >= 0.33); return i < 0 ? null : parecidas.splice(i, 1)[0];
     };
+    // provas reais escolhidas para os simulados: uma fixa para 2 dias antes de cada prova, e uma fila para os domingos
+    const usadas = new Set();
+    const preDe = inst => { const t = treino.find(x => x.uso === 'pre-' + inst && !usadas.has(x.id)); if (t) usadas.add(t.id); return t || null; };
+    const proxSemanal = () => { const t = treino.find(x => x.uso === 'semanal' && !usadas.has(x.id)); if (t) usadas.add(t.id); return t || null; };
 
     // 1) papel de cada dia
     const dias = [];
@@ -97,9 +101,11 @@
       if (x.tipo === 'simulado' || x.tipo === 'simulado-semanal') {
         const alvo = x.tipo === 'simulado' ? prox : prox;
         const pa = pegaProva(alvo.inst, x.tipo === 'simulado');
-        const pp = !pa && x.tipo === 'simulado' ? pegaParecida(alvo) : null;
-        const dur = arred(Math.min(resta - 60, pp ? 180 : /12h|11h30|13h/.test(alvo.horario || '') ? 180 : 150));
-        if (pp) add({tipo: 'simulado', titulo: `Simulado com prova real: ${pp.nome} ${pp.ano}, ${pp.validas} questões de ${discDa(pp)}, com tempo de prova. É de outra banca, mas é prova de especialização do RJ`, min: dur, inst: pp.inst, ano: pp.ano, link: pp.fonte_prova, gabarito: pp.fonte_gabarito || null});
+        const tr = !pa ? (x.tipo === 'simulado' ? preDe(alvo.inst) : proxSemanal()) : null;
+        const pp = !pa && !tr && x.tipo === 'simulado' && !treino.length ? pegaParecida(alvo) : null;
+        const dur = arred(Math.min(resta - 60, pp || tr ? 180 : /12h|11h30|13h/.test(alvo.horario || '') ? 180 : 150));
+        if (tr) add({tipo: 'simulado', titulo: `Simulado com prova real: ${tr.nome} ${tr.ano}, ${tr.instrucao}. Com tempo de prova${x.tipo === 'simulado' ? ` (treino para ${alvo.nome})` : ''}`, min: dur, inst: tr.id, ano: tr.ano, link: tr.fonte_prova, gabarito: tr.fonte_gabarito || null});
+        else if (pp) add({tipo: 'simulado', titulo: `Simulado com prova real: ${pp.nome} ${pp.ano}, ${pp.validas} questões de ${discDa(pp)}, com tempo de prova. É de outra banca, mas é prova de especialização do RJ`, min: dur, inst: pp.inst, ano: pp.ano, link: pp.fonte_prova, gabarito: pp.fonte_gabarito || null});
         else add({tipo: 'simulado', titulo: pa ? `Simulado: prova ${alvo.nome} ${pa.ano}, com tempo de prova` : `Simulado no formato ${alvo.nome}: ${alvo.composicao || alvo.questoes + ' questões'}; use questões de banco (residência e Dermatologia), com tempo de prova`, min: dur, inst: alvo.inst, ano: pa ? pa.ano : null});
         add({tipo: 'correcao', titulo: 'Corrigir, registrar acertos por assunto e reler o que errou', min: arred(Math.min(90, resta))});
       }
