@@ -168,6 +168,14 @@ for (const s of lista) {
   s.prioridade = ant && Math.abs(ant.score - s.score) < 1e-9 ? ant.prioridade : antes < 0.5 ? 'alta' : antes < 0.85 ? 'média' : 'baixa'; ant = s;
 }
 
+// ---------- inscrição de cada prova (dados oficiais do painel: dados/brutos/pos-rj.json) ----------
+const BRUTO_POS = path.join(__dirname, '..', 'dados', 'brutos', 'pos-rj.json');
+const posRJ = fs.existsSync(BRUTO_POS) ? JSON.parse(fs.readFileSync(BRUTO_POS, 'utf8')).programas || [] : [];
+function inscricaoDe(inst) {
+  const c = (posRJ.find(p => p.id === inst + '-pos-rj') || {}).ciclo_2027; if (!c) return null;
+  return {fim: c.inscricao_fim || null, vagas: c.vagas ?? null, taxa: c.taxa_reais ?? null, edital: c.link_edital || null, pagina: c.link_processo || c.link_inscricao || null};
+}
+
 // ---------- provas reais para os simulados ----------
 // "pre": simulado de 2 dias antes daquela prova; "semanal": domingos, nesta ordem (Dermatologia e Clínica Médica alternadas).
 const TREINO_SPEC = [
@@ -199,7 +207,7 @@ const inicio = process.argv[2] || hojeISO;
 const horasSemana = +(process.argv[3] || 35);
 const dados = {
   gerado_em: hojeISO,
-  provas: PROVAS.map(({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte}) => ({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte})),
+  provas: PROVAS.map(({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte}) => ({inst, nome, data, horario, questoes, pontos, composicao, divisao, extra, fonte, inscricao: inscricaoDe(inst)})),
   coleta: fs.existsSync(R('coleta.json')) ? JSON.parse(fs.readFileSync(R('coleta.json'), 'utf8')) : null,
   so_gabarito: soGabarito.map(j => ({inst: j.inst, ano: j.ano})),
   poucas,

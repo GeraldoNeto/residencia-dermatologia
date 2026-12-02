@@ -49,11 +49,18 @@ header.top h1{font-size:clamp(23px,3.2vw,32px);font-weight:700}
 header.top h1 span{color:var(--accent)}
 header.top p{margin:4px 0 0;color:var(--muted);max-width:62ch}
 .provas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
-.prova{flex:none;border:1px solid var(--line);border-radius:10px;padding:7px 12px;background:var(--surface);min-width:132px}
+.prova{flex:none;font:inherit;color:var(--ink);text-align:left;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:7px 12px;background:var(--surface);min-width:132px}
+.prova:hover{border-color:var(--accent)}
 .prova b{display:block;font-size:13.5px}
 .prova .d{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
-.prova.prox{border-color:var(--accent);background:var(--accent-soft)}
+.prova .tag{display:inline-block;margin-left:6px;font-family:var(--f-body);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);vertical-align:1px}
+.prova[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
 .prova.passou{opacity:.55}
+.prova-det{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface-2);display:grid;gap:8px;font-size:14.5px}
+.prova-det h2{font-size:17px}
+.prova-det .linha{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted)}
+.prova-det .linha b{color:var(--ink);font-weight:600}
+.prova-det .acoes{margin-top:2px}
 .conta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
 
 nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
@@ -179,7 +186,8 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
     </div>
     <div class="conta" id="conta"></div>
   </div>
-  <div class="provas" id="provas" aria-label="Datas das provas"></div>
+  <div class="provas" id="provas" role="group" aria-label="Provas: toque para ver o resumo"></div>
+  <div class="prova-det" id="prova-det" hidden></div>
 </div></header>
 <nav class="tabs" aria-label="Seções"><div class="wrap">
   <a href="#hoje">Hoje</a><a href="#cronograma">Cronograma</a><a href="#prioridades">Prioridades</a><a href="#desempenho">Desempenho</a><a href="#provas-antigas">Provas antigas</a><a href="#treino" id="nav-treino" hidden>Treino extra</a>
@@ -382,17 +390,35 @@ function fracos() {
 function calcula() {
   P = Plano.monta({assuntos: D.assuntos, provas: D.provas, inicio: E.cfg.inicio, horasSemana: E.cfg.horas, folgas: E.cfg.folgas,
     estudados: E.plano.estudados, reforco: E.plano.reforco, anteriores: D.anteriores, treino: D.treino || []});
+  if (provaSel) rProvaDet(); // o resumo da prova mostra a data do simulado, que muda com o plano
 }
 const chaveB = (d, b) => `${d}|${b.tipo}|${b.assunto || b.titulo}`;
 const ROT_T = {teoria: 'Teoria', questoes: 'Questões', revisao: 'Revisão', simulado: 'Simulado', correcao: 'Correção', ingles: 'Inglês', margem: 'Margem', prova: 'Prova'};
 const ROT_D = {estudo: 'Dia de estudo', simulado: 'Simulado', 'simulado-semanal': 'Simulado da semana', vespera: 'Véspera de prova', 'revisao-geral': 'Revisão geral', prova: 'Dia de prova', folga: 'Folga'};
 
+let provaSel = null;
+const faltam = n => n < 0 ? 'já foi' : n === 0 ? 'hoje' : n === 1 ? 'amanhã' : `faltam ${n} dias`;
 function rProvas() {
   const h = hojeISO(); const prox = D.provas.find(p => p.data >= h);
   $('#provas').innerHTML = D.provas.map(p => {
     const n = Plano.entre(h, p.data);
-    return `<div class="prova ${p === prox ? 'prox' : ''} ${n < 0 ? 'passou' : ''}"><b>${esc(p.nome)}</b><span class="d">${fD(p.data)} · ${n < 0 ? 'já foi' : n === 0 ? 'hoje' : n === 1 ? 'amanhã' : `faltam ${n} dias`}</span></div>`;
+    return `<button type="button" class="prova ${n < 0 ? 'passou' : ''}" data-prova="${esc(p.inst)}" aria-pressed="${provaSel === p.inst}" aria-controls="prova-det"><b>${esc(p.nome)}${p === prox ? '<span class="tag">próxima</span>' : ''}</b><span class="d">${fD(p.data)} · ${faltam(n)}</span></button>`;
   }).join('');
+  rProvaDet();
+}
+function rProvaDet() {
+  const box = $('#prova-det'), p = D.provas.find(x => x.inst === provaSel);
+  if (!p) { box.hidden = true; box.innerHTML = ''; return; }
+  const n = Plano.entre(hojeISO(), p.data), i = p.inscricao || {};
+  const sim = P && P.dias.find(d => d.tipo === 'simulado' && d.proxima === p.inst);
+  const bs = sim && sim.blocos.find(b => b.tipo === 'simulado');
+  const insc = i.fim ? (Plano.entre(hojeISO(), i.fim) < 0 ? `inscrição encerrada em ${fD(i.fim)}` : `inscrição até ${fD(i.fim)}`) : null;
+  box.hidden = false;
+  box.innerHTML = `<h2>${esc(p.nome)}</h2>
+    <div class="linha"><span><b>${fDia(p.data)}</b>, ${esc(p.horario)} · ${faltam(n)}</span>${insc ? `<span>${esc(insc)}</span>` : ''}${i.vagas != null ? `<span>${i.vagas} vaga${i.vagas > 1 ? 's' : ''}</span>` : ''}${i.taxa != null ? `<span>taxa R$ ${String(i.taxa).replace('.', ',')}</span>` : ''}</div>
+    <div>${esc(p.composicao || p.questoes + ' questões')}.${p.extra ? ' ' + esc(p.extra) + '.' : ''}</div>
+    ${bs ? `<div>Simulado de treino: <b>${fDia(sim.data)}</b>, ${esc(bs.titulo.replace(/^Simulado com prova real: /, '').replace(/\. Com tempo de prova.*$/, ''))}${lkProva(bs)}</div>` : ''}
+    <div class="acoes" style="display:flex;flex-wrap:wrap;gap:8px">${p.pontos ? `<button type="button" class="btn min" data-ir-prio="${esc(p.inst)}">O que mais vale nesta prova</button>` : '<span class="sub">O edital não diz quantas questões há de cada área, então não há prioridade própria para esta prova.</span>'}${i.edital ? `<a class="btn min" href="${esc(i.edital)}" target="_blank" rel="noopener">Edital</a>` : ''}${i.pagina ? `<a class="btn min" href="${esc(i.pagina)}" target="_blank" rel="noopener">Página oficial</a>` : ''}<button type="button" class="btn min" data-prova-fecha>Fechar</button></div>`;
 }
 const lkProva = b => b.link ? ` <span style="white-space:nowrap"><a href="${esc(b.link)}" target="_blank" rel="noopener">abrir a prova</a>${b.gabarito ? ` · <a href="${esc(b.gabarito)}" target="_blank" rel="noopener">gabarito</a>` : ''}</span>` : '';
 function listaBlocos(d, ed) {
@@ -578,6 +604,9 @@ document.addEventListener('click', e => {
   if (b.dataset.folga) { const d = b.dataset.folga, i = E.cfg.folgas.indexOf(d); if (i >= 0) E.cfg.folgas.splice(i, 1); else E.cfg.folgas.push(d); salva(); calcula(); rCronograma(); rHoje(); }
   else if (b.dataset.fd != null) { fDisc = b.dataset.fd; rPrioridades(); }
   else if (b.dataset.fp != null) { fProva = b.dataset.fp; rPrioridades(); }
+  else if (b.dataset.prova) { provaSel = provaSel === b.dataset.prova ? null : b.dataset.prova; rProvas(); }
+  else if (b.dataset.provaFecha != null) { const q = provaSel; provaSel = null; rProvas(); document.querySelector(`[data-prova="${q}"]`)?.focus(); }
+  else if (b.dataset.irPrio) { fProva = b.dataset.irPrio; fDisc = ''; location.hash = 'prioridades'; rPrioridades(); }
   else if (b.dataset.apagaSim != null) { E.sims.splice(+b.dataset.apagaSim, 1); salva(); rDesempenho(); }
   else if (b.id === 'refaz') {
     E.cfg.inicio = hojeISO(); E.plano.estudados = D.assuntos.filter(a => (E.status[a.id] || 0) >= 2).map(a => a.id); E.plano.reforco = fracos();

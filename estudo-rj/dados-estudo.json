@@ -14,7 +14,14 @@
    "composicao": "35 de Clínica Médica e 15 de Dermatologia",
    "divisao": "edital 2027",
    "extra": "Prova de inglês (compreensão de texto) eliminatória em 11/01, 9h às 10h",
-   "fonte": "Edital CEPUERJ 2027"
+   "fonte": "Edital CEPUERJ 2027",
+   "inscricao": {
+    "fim": "2026-11-30",
+    "vagas": 6,
+    "taxa": 300,
+    "edital": "https://www.cepuerj.uerj.br/uploads/outros/S00302_2027/b234df9c86f48545198003d1a09272b2965c8c37a3d14bd49bfe10b76daaced7.pdf",
+    "pagina": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027"
+   }
   },
   {
    "inst": "hcap",
@@ -26,7 +33,14 @@
    "composicao": "55 questões de Dermatologia, Clínica Médica, Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem divisão publicada",
    "divisao": "não divulgada e sem prova anterior: fora do cálculo de peso",
    "extra": "O edital não diz quantas questões de cada área",
-   "fonte": "Edital ICC 49/2026"
+   "fonte": "Edital ICC 49/2026",
+   "inscricao": {
+    "fim": "2027-01-06",
+    "vagas": 1,
+    "taxa": 900,
+    "edital": "https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-49-2026.pdf",
+    "pagina": "https://www.carloschagas.org.br/cursos/dermatologia-2/"
+   }
   },
   {
    "inst": "azulay",
@@ -41,7 +55,14 @@
    "composicao": "25 de Clínica Médica (peso 2) e 25 de Dermatologia",
    "divisao": "edital 2027",
    "extra": "Clínica Médica vale peso 2",
-   "fonte": "Edital IDPRDA 2027"
+   "fonte": "Edital IDPRDA 2027",
+   "inscricao": {
+    "fim": "2027-01-14",
+    "vagas": 11,
+    "taxa": 1100,
+    "edital": "https://santacasadermatoazulay.com.br/wp-content/uploads/2026/11/Edital-2027-brasileiros.docx",
+    "pagina": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/"
+   }
   },
   {
    "inst": "pgrj",
@@ -56,7 +77,14 @@
    "composicao": "5 de Clínica Médica e 25 de Dermatologia",
    "divisao": "edital 2027",
    "extra": null,
-   "fonte": "Edital PGRJ 2027 (SBD-RJ)"
+   "fonte": "Edital PGRJ 2027 (SBD-RJ)",
+   "inscricao": {
+    "fim": "2027-01-28",
+    "vagas": 6,
+    "taxa": 950,
+    "edital": "https://sbdrj.org.br/wp-content/uploads/2026/10/EDITAL-PGRJ-2027.pdf",
+    "pagina": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/"
+   }
   },
   {
    "inst": "hce",
@@ -71,7 +99,14 @@
    "composicao": "30 de Clínica Médica (2 pontos cada) e 10 de Inglês",
    "divisao": "edital 2027",
    "extra": "Clínica Médica vale 2 pontos por questão; nota de corte 50 de 70",
-   "fonte": "Edital UNIFASE 2027"
+   "fonte": "Edital UNIFASE 2027",
+   "inscricao": {
+    "fim": "2027-01-22",
+    "vagas": 5,
+    "taxa": 315,
+    "edital": "https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2027+.pdf",
+    "pagina": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia"
+   }
   }
  ],
  "coleta": {
