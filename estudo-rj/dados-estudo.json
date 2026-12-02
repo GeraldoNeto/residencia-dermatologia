@@ -78,7 +78,7 @@
   "_nota": "Resultado da busca por provas anteriores (01/12/2026), em fontes oficiais (sites das instituições, SBD-RJ, Internet Archive) e não oficiais (sites de questões, repositórios de documentos, Google Drive, Reddit, YouTube, TikTok, Instagram aberto, cursinhos). Nenhuma das cinco instituições tem prova antiga aberta em lugar nenhum; só há material anunciado em cursos e mentorias pagos.",
   "uerj": {
    "periodo": "2015 a 2026",
-   "achou": "Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021",
+   "achou": "Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021. Do site antigo do HUPE (Internet Archive) veio o gabarito de 2010 (40 questões de Clínica Médica). Em 2020, 2022 e 2023 o CEPUERJ não publicou gabarito [busca profunda, frente arquivos, 01/12/2026]",
    "por_que": "O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE. As provas 'UERJ' dos sites de questões são da residência médica, não desta pós",
    "contato": "concurso.dermato.uerj@gmail.com ou dermhupe@uerj.br",
    "fonte": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
@@ -94,7 +94,7 @@
   },
   "azulay": {
    "periodo": "2015 a 2026",
-   "achou": "Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito",
+   "achou": "Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito. Do site antigo (Internet Archive) vieram também os gabaritos de 2007, 2008, 2009 e 2012, sem caderno. O gabarito de 2023 não existe em nenhum arquivo da web: a página foi reaproveitada para o gabarito de 2024 e as únicas capturas de 2023 são a tela anti-robô [busca profunda, frente arquivos, 01/12/2026]",
    "por_que": "O próprio instituto diz que não disponibiliza nenhuma prova antiga; aprovadas contam que os cursinhos só lembram assuntos que caíram",
    "contato": "provaacessoazulay@gmail.com (citado no edital)",
    "fonte": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/",
@@ -109,12 +109,13 @@
    "fechadas": "IPM Mentoria Derma anuncia provas na íntegra; Atalhos em Dermatologia"
   },
   "hce": {
-   "periodo": "2015 a 2026",
-   "achou": "Editais de 2024, 2025, 2026 e 2027; nenhuma prova ou gabarito",
-   "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova. As provas 'HCE' dos sites de questões são da residência médica, não desta pós",
+   "periodo": "2020 a 2026",
+   "achou": "Editais de 2020 a 2027; gabaritos oficiais de 2020, 2022, 2023, 2024 e 2026 (só a letra de cada questão; 30 de Clínica Médica e 10 de Inglês, 4 alternativas; em 2020 eram 40 e 10), nos portais de seleção antigos da FMP, que continuam no ar. Nenhum caderno de prova; faltam os gabaritos de 2021 e 2025 [busca profunda, frente arquivos, 01/12/2026]",
+   "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito sai da página do curso depois da prova, mas fica guardado no portal de seleção da FMP (fmpfase.edu.br/curso/selecao/<portal>/resultados.asp). As provas 'HCE' dos sites de questões são da residência médica, não desta pós",
    "contato": "pos@unifase-rj.edu.br",
    "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
-   "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar"
+   "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar",
+   "fonte_gabaritos": "https://fmpfase.edu.br/curso/selecao/Pos112025/resultados.asp (2026); os outros portais estão em editais/hce.json, campo gabaritos_oficiais"
   },
   "uff": {
    "periodo": "2014 a 2026",
@@ -211,6 +212,10 @@
   {
    "inst": "hce",
    "ano": 2026
+  },
+  {
+   "inst": "uerj",
+   "ano": 2010
   },
   {
    "inst": "uerj",

@@ -60,37 +60,62 @@
   ],
   "formato_por_ano": [
     {
+      "ano": 2011,
+      "questoes": 50,
+      "por_disciplina": {
+        "Clínica Médica": 8,
+        "Dermatologia": 42
+      },
+      "duracao": null,
+      "observacao": "Histórico, achado na busca profunda (frente arquivos, 01/12/2026) no site antigo da Policlínica (pgrj.org.br/original), notícia de 07/10/2010 recuperada do Internet Archive: https://web.archive.org/web/20101129191504/http://www.pgrj.org.br/original/index.php?option=com_content&view=article&id=47:curso-de-pos-graduacao-em-dermatologia&catid=5:noticias&Itemid=32 (cópia em provas/pgrj/2011/original/). Seleção de 2011 em 21/01/2011: prova teórica de múltipla escolha com 50 questões, 85% Dermatologia e 15% Clínica Médica (a divisão 42/8 é o arredondamento desses percentuais, não está escrita na página), mais entrevista e análise do currículo. Conteúdo de Dermatologia listado: lesões elementares, buloses, piodermites, micoses superficiais, micoses profundas, dermatozoonoses, eczemas, psoríase, DST, dermatoviroses, colagenoses, neoplasias, farmacodermias, hanseníase. Nenhuma prova nem gabarito no site antigo (1.005 endereços arquivados conferidos)."
+    },
+    {
       "ano": 2021,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 25/01/2021",
       "observacao": "Edital da Prova de Admissão 2021 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2020/11/Edital-PGRJ-2021.pdf. Auditório do 12º andar da PGRJ. Mesmo peso para CM e Derma; prova eliminatória, até 20 classificados para análise curricular presencial no mesmo dia; nota final = prova + currículo. Estrangeiros não residentes: só a prova, mínimo 18 acertos. Gabarito divulgado em até 24 h apenas na secretaria do Serviço; sem recursos. Programa com 25 temas de Derma (sem Imunobiológicos); bibliografia Azulay 6ª ed. 2015, Lupi & Boleira 2014, Cecil 24ª ed., Harrison 18ª ed. Prova e gabarito não encontrados online."
     },
     {
       "ano": 2022,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 20/01/2022",
       "observacao": "Edital da Prova de Admissão 2022 do site oficial do serviço (dermatologiapgrj.com.br), recuperado do Internet Archive em 01/12/2026: https://web.archive.org/web/20220120100913/https://dermatologiapgrj.com.br/wp-content/uploads/2021/12/EDITAL-PGRJ-2022.pdf (cópia em provas/pgrj/2022/original/). Inscrições de 10/12/2021 a 20/01/2022 (R$ 650/700); prova no auditório do 12º andar da PGRJ; análise curricular presencial no mesmo dia (13h30 às 19h). Mesmas regras de 2021 e 2023: mesmo peso para CM e Derma, até 20 classificados, desempate por CM, gabarito só na secretaria em até 24 h, sem recursos. Mesmo programa (25 temas de Derma, 10 de CM) e mesma bibliografia (Azulay 6ª ed. 2015, Lupi & Boleira 2014, Cecil 24ª, Harrison 18ª). Prova e gabarito não encontrados online."
     },
     {
       "ano": 2023,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 14/01/2023",
       "observacao": "Edital da Prova de Admissão 2023 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2022/11/Edital-Policliìnica-2023.pdf. Auditório do 12º andar da PGRJ. Mesmas regras de 2021 (gabarito só na secretaria em até 24 h, sem recursos). Programa de 25 temas de Derma; mesma bibliografia de 2021. Prova e gabarito não encontrados online."
     },
     {
       "ano": 2024,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 15/01/2024",
       "observacao": "Edital da Prova de Admissão 2024 (PGRJ), cópia hospedada pela MnemoCurso: https://mnemocurso.com.br/wp-content/uploads/2023/12/EDITAL-PGRJ-2024.pdf. Auditório do 12º andar da PGRJ. Mesmas regras e programa de 2023. Prova e gabarito não encontrados online."
     },
     {
       "ano": 2025,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 20/01/2025",
       "observacao": "Edital nº 86 de 28/11/2024 do Instituto Superior de Ciências da Saúde Carlos Chagas (ICC), curso 'Dermatologia – Prof. Omar Lupi' na PGRJ, 6 vagas: https://www.carloschagas.org.br/wp-content/uploads/2022/12/EDITAL-86-2024-DERMATOLOGIA-OMAR.pdf. Prova no auditório do 12º andar da PGRJ; prova vale nota 10 com peso 2, currículo e entrevista peso 1 cada; aprovação com média final >= 7,0; desempate por Clínica Médica. Programa com 25 temas e mesma bibliografia de 2024. O edital próprio da PGRJ para 2025 (citado pela SBD-RJ, inscrições até 17/01/2025, taxa R$ 800/850) não foi localizado em PDF. Prova e gabarito não encontrados online."
     },
@@ -104,7 +129,10 @@
     {
       "ano": 2027,
       "questoes": 30,
-      "por_disciplina": {"Clínica Médica": 5, "Dermatologia": 25},
+      "por_disciplina": {
+        "Clínica Médica": 5,
+        "Dermatologia": 25
+      },
       "duracao": "3 h (09:00 às 12:00), prova em 29/01/2027",
       "observacao": "Edital da Prova de Admissão 2027 (PGRJ), publicado pela SBD-RJ. Local muda para o auditório do 5º andar do Instituto Carlos Chagas (Av. Beira Mar, 406). Mesmo peso para CM e Derma; prova eliminatória, até 20 classificados para a análise curricular presencial no mesmo dia (13h30 às 19h); desempate por Clínica Médica; nota final = prova + currículo; sem recursos (o edital 2027 não repete a regra de divulgar o gabarito na secretaria em 24 h). Novidades: tema 26 'Imunobiológicos em Dermatologia' e Azulay 7ª edição (2025) no lugar da 6ª (2015)."
     }

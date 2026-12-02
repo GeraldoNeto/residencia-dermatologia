@@ -1,61 +1,10 @@
 {
- "_nota": "Resultado da busca por provas anteriores (01/12/2026), em fontes oficiais (sites das instituições, SBD-RJ, Internet Archive) e não oficiais (sites de questões, repositórios de documentos, Google Drive, Reddit, YouTube, TikTok, Instagram aberto, cursinhos). Nenhuma das cinco instituições tem prova antiga aberta em lugar nenhum; só há material anunciado em cursos e mentorias pagos.",
- "uerj": {
-  "periodo": "2015 a 2026",
-  "achou": "Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021",
-  "por_que": "O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE. As provas 'UERJ' dos sites de questões são da residência médica, não desta pós",
-  "contato": "concurso.dermato.uerj@gmail.com ou dermhupe@uerj.br",
-  "fonte": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027",
-  "fechadas": "@dermato.residencia (Instagram) anuncia um \"Raio-X da prova da UERJ com questões antigas\" para quem comentar \"Raio X\" no post; o curso Atalhos em Dermatologia (atalhosemdermatologia.com.br) diz ter simulados baseados em provas anteriores"
- },
- "hcap": {
-  "periodo": "2017 a 2026",
-  "achou": "Editais e listas de resultado; nenhuma prova ou gabarito. Em 2018 eram 50 questões de Dermatologia e Clínica Médica mais inglês; hoje são 55 questões",
-  "por_que": "O Instituto Carlos Chagas publica só editais e resultados; desde 2023 a prova também cobra Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas questões de cada",
-  "contato": "secretaria@carloschagas.org.br",
-  "fonte": "https://www.carloschagas.org.br/cursos/dermatologia-2/",
-  "fechadas": "IPM Mentoria Derma (ipmeducacao.com.br/mentoria-derma, @ipm.mentoriaderma) cita a prova dos Bombeiros e oferece \"provas na íntegra\"; Medgrupo Pré-Dermato tem banco de questões para pós; Atalhos em Dermatologia"
- },
- "azulay": {
-  "periodo": "2015 a 2026",
-  "achou": "Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito",
-  "por_que": "O próprio instituto diz que não disponibiliza nenhuma prova antiga; aprovadas contam que os cursinhos só lembram assuntos que caíram",
-  "contato": "provaacessoazulay@gmail.com (citado no edital)",
-  "fonte": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/",
-  "fechadas": "Atalhos em Dermatologia (lembra em aula questões de anos anteriores, segundo aprovadas); mentorias IPM, Lúcia Paysano (luciapaysano.com), MedCof Derma A.Prova (@a.provadermato), Mente Dermatológica, @rotadermato, @mentoriadermato"
- },
- "pgrj": {
-  "periodo": "2015 a 2026",
-  "achou": "Editais de 2021 a 2025 e 2027; nenhuma prova ou gabarito",
-  "por_que": "O gabarito era divulgado só na secretaria do serviço e não há recurso; o site antigo do serviço saiu do ar",
-  "contato": "secretaria do serviço, (21) 97638-6644",
-  "fonte": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/",
-  "fechadas": "IPM Mentoria Derma anuncia provas na íntegra; Atalhos em Dermatologia"
- },
- "hce": {
-  "periodo": "2015 a 2026",
-  "achou": "Editais de 2024, 2025, 2026 e 2027; nenhuma prova ou gabarito",
-  "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito fica no site só no dia da prova. As provas 'HCE' dos sites de questões são da residência médica, não desta pós",
-  "contato": "pos@unifase-rj.edu.br",
-  "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia",
-  "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar"
- },
- "uff": {
-  "periodo": "2014 a 2026",
-  "achou": "Caderno completo e gabarito oficial da prova de 2026 (50 questões de Dermatologia, 24/02/2026), convertido e classificado; gabaritos oficiais de 2022, 2023 e 2024 (só a letra); editais de vários anos. A prova da UFF é toda de Dermatologia, sem Clínica Médica",
-  "por_que": "A Faculdade de Medicina da UFF libera prova e gabarito junto com o resultado da 1ª etapa, por poucos dias, para recurso; depois tira o link da página. O arquivo de 2026 continuava no servidor e foi achado pelo índice do Bing. O de 2025 saiu numa pasta do Google Drive que hoje pede login",
-  "contato": "concursos.cmm@id.uff.br ou mpd.cmm@id.uff.br",
-  "fonte": "https://editais.uff.br/tags/dermatologia",
-  "fechadas": "Pasta do Google Drive com o caderno e o gabarito de 2025 (https://drive.google.com/drive/folders/1eBfe1ZmtRdYv99P27TKGpqC5jPhoI99t), fechada desde 17/02/2025; vale pedir à secretaria. Na seleção de 2027, salvar prova e gabarito assim que saírem no portal de editais",
-  "_acrescentado_por": "frente 'repositorios' da busca profunda, 01/12/2026"
- },
- "ufrj": {
-  "periodo": "2019 a 2026",
-  "achou": "Editais de 2019, 2021, 2024, 2025 e 2026 (e a chamada de 2020); nenhuma prova nem gabarito. Pela ata da seleção de 2025, obtida por pedido de acesso à informação já respondido (Fala.BR 23546.011215/2025-51): prova escrita com 100 questões de múltipla escolha de Medicina geral (programa de 35 itens, 1 deles de Dermatologia), só eliminatória; corte de 45 acertos em 2025 (96 inscritos, 71 presentes, 31 para a 2ª fase); a classificação final sai da 2ª fase: inglês 30 % + entrevista com currículo 70 %",
-  "por_que": "O Serviço de Dermatologia do HUCFF aplica e corrige a prova no mesmo dia e não publica caderno, gabarito nem notas; o edital não prevê recurso nem vista de prova",
-  "contato": "Secretaria do Serviço de Dermatologia do HUCFF (5º andar, sala 5B11); pedido de acesso à informação pelo Fala.BR (há precedente da CGU mandando a UFRJ entregar documentos desta seleção)",
-  "fonte": "https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao",
-  "fechadas": "Nenhuma fonte fechada identificada para a UFRJ",
-  "_acrescentado_por": "frente 'publicas' da busca profunda, 01/12/2026"
- }
+  "_nota": "Resultado da busca por provas anteriores (01/12/2026), em fontes oficiais (sites das instituições, SBD-RJ, Internet Archive) e não oficiais (sites de questões, repositórios de documentos, Google Drive, Reddit, YouTube, TikTok, Instagram aberto, cursinhos). Nenhuma das cinco instituições tem prova antiga aberta em lugar nenhum; só há material anunciado em cursos e mentorias pagos.",
+  "uerj": {"periodo": "2015 a 2026", "achou": "Editais; gabaritos de 2021, 2024, 2025 e 2026 (só a letra de cada questão). Até 2019 a prova era só de Clínica Médica; a Dermatologia entrou em 2021. Do site antigo do HUPE (Internet Archive) veio o gabarito de 2010 (40 questões de Clínica Médica). Em 2020, 2022 e 2023 o CEPUERJ não publicou gabarito [busca profunda, frente arquivos, 01/12/2026]", "por_que": "O edital prevê só vista de prova presencial na secretaria do Serviço de Dermatologia do HUPE. As provas 'UERJ' dos sites de questões são da residência médica, não desta pós", "contato": "concurso.dermato.uerj@gmail.com ou dermhupe@uerj.br", "fonte": "https://www.cepuerj.uerj.br/cursos2.php?tipo=cursos&curso=S00302&ano=2027", "fechadas": "@dermato.residencia (Instagram) anuncia um \"Raio-X da prova da UERJ com questões antigas\" para quem comentar \"Raio X\" no post; o curso Atalhos em Dermatologia (atalhosemdermatologia.com.br) diz ter simulados baseados em provas anteriores"},
+  "hcap": {"periodo": "2017 a 2026", "achou": "Editais e listas de resultado; nenhuma prova ou gabarito. Em 2018 eram 50 questões de Dermatologia e Clínica Médica mais inglês; hoje são 55 questões", "por_que": "O Instituto Carlos Chagas publica só editais e resultados; desde 2023 a prova também cobra Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas questões de cada", "contato": "secretaria@carloschagas.org.br", "fonte": "https://www.carloschagas.org.br/cursos/dermatologia-2/", "fechadas": "IPM Mentoria Derma (ipmeducacao.com.br/mentoria-derma, @ipm.mentoriaderma) cita a prova dos Bombeiros e oferece \"provas na íntegra\"; Medgrupo Pré-Dermato tem banco de questões para pós; Atalhos em Dermatologia"},
+  "azulay": {"periodo": "2015 a 2026", "achou": "Editais; gabaritos oficiais de 2015 a 2022 e de 2024 a 2026 (só a letra de cada questão); enunciado de só 2 questões, de 2015 (Clínica Médica: transplante de medula e tuberculose com HIV), publicadas na correção do gabarito. Do site antigo (Internet Archive) vieram também os gabaritos de 2007, 2008, 2009 e 2012, sem caderno. O gabarito de 2023 não existe em nenhum arquivo da web: a página foi reaproveitada para o gabarito de 2024 e as únicas capturas de 2023 são a tela anti-robô [busca profunda, frente arquivos, 01/12/2026]", "por_que": "O próprio instituto diz que não disponibiliza nenhuma prova antiga; aprovadas contam que os cursinhos só lembram assuntos que caíram", "contato": "provaacessoazulay@gmail.com (citado no edital)", "fonte": "https://santacasadermatoazulay.com.br/prova-de-acesso/prova-de-acesso-2027/", "fechadas": "Atalhos em Dermatologia (lembra em aula questões de anos anteriores, segundo aprovadas); mentorias IPM, Lúcia Paysano (luciapaysano.com), MedCof Derma A.Prova (@a.provadermato), Mente Dermatológica, @rotadermato, @mentoriadermato"},
+  "pgrj": {"periodo": "2015 a 2026", "achou": "Editais de 2021 a 2025 e 2027; nenhuma prova ou gabarito", "por_que": "O gabarito era divulgado só na secretaria do serviço e não há recurso; o site antigo do serviço saiu do ar", "contato": "secretaria do serviço, (21) 97638-6644", "fonte": "https://sbdrj.org.br/curso-de-pos-graduacao-em-dermatologia-policlinica-geral-do-rio-de-janeiro-edital-da-prova-de-admissao-2027/", "fechadas": "IPM Mentoria Derma anuncia provas na íntegra; Atalhos em Dermatologia"},
+  "hce": {"periodo": "2020 a 2026", "achou": "Editais de 2020 a 2027; gabaritos oficiais de 2020, 2022, 2023, 2024 e 2026 (só a letra de cada questão; 30 de Clínica Médica e 10 de Inglês, 4 alternativas; em 2020 eram 40 e 10), nos portais de seleção antigos da FMP, que continuam no ar. Nenhum caderno de prova; faltam os gabaritos de 2021 e 2025 [busca profunda, frente arquivos, 01/12/2026]", "por_que": "O edital elimina quem sair da sala com o caderno; o gabarito sai da página do curso depois da prova, mas fica guardado no portal de seleção da FMP (fmpfase.edu.br/curso/selecao/<portal>/resultados.asp). As provas 'HCE' dos sites de questões são da residência médica, não desta pós", "contato": "pos@unifase-rj.edu.br", "fonte": "https://www.unifase-rj.edu.br/posgraduacao/dermatologia", "fechadas": "Atalhos em Dermatologia (declara aprovados no HCE); no dia da prova, 02/02/2027, o gabarito sai no site da UNIFASE e some depois: vale salvar", "fonte_gabaritos": "https://fmpfase.edu.br/curso/selecao/Pos112025/resultados.asp (2026); os outros portais estão em editais/hce.json, campo gabaritos_oficiais"},
+  "uff": {"periodo": "2014 a 2026", "achou": "Caderno completo e gabarito oficial da prova de 2026 (50 questões de Dermatologia, 24/02/2026), convertido e classificado; gabaritos oficiais de 2022, 2023 e 2024 (só a letra); editais de vários anos. A prova da UFF é toda de Dermatologia, sem Clínica Médica", "por_que": "A Faculdade de Medicina da UFF libera prova e gabarito junto com o resultado da 1ª etapa, por poucos dias, para recurso; depois tira o link da página. O arquivo de 2026 continuava no servidor e foi achado pelo índice do Bing. O de 2025 saiu numa pasta do Google Drive que hoje pede login", "contato": "concursos.cmm@id.uff.br ou mpd.cmm@id.uff.br", "fonte": "https://editais.uff.br/tags/dermatologia", "fechadas": "Pasta do Google Drive com o caderno e o gabarito de 2025 (https://drive.google.com/drive/folders/1eBfe1ZmtRdYv99P27TKGpqC5jPhoI99t), fechada desde 17/02/2025; vale pedir à secretaria. Na seleção de 2027, salvar prova e gabarito assim que saírem no portal de editais", "_acrescentado_por": "frente 'repositorios' da busca profunda, 01/12/2026"},
+  "ufrj": {"periodo": "2019 a 2026", "achou": "Editais de 2019, 2021, 2024, 2025 e 2026 (e a chamada de 2020); nenhuma prova nem gabarito. Pela ata da seleção de 2025, obtida por pedido de acesso à informação já respondido (Fala.BR 23546.011215/2025-51): prova escrita com 100 questões de múltipla escolha de Medicina geral (programa de 35 itens, 1 deles de Dermatologia), só eliminatória; corte de 45 acertos em 2025 (96 inscritos, 71 presentes, 31 para a 2ª fase); a classificação final sai da 2ª fase: inglês 30 % + entrevista com currículo 70 %", "por_que": "O Serviço de Dermatologia do HUCFF aplica e corrige a prova no mesmo dia e não publica caderno, gabarito nem notas; o edital não prevê recurso nem vista de prova", "contato": "Secretaria do Serviço de Dermatologia do HUCFF (5º andar, sala 5B11); pedido de acesso à informação pelo Fala.BR (há precedente da CGU mandando a UFRJ entregar documentos desta seleção)", "fonte": "https://www.medicina.ufrj.br/ensino/pos-graduacao/informes-da-pos-graduacao", "fechadas": "Nenhuma fonte fechada identificada para a UFRJ", "_acrescentado_por": "frente 'publicas' da busca profunda, 01/12/2026"}
 }

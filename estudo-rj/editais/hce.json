@@ -20,26 +20,48 @@
   ],
   "formato_por_ano": [
     {
-      "ano": 2022,
-      "questoes": null,
+      "ano": 2020,
+      "questoes": 50,
       "por_disciplina": {
-        "Clínica Médica": null,
+        "Clínica Médica": 40,
         "Dermatologia": 0,
-        "Inglês": null
+        "Inglês": 10
       },
       "duracao": null,
-      "observacao": "Ingresso 2022. Edital não localizado. Notícia (Sou Petrópolis, 17/01/2022) informa seleção da UNIFASE/FMP com prova de clínica médica e inglês, entrevista e análise curricular; inscrições até 22/01/2022; 5 vagas; curso no HCE."
+      "observacao": "Achado na busca profunda (frente arquivos, 01/12/2026). Ingresso 2020. Edital da FMP para Alergia e Imunologia Clínica e Dermatologia (os dois cursos no HCE), https://fmpfase.edu.br/curso/selecao/Pos012020/pdf/INFORM_Edital.pdf (cópia em provas/hce/2020/original/). Prova em 10/01/2020, 9h. 40 questões de Clínica Médica, 4 alternativas, 2 pontos cada (80; eliminado quem fizer menos de 40) e prova de Inglês classificatória com 10 questões (10 pontos); análise curricular e entrevista 10; total 100. Bibliografia: Cecil 25ª ed. (2018) e Harrison 19ª ed. (2017), entre outros citados no item 7.2.1. 5 vagas de Dermatologia. Gabarito oficial (50 itens, 1 anulada) em classificacao/hce-2020.json."
+    },
+    {
+      "ano": 2021,
+      "questoes": 40,
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
+      "duracao": "2h (10h às 12h)",
+      "observacao": "Achado na busca profunda (frente arquivos, 01/12/2026). Ingresso 2021. Edital da FMP (Alergia e Imunologia Clínica e Dermatologia), https://fmpfase.edu.br/curso/selecao/Pos032021/pdf/INFORM_Edital.pdf (cópia em provas/hce/2021/original/). Prova em 22/02/2021 no HCE. 30 questões de Clínica Médica, 4 alternativas, 2,5 pontos (75) e 10 de Inglês, 1,5 ponto (15); 2ª fase 10; total 100. Bibliografia: Harrison 20ª ed. (2019) e Goldman-Cecil 26ª ed. (2019). 5 vagas de Dermatologia. Gabarito NÃO achado: o portal Pos032021 não lista mais nenhum arquivo de resultado."
+    },
+    {
+      "ano": 2022,
+      "questoes": 40,
+      "por_disciplina": {
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
+      },
+      "duracao": "2h (10h às 12h)",
+      "observacao": "Ingresso 2022. Edital não localizado. Notícia (Sou Petrópolis, 17/01/2022) informa seleção da UNIFASE/FMP com prova de clínica médica e inglês, entrevista e análise curricular; inscrições até 22/01/2022; 5 vagas; curso no HCE. ATUALIZAÇÃO (busca profunda, frente arquivos, 01/12/2026): edital localizado: https://fmpfase.edu.br/pdf/selecao/pos032021/pos052022/INFORM_Edital%20Processo%20Seletivo%202022%20%20%20Dermatologia.pdf, com termo aditivo (cópias em provas/hce/2022/original/). Prova em 03/02/2022 no HCE, a mesma para Alergia e Imunologia Clínica. 30 questões de Clínica Médica (2,5 pontos, 75) e 10 de Inglês (1,5 ponto, 15); 2ª fase 10. Bibliografia: Harrison 20ª ed. e Goldman-Cecil 26ª ed. 5 vagas. Gabarito oficial preliminar e após recurso (6 anuladas) em classificacao/hce-2022.json."
     },
     {
       "ano": 2023,
-      "questoes": null,
+      "questoes": 40,
       "por_disciplina": {
-        "Clínica Médica": null,
-        "Dermatologia": null,
-        "Inglês": null
+        "Clínica Médica": 30,
+        "Dermatologia": 0,
+        "Inglês": 10
       },
-      "duracao": null,
-      "observacao": "Ingresso 2023. Nenhum edital, notícia ou prova encontrados."
+      "duracao": "2h (10h às 12h)",
+      "observacao": "Ingresso 2023. Nenhum edital, notícia ou prova encontrados. ATUALIZAÇÃO (busca profunda, frente arquivos, 01/12/2026): edital localizado: https://fmpfase.edu.br/pdf/selecao/pos072023/INFORM_Edital%20Processo%20Seletivo%202023%20%20%20Dermatologia.pdf (cópia em provas/hce/2023/original/). Prova em 07/02/2023 no HCE. 30 questões de Clínica Médica (2,5 pontos, 75) e 10 de Inglês (1,5 ponto, 15); só os 15 primeiros vão à 2ª fase (10 pontos). 5 vagas. Gabarito oficial preliminar (07/02) e após recursos (10/02; 2 anuladas) em classificacao/hce-2023.json."
     },
     {
       "ano": 2024,
@@ -50,7 +72,7 @@
         "Inglês": 10
       },
       "duracao": "2h (10h às 12h)",
-      "observacao": "Ingresso 2024. Edital da FMP (assinado pelo Diretor da FMP), arquivo 'Edital de Dermatologia 2024 - versão final.pdf' no CDN da UNIFASE. Prova em 06/02/2024 no HCE. 4 alternativas. Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; 2ª fase (análise curricular + entrevista) 10; total 100. Classificados com nota igual ou maior que 45 na objetiva; 15 primeiros vão à 2ª fase. Bibliografia: Medicina Interna de Harrison, 20ª ed., AMGH, 2019, e Goldman-Cecil Medicine, 26ª ed., Elsevier, 2019. 5 vagas; mínimo de 40 h semanais."
+      "observacao": "Ingresso 2024. Edital da FMP (assinado pelo Diretor da FMP), arquivo 'Edital de Dermatologia 2024 - versão final.pdf' no CDN da UNIFASE. Prova em 06/02/2024 no HCE. 4 alternativas. Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; 2ª fase (análise curricular + entrevista) 10; total 100. Classificados com nota igual ou maior que 45 na objetiva; 15 primeiros vão à 2ª fase. Bibliografia: Medicina Interna de Harrison, 20ª ed., AMGH, 2019, e Goldman-Cecil Medicine, 26ª ed., Elsevier, 2019. 5 vagas; mínimo de 40 h semanais. ATUALIZAÇÃO (busca profunda, frente arquivos, 01/12/2026): gabarito oficial pós-recurso (1 anulada) achado em https://fmpfase.edu.br/curso/selecao/Pos082024/resultados.asp; está em classificacao/hce-2024.json."
     },
     {
       "ano": 2025,
@@ -61,7 +83,7 @@
         "Inglês": 10
       },
       "duracao": "2h (10h às 12h)",
-      "observacao": "Ingresso 2025. Edital da FMP (Diretor da FMP), achado em 01/12/2026: https://irp.cdn-website.com/8a247924/files/uploaded/Edital_de_Dermatologia_2025._Publica%C3%A7%C3%A3o_11.11.25.pdf (cópia em provas/hce/2025/original/edital-hce-fmp-2025.pdf; há também uma errata nº 1 de 14/11/2024 no mesmo CDN). Inscrições 18/11/2024 a 18/01/2025; prova em 04/02/2025, 10h às 12h, no HCE; gabarito no site da UNIFASE no mesmo dia após 17h; recursos em 05/02/2025 (R$ 50 por recurso); gabarito final e classificação em 07/02/2025. 4 alternativas. Mesma pontuação de 2024: Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; classificados com 45 ou mais; 15 primeiros vão à 2ª fase (análise curricular + entrevista, 10 pontos); total 100. Bibliografia: Harrison 20ª ed. (AMGH, 2019) e Goldman-Cecil Medicine 26ª ed. (Elsevier, 2019). Eliminado quem sair da sala com o caderno de questões (item 8.6). 5 vagas; mínimo de 40 h semanais."
+      "observacao": "Ingresso 2025. Edital da FMP (Diretor da FMP), achado em 01/12/2026: https://irp.cdn-website.com/8a247924/files/uploaded/Edital_de_Dermatologia_2025._Publica%C3%A7%C3%A3o_11.11.25.pdf (cópia em provas/hce/2025/original/edital-hce-fmp-2025.pdf; há também uma errata nº 1 de 14/11/2024 no mesmo CDN). Inscrições 18/11/2024 a 18/01/2025; prova em 04/02/2025, 10h às 12h, no HCE; gabarito no site da UNIFASE no mesmo dia após 17h; recursos em 05/02/2025 (R$ 50 por recurso); gabarito final e classificação em 07/02/2025. 4 alternativas. Mesma pontuação de 2024: Clínica Médica 2,5 pontos por questão (75); Inglês 1,5 ponto por questão (15); 1ª fase 90; classificados com 45 ou mais; 15 primeiros vão à 2ª fase (análise curricular + entrevista, 10 pontos); total 100. Bibliografia: Harrison 20ª ed. (AMGH, 2019) e Goldman-Cecil Medicine 26ª ed. (Elsevier, 2019). Eliminado quem sair da sala com o caderno de questões (item 8.6). 5 vagas; mínimo de 40 h semanais. ATUALIZAÇÃO (busca profunda, frente arquivos, 01/12/2026): o portal da seleção de 2025 (https://fmpfase.edu.br/curso/selecao/Pos092025/) continua no ar, mas a página de resultados está vazia: gabarito de 2025 não achado."
     },
     {
       "ano": 2026,
@@ -72,7 +94,7 @@
         "Inglês": 10
       },
       "duracao": "2h (10h às 12h)",
-      "observacao": "Ingresso 2026. Edital da FMP (Diretor da FMP), https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2026+-+Final.pdf. Prova em 03/02/2026 no HCE; gabarito divulgado no site da UNIFASE no mesmo dia, mas não está mais publicado. 4 alternativas. Clínica Médica 2 pontos por questão (60); Inglês 1 ponto por questão (10); 1ª fase 70, eliminatória com corte de 50; 2ª fase 10; total 80. 15 primeiros vão à 2ª fase. Bibliografia: Harrison 21ª ed. (Artmed, 2024) e Goldman-Cecil 27ª ed. (Elsevier, 2023). 5 vagas; mínimo de 40 h semanais."
+      "observacao": "Ingresso 2026. Edital da FMP (Diretor da FMP), https://irp.cdn-website.com/8a247924/files/uploaded/Edital+de+Dermatologia+2026+-+Final.pdf. Prova em 03/02/2026 no HCE; gabarito divulgado no site da UNIFASE no mesmo dia, mas não está mais publicado. 4 alternativas. Clínica Médica 2 pontos por questão (60); Inglês 1 ponto por questão (10); 1ª fase 70, eliminatória com corte de 50; 2ª fase 10; total 80. 15 primeiros vão à 2ª fase. Bibliografia: Harrison 21ª ed. (Artmed, 2024) e Goldman-Cecil 27ª ed. (Elsevier, 2023). 5 vagas; mínimo de 40 h semanais. ATUALIZAÇÃO (busca profunda, frente arquivos, 01/12/2026): gabarito oficial (2 anuladas) achado em https://fmpfase.edu.br/curso/selecao/Pos112025/resultados.asp (o portal de 2026 chama-se Pos112025); está em classificacao/hce-2026.json."
     },
     {
       "ano": 2027,
@@ -91,6 +113,23 @@
     "Nenhuma prova (caderno de questões) foi encontrada para nenhum ano, nem em fonte oficial nem em repositório. Os editais (2024, 2026, 2027) eliminam o candidato que sair da sala com o caderno de questões, então a prova não fica com os candidatos.",
     "Nenhum gabarito encontrado. O gabarito é publicado só na página do curso no dia da prova e depois retirado; o Internet Archive não guardou nenhum.",
     "Editais de 2021, 2022 e 2023 não localizados (o de 2025 foi achado em 01/12/2026).",
-    "Busca em fontes não oficiais (01/12/2026): nenhuma prova, questão solta ou gabarito da pós-graduação do HCE em sites de questões (Qconcursos, Tec, PCI, Sanar, MedAlvo), repositórios (Scribd, Passei Direto, Studocu, Docsity, Google Drive/Docs), YouTube, Reddit ou cursinhos. As provas 'HCE 2012–2019' do Sanar são da Residência Médica do HCE, não desta pós."
-  ]
+    "Busca em fontes não oficiais (01/12/2026): nenhuma prova, questão solta ou gabarito da pós-graduação do HCE em sites de questões (Qconcursos, Tec, PCI, Sanar, MedAlvo), repositórios (Scribd, Passei Direto, Studocu, Docsity, Google Drive/Docs), YouTube, Reddit ou cursinhos. As provas 'HCE 2012–2019' do Sanar são da Residência Médica do HCE, não desta pós.",
+    "ATUALIZAÇÃO da busca profunda (frente arquivos, 01/12/2026): os itens acima sobre gabarito e editais ficaram desatualizados. Gabaritos oficiais de 2020, 2022, 2023, 2024 e 2026 foram achados nos portais de seleção antigos da FMP (ver gabaritos_oficiais) e os editais de 2020, 2021, 2022 e 2023 também. Continuam faltando: todos os cadernos de questões; os gabaritos de 2021 e 2025. O Internet Archive e o Common Crawl não guardaram nenhum desses PDFs; só o site vivo da FMP os tem."
+  ],
+  "gabaritos_oficiais": {
+    "anos": [
+      2020,
+      2022,
+      2023,
+      2024,
+      2026
+    ],
+    "sem_gabarito": [
+      2021,
+      2025
+    ],
+    "onde": "Portais de seleção antigos da FMP/UNIFASE, ainda no ar em 01/12/2026: https://fmpfase.edu.br/curso/selecao/<portal>/resultados.asp e informativo.asp (é preciso abrir antes default.asp do mesmo portal, que cria a sessão; sem isso a página redireciona). Portais: Pos012020 (2020, com Alergia), Pos032021 (2021), Pos052022 (2022; Pos062022 é o de Alergia, mesma prova), Pos072023 (2023), Pos082024 (2024), Pos092025 (2025, sem arquivos), Pos112025 (2026). Arquivos em https://fmpfase.edu.br/pdf/selecao/<portal>/RESULT_*.pdf.",
+    "arquivos": "provas/hce/<ano>/original/gabarito-*_fmpfase-oficial.pdf e provas/hce/<ano>/gabarito.md",
+    "dica_2027": "A seleção de 2027 usa outro sistema (https://sei.unifase-rj.edu.br/processoSeletivo). Vale salvar o gabarito no dia da prova (02/02/2027) e conferir também se aparece um portal novo em fmpfase.edu.br/curso/selecao/."
+  }
 }
