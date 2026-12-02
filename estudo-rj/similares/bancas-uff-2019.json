@@ -1,0 +1,67 @@
+{
+ "frente": "bancas",
+ "instituicao": "Universidade Federal Fluminense — Hospital Universitário Antonio Pedro (HUAP), Processo Seletivo para Residência Médica (COREME)",
+ "uf": "RJ",
+ "banca": "COSEAC/UFF com a COREME do HUAP (a COSEAC fez a seleção de 2002 a 2021; desde 2022 a seleção do HUAP é feita pela EBSERH/ENARE)",
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto (Prova A: inclui o programa de Dermatologia)",
+ "gabarito_tipo": "definitivo",
+ "selo": "oficial",
+ "onde_achou": "Portal antigo da COSEAC (www.coseacuff.net.br, espelho do antigo www.coseac.uff.br, ligado como 'Portal Antigo' em portal.coseac.uff.br); a página de provas também está no Wayback Machine. O host www.coseac.uff.br recusou a conexão em 02/12/2026.",
+ "conferencia_gabarito": "Gabarito alterado após recursos: 15 (C→D), 26 (C→D), 50 (A→C); anuladas 21 e 25. Nenhuma alteração em questão de Dermatologia. Gabarito baixado do Wayback (captura de 10/01/2019) e conferido com o espelho.",
+ "id": "bancas-uff-2019",
+ "ano": 2019,
+ "total_questoes": 100,
+ "fonte_prova": "http://www.coseac.uff.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf (baixado do espelho https://www.coseacuff.net.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf)",
+ "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
+ "gabarito_definitivo_url": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uff-2019/caderno-provaA-2019.pdf",
+  "estudo-rj/provas-similares/bancas-uff-2019/gabarito-provaA-apos-recurso-2019.pdf",
+  "estudo-rj/provas-similares/bancas-uff-2019/analise-recursos-2019.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 18,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Arboviroses: exantema e hiperemia conjuntival no Zika",
+   "cobranca": "diagnostico-diferencial",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "E",
+   "anulada": false,
+   "obs": "Limítrofe (Infectologia na CM). A alternativa correta descreve o exantema do Zika."
+  },
+  {
+   "n": 59,
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "subassunto": "Vasculite por IgA (Henoch-Schönlein): púrpura palpável em nádegas e MMII",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "E",
+   "anulada": false,
+   "obs": "Seção de Pediatria; a alternativa correta é o achado cutâneo."
+  },
+  {
+   "n": 94,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Cancroide: úlcera genital dolorosa com bubão fistulizado (H. ducreyi)",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "C",
+   "anulada": false,
+   "obs": "Seção de GO; diagnóstico diferencial clássico de úlcera genital."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 20,
+  "Cirurgia Geral": 20,
+  "Pediatria": 20,
+  "Medicina Preventiva e Social": 20,
+  "Ginecologia e Obstetrícia": 20
+ },
+ "estilo": "100 questões, 20 por área, A–E, sem imagem. Clínica Médica muito ancorada em diretrizes brasileiras citadas no enunciado (SBC hipertensão e dislipidemia, GOLD) e em casos encadeados ('leia o caso e responda às questões 9 e 10'), com perguntas de conduta/tratamento. Dermatologia aparece só como achado clínico dentro de Pediatria, GO e Infectologia, em nível fácil a médio.",
+ "obs": "Ingresso 2019 (prova aplicada no fim de 2018; data exata não verificada). Não entram: Q8 (LES com nefrite: pulsoterapia; o rash malar é só dado do caso), Q50 (sarampo: conduta de vigilância), Q56 (sífilis congênita: VDRL do RN), Q73 (arboviroses: NS1), Q96 (NIV vulvar/HPV). Fora do intervalo 2021–2026 pedido, mas é a mesma banca: incluída para medir repetição. Contagem de outras_disciplinas = questões por seção do caderno (as de Dermatologia listadas estão dentro dessas seções)."
+}

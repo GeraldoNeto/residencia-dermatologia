@@ -1,0 +1,101 @@
+{
+  "id": "acesso-enare-2022",
+  "frente": "acesso",
+  "instituicao": "Exame Nacional de Residência (ENARE) 2022/2023, Rede EBSERH, acesso direto (todas as áreas)",
+  "uf": "BR",
+  "banca": "Instituto AOCP para a EBSERH",
+  "ano": 2022,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf",
+  "fonte_gabarito": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/enare2022-medicos-gabaritos.pdf",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "gov.br/hubrasil, ENARE, Edições anteriores > 2022/2023 > Provas > Área Médica",
+  "conferencia_gabarito": "Gabarito preliminar (prova 1) do arquivo de gabaritos médicos; definitivo não localizado nas páginas da edição. Ano = aplicação (edital 3/2022, ingresso 2023).",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-enare-2022/prova-t361-tipo1.pdf",
+    "estudo-rj/provas-similares/acesso-enare-2022/gabaritos.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 9,
+      "assunto": "Melanoma",
+      "subassunto": "Lesão pigmentada assimétrica de 7 mm: biópsia excisional",
+      "cobranca": "procedimento-cirurgia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 24
+    },
+    {
+      "n": 12,
+      "assunto": "Terapêutica dermatológica e Cirurgia",
+      "subassunto": "Enxerto × retalho: definição e pedículo vascular",
+      "cobranca": "procedimento-cirurgia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "fronteira Cirurgia Plástica"
+    },
+    {
+      "n": 43,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose na família: tratar todos os contactantes, mesmo assintomáticos",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 41
+    },
+    {
+      "n": 47,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Doença de Kawasaki: febre como critério obrigatório",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "fronteira Pediatria"
+    },
+    {
+      "n": 52,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Vasculite por IgA (Henoch-Schönlein): gatilhos e manifestações",
+      "cobranca": "fisiopatologia-imunologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 44,
+      "obs": "fronteira Pediatria/Reumatologia"
+    },
+    {
+      "n": 90,
+      "assunto": "Câncer de pele não melanoma",
+      "subassunto": "Carcinoma basocelular: aspecto da forma nódulo-ulcerativa",
+      "cobranca": "semiologia-epônimo",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 23,
+      "obs": "bloco de Preventiva"
+    }
+  ],
+  "outras_disciplinas": {
+    "Cirurgia": 18,
+    "Clínica Médica": 20,
+    "Pediatria": 17,
+    "Ginecologia e Obstetrícia": 20,
+    "Medicina Preventiva e Social": 19
+  },
+  "estilo": "Instituto AOCP, 5 alternativas, enunciados curtos e muitas perguntas diretas de conceito. Dermatologia básica do generalista: biópsia de lesão pigmentada, escabiose familiar, vasculites pediátricas e aspecto clínico do CBC; nada de imagem.",
+  "obs": "Blocos impressos no caderno (Cirurgia 1–20, Clínica 21–40, Pediatria 41–60, GO 61–80, Preventiva 81–100). Não incluídas: Q38 (mortalidade por neoplasias), Q46 (IST com transmissão não sexual; resposta é hepatite B), Q87 (dengue, sinais de alarme)."
+}

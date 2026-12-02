@@ -1,0 +1,61 @@
+{
+  "id": "acesso-sesgo-2025",
+  "frente": "acesso",
+  "instituicao": "Secretaria de Estado da Saúde de Goiás (COREME SES-GO), Residência Médica 2025",
+  "uf": "GO",
+  "banca": "Instituto Verbena / UFG",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf",
+  "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
+  "selo": "oficial",
+  "onde_achou": "sistema do Instituto Verbena/UFG; link já guardado em dados/fase3",
+  "conferencia_gabarito": "Gabarito final (11/12/2024): anuladas Q5 e Q14; Q83 com gabarito alterado. Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-sesgo-2025/prova.pdf",
+    "estudo-rj/provas-similares/acesso-sesgo-2025/gabarito-final.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 59,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Placa verrucosa em lavrador com células muriformes: cromoblastomicose",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 10
+    },
+    {
+      "n": 60,
+      "assunto": "Melanoma",
+      "subassunto": "Lesão pigmentada suspeita: biópsia excisional com margem estreita",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 24
+    },
+    {
+      "n": 61,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Dermatite atópica infantil em dobras com xerose e atopia",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (prova sem divisão por área; Clínica, Cirurgia, Pediatria, GO e Saúde Coletiva intercaladas)": 97
+  },
+  "estilo": "Enunciados curtos ('Leia o caso a seguir'), 4 alternativas, cobrança direta de reconhecimento clássico. Dermatologia pede o diagnóstico pela descrição típica (células muriformes, dobras flexurais) e a conduta-padrão de biópsia do melanoma.",
+  "obs": "Texto em duas colunas; numeração conferida por extração em coluna. Não incluídas: Q46 (definição de caso suspeito de zika/arboviroses com exantema, vigilância), Q12 e Q14 (cicatrização e anestesia local, Cirurgia), Q53 (carteira de serviços da APS)."
+}

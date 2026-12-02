@@ -1,0 +1,45 @@
+{
+ "id": "bancas-uerj-2023",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2023,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 100,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/166853482876865534d0b8391f5e5029ba80cbee78e7ee39a/1182905891.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/166853596567128904d0b8391f5e5029ba80cbee78e7ee39a/1064779755.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/167102534442406924d0b8391f5e5029ba80cbee78e7ee39a/977271862.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2023)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso anulou Q43, Q72, Q73 e Q84; nenhuma de Dermatologia.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2023/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2023/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2023/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 63,
+   "assunto": "Micoses superficiais e profundas",
+   "subassunto": "Dermatite da área das fraldas por Candida: lesões satélites",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "B",
+   "anulada": false,
+   "obs": "Bloco de Pediatria."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 20,
+  "Cirurgia": 20,
+  "Ginecologia e Obstetrícia": 20,
+  "Pediatria": 19,
+  "Medicina de Família e Comunidade": 20
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2023; caderno publicado em 15/11/2022. A partir daqui, 100 questões (20 por área). Fora da conta: Q9 (endocardite com lesão de Janeway e manchas de Roth: o achado de pele não é necessário), Q85 (lista de condições sensíveis à APS cita erisipela e urticária). outras_disciplinas já descontam as questões de Dermatologia da área de origem."
+}

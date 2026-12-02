@@ -1,0 +1,32 @@
+{
+  "id": "acesso-suspe-2026",
+  "frente": "acesso",
+  "instituicao": "Residência Médica SUS-PE 2026, Grupo 01 (áreas básicas com acesso direto)",
+  "uf": "PE",
+  "banca": "IAUPE/UPENET (Universidade de Pernambuco) para a SES-PE",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf",
+  "fonte_gabarito": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/GABARITOS%20DEFITIVOS/GABARITO%20DEFINITIVO%20ACESSO%20DIRETO%202026.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/GABARITOS%20DEFITIVOS/GABARITO%20DEFINITIVO%20ACESSO%20DIRETO%202026.pdf",
+  "selo": "oficial",
+  "onde_achou": "site upenet.com.br (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito definitivo de 01/02/2026; sem questão de Dermatologia na prova.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-suspe-2026/prova-gr01.pdf",
+    "estudo-rj/provas-similares/acesso-suspe-2026/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [],
+  "outras_disciplinas": {
+    "Clínica Médica": 20,
+    "Cirurgia": 20,
+    "Ginecologia e Obstetrícia": 20,
+    "Pediatria": 20,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "Casos clínicos longos com imagem (TC, RX, colangiorressonância) e 5 alternativas, voltados a conduta hospitalar. Nenhuma questão exige conhecimento dermatológico em 2026.",
+  "obs": "Blocos impressos no caderno (Clínica 1–20, Cirurgia 21–40, GO 41–60, Pediatria 61–80, Preventiva 81–100). Checadas e não incluídas: Q62 (histiocitose de Langerhans sem lesão de pele descrita, paracoccidioidomicose só como alternativa), Q78 (dermatite atópica como antecedente em esofagite eosinofílica)."
+}

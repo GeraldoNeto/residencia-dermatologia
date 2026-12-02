@@ -1,0 +1,53 @@
+{
+  "frente": "acesso",
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "arquivos_locais": [],
+  "id": "acesso-sirio-2026",
+  "instituicao": "Hospital Sírio-Libanês, Residência Médica 2026, acesso direto",
+  "uf": "SP",
+  "banca": "VUNESP",
+  "ano": 2026,
+  "total_questoes": 100,
+  "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzQ4NzY3Mw%3d%3d",
+  "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzQ4NzY2NQ%3d%3d",
+  "onde_achou": "link oficial já guardado em dados/fase3; lido no navegador embutido",
+  "conferencia_gabarito": "Gabarito divulgado antes dos recursos (prova de 22/11/2025); análise de recursos não conferida.",
+  "questoes_derm": [
+    {
+      "n": 55,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Escarlatina: exantema micropapular com língua em framboesa, conduta",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 6,
+      "obs": "exantema infeccioso pediátrico"
+    },
+    {
+      "n": 72,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis na gestante alérgica à penicilina: teste treponêmico e dessensibilização",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 7
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 20,
+    "Cirurgia": 20,
+    "Pediatria": 19,
+    "Ginecologia e Obstetrícia": 19,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "VUNESP no formato SUS-SP: 5 alternativas, blocos de 20 por área impressos. Dermatologia mínima, só exantema infeccioso e sífilis na gestação, cobradas por protocolo do Ministério da Saúde.",
+  "obs": "PDF não salvo localmente: documento.vunesp.com.br responde 'Access Denied' a curl/WebFetch; caderno e gabarito lidos no navegador embutido (texto extraído com pdf.js). Não incluídas: Q15 (LES com rash malar; pergunta sobre a doença sistêmica), Q48 (vacina de sarampo), Q96 (zóster na avó: vacina do lactente)."
+}

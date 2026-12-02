@@ -1,0 +1,56 @@
+{
+  "id": "acesso-psumg-2026",
+  "frente": "acesso",
+  "instituicao": "Processo Seletivo Unificado para Residência Médica de Minas Gerais (PSU-MG) 2026, prova geral (R1/acesso direto)",
+  "uf": "MG",
+  "banca": "AREMG (Associação de Apoio à Residência Médica de MG), banca própria",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 75,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/07/14140058/PSU-MG-2026-Objetiva.pdf",
+  "fonte_gabarito": "https://www.galaxcms.com.br/up_crud_comum/601/GabaritoPreliminarPROVAGERALTIPO1-PSUMG2026-20251130173104.pdf",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Caderno: cópia redigitada publicada pela Medway (medway.com.br/conteudos/prova-de-residencia-medica-e-gabarito-do-psu-mg-2026/); a AREMG não publica o caderno no site. Gabarito: oficial da AREMG (galaxcms), prova geral tipo 1, preliminar.",
+  "conferencia_gabarito": "Gabarito preliminar oficial tipo 1 (prova de 30/11/2025). A ordem do caderno da Medway confere com o tipo 1 nas questões checadas (Q1, Q37, Q48). As alterações pós-recurso saíram em documento à parte que não foi localizado; as duas questões de Dermatologia podem ter mudado.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-psumg-2026/prova-medway.pdf",
+    "estudo-rj/provas-similares/acesso-psumg-2026/gabarito-preliminar-tipo1.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 37,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Impetigo complicado por pneumonia na criança: S. aureus e oxacilina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 6
+    },
+    {
+      "n": 72,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis na gestante com elevação de títulos após tratamento: conduta",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 7,
+      "obs": "bloco de Preventiva; fronteira Obstetrícia"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 15,
+    "Cirurgia": 15,
+    "Pediatria": 14,
+    "Ginecologia e Obstetrícia": 15,
+    "Medicina Preventiva e Social": 14
+  },
+  "estilo": "75 questões de 4 alternativas, casos curtos e objetivos com comando em caixa alta (MAIS ADEQUADO, CORRETO). Dermatologia quase ausente: entra só por infecção cutânea pediátrica (impetigo) e sífilis na gestante, sem foto nem epônimo.",
+  "obs": "Ano = aplicação (30/11/2025), ingresso 2026. Blocos pela ordem do caderno (Clínica 1–15, Cirurgia 16–30, Pediatria 31–45, GO 46–60, Preventiva 61–75). Não incluídas: Q18 (anestésico local sem epinefrina em exérese de cisto), Q68 (febre maculosa, vigilância e tratamento), Q75 (Oropouche)."
+}

@@ -1,0 +1,125 @@
+{
+  "id": "acesso-psupa-2025",
+  "frente": "acesso",
+  "instituicao": "Processo Seletivo Unificado para Residência Médica do Pará (PSU-PA) 2025, Grupo A: acesso direto",
+  "uf": "PA",
+  "banca": "UEPA (Diretoria de Acesso e Avaliação / PROGRAD), banca própria",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2025.pdf",
+  "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
+  "selo": "oficial",
+  "onde_achou": "site prosel.uepa.br (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito oficial definitivo. Anuladas: Q58 e Q86; a Q86 é de Dermatologia (escabiose infantil).",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-psupa-2025/prova-grupoA.pdf",
+    "estudo-rj/provas-similares/acesso-psupa-2025/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 6,
+      "assunto": "Hanseníase",
+      "subassunto": "Placa anular infiltrada sem descamação: hanseníase e teste de sensibilidade",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 12,
+      "obs": "alternativas usam epônimos (Brocq/Auspitz, Zileri, Gilbert)"
+    },
+    {
+      "n": 7,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Prurido generalizado noturno em criança: buscar contactantes com quadro igual",
+      "cobranca": "epidemiologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 41,
+      "obs": "escabiose implícita; bloco de Medicina Preventiva"
+    },
+    {
+      "n": 18,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis primária: dose da penicilina benzatina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 19,
+      "assunto": "Hanseníase",
+      "subassunto": "Hanseníase: baciloscopia, histologia, lesões foveolares e ordem dos testes sensitivos",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 12
+    },
+    {
+      "n": 20,
+      "assunto": "Hanseníase",
+      "subassunto": "Reações hansênicas: fatores precipitantes, tipos e tratamento",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 13
+    },
+    {
+      "n": 29,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis tardia com líquor normal: esquema de penicilina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 83,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Púrpura palpável em membros inferiores e artralgia na criança: vasculite por IgA",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 44,
+      "obs": "fronteira Pediatria/Reumatologia"
+    },
+    {
+      "n": 86,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose em criança de 2 anos: tratamento",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": null,
+      "anulada": true,
+      "igual_uff": 41,
+      "obs": "anulada no gabarito definitivo"
+    }
+  ],
+  "outras_disciplinas": {
+    "Medicina Preventiva e Social": 15,
+    "Clínica Médica": 19,
+    "Cirurgia": 20,
+    "Ginecologia e Obstetrícia": 20,
+    "Pediatria": 18
+  },
+  "estilo": "Banca própria da UEPA com 5 alternativas, muitas perguntas diretas ('no que se refere a..., assinale a correta') e casos curtos. Dermatologia concentrada em hanseníase (3 questões, com detalhe de baciloscopia, globias, lesões foveolares e reações) e sífilis, ambas dentro do bloco de Preventiva; alternativas recheadas de epônimos dermatológicos (Auspitz, Zileri, Brocq).",
+  "obs": "Blocos pela ordem do caderno (Preventiva 1–20, Clínica 21–40, Cirurgia 41–60, GO 61–80, Pediatria 81–100). Não incluídas: Q53 (lesão por pressão em UTI), Q74 (lesão eczematosa da mama como sinal de alerta de câncer de mama), Q80 (acne em SOP), Q92 (aleitamento e alergia/eczema), Q99 (PTI)."
+}

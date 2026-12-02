@@ -1,0 +1,90 @@
+{
+  "id": "acesso-fmusp-2026",
+  "frente": "acesso",
+  "instituicao": "Faculdade de Medicina da USP (HCFMUSP), Residência Médica 2026",
+  "uf": "SP",
+  "banca": "FUVEST para a COREME/FMUSP",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 120,
+  "fonte_prova": "https://www.fuvest.br/wp-content/uploads/rm2026-prova-AD1-areasbasicas-acessodireto.pdf",
+  "fonte_gabarito": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-AD-areasbasicas-acessodireto-retificado.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "site da FUVEST (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito retificado em 15/12/2025 (com anuladas e questões de dupla resposta, o que sugere revisão após recursos, mas o documento não diz 'definitivo'). Caderno AD1; AD2 e AD3 são as mesmas questões em outra ordem. Nenhuma questão de Dermatologia anulada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-fmusp-2026/prova-AD1.pdf",
+    "estudo-rj/provas-similares/acesso-fmusp-2026/gabarito-retificado.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 5,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Prurido generalizado sem lesão primária no idoso: suspender opioide",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "prurido crônico induzido por droga (tramadol)"
+    },
+    {
+      "n": 15,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Angioedema e urticária recorrentes com AINE e alimento: classificação",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "dificil",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "fronteira com Alergia/Imunologia"
+    },
+    {
+      "n": 25,
+      "assunto": "Câncer de pele não melanoma",
+      "subassunto": "Lesão anal vegetante em HSH: CEC × condiloma, por foto",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "carcinoma espinocelular de margem anal; fronteira com Coloproctologia e IST (HPV)"
+    },
+    {
+      "n": 31,
+      "assunto": "Melanoma",
+      "subassunto": "Melanoma Breslow 4,5 mm ulcerado: próximo passo após biópsia excisional",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "dificil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 24,
+      "obs": "gabarito oficial é estadiamento por tomografia, não ampliação de margem"
+    },
+    {
+      "n": 89,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Esporotricose: motivo da inclusão na notificação compulsória",
+      "cobranca": "epidemiologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 15,
+      "obs": "questão de Medicina Preventiva sobre doença dermatológica"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 22,
+    "Cirurgia": 22,
+    "Pediatria": 24,
+    "Medicina Preventiva e Social": 23,
+    "Ginecologia e Obstetrícia": 24
+  },
+  "estilo": "Casos clínicos detalhados de hospital terciário, 4 alternativas, algumas com foto. Dermatologia entra pela Clínica (prurido, urticária/angioedema), pela Cirurgia (melanoma, lesão anal com foto) e pela Preventiva (esporotricose). Exige conduta atualizada e detalhe (estadiamento do melanoma espesso).",
+  "obs": "Contagem por área estimada pela ordem dos blocos do caderno (Clínica 1–24, Cirurgia 25–48, Pediatria 49–72, Preventiva 73–96, GO 97–120), sem divisão impressa. Não incluídas: Q21 (lúpus com hipercalemia; questão de nefrologia), Q38 (ferimento descolante, Cirurgia), Q84 (sífilis congênita como falha de atributo da APS)."
+}

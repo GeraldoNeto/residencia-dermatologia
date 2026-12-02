@@ -1,0 +1,66 @@
+{
+  "id": "acesso-ufcspa-2025",
+  "frente": "acesso",
+  "instituicao": "UFCSPA / Irmandade Santa Casa de Misericórdia de Porto Alegre (ISCMPA) / Instituto de Cardiologia, Residência Médica 2025",
+  "uf": "RS",
+  "banca": "FUNDMED (Fundação Médica do RS)",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-E-ESPECIALIZACAO-MEDICA-2025-ACESSO-DIRETOICSANTA-CASA-1o-EDITAL.pdf",
+  "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+  "selo": "oficial",
+  "onde_achou": "fundmed.org.br/residencias (lista de provas); link já guardado em dados/fase3",
+  "conferencia_gabarito": "Anexo I – Gabarito definitivo (PDF em imagem, lido por renderização): nulas Q21, Q72, Q73. Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-ufcspa-2025/prova.pdf",
+    "estudo-rj/provas-similares/acesso-ufcspa-2025/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 19,
+      "assunto": "Psoríase e Erupções eritematoescamosas",
+      "subassunto": "Psoríase em placas com sinal do orvalho: droga desencadeante (lítio)",
+      "cobranca": "farmacologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 4
+    },
+    {
+      "n": 22,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Púrpura palpável em glúteos, dor abdominal e hematúria: Henoch-Schönlein",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 44,
+      "obs": "fronteira com Pediatria"
+    },
+    {
+      "n": 37,
+      "assunto": "Genodermatoses e Dermatologia pediátrica",
+      "subassunto": "Eritema tóxico neonatal: frequência, aspecto e benignidade",
+      "cobranca": "semiologia-epônimo",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 19,
+    "Pediatria": 18,
+    "Medicina Preventiva e Social": 20,
+    "Ginecologia e Obstetrícia": 20,
+    "Cirurgia": 20
+  },
+  "estilo": "Prova com áreas tituladas (Clínica 1–20, Pediatria 21–40, Preventiva 41–60, GO 61–80, Cirurgia 81–100), 4 alternativas, várias questões de afirmativas I–IV. Dermatologia curta e direta: descrição clássica (sinal do orvalho sangrante, púrpura palpável, eritema tóxico) e um detalhe de associação.",
+  "obs": "Não incluída: Q24 (mononucleose com exantema após amoxicilina; diagnóstico pela faringite e linfonodos). O caderno do processo seguinte (gabarito em 2026/11) não foi publicado na lista de provas da FUNDMED."
+}

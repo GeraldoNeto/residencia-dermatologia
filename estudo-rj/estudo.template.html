@@ -182,7 +182,7 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
   <div class="provas" id="provas" aria-label="Datas das provas"></div>
 </div></header>
 <nav class="tabs" aria-label="Seções"><div class="wrap">
-  <a href="#hoje">Hoje</a><a href="#cronograma">Cronograma</a><a href="#prioridades">Prioridades</a><a href="#desempenho">Desempenho</a><a href="#provas-antigas">Provas antigas</a>
+  <a href="#hoje">Hoje</a><a href="#cronograma">Cronograma</a><a href="#prioridades">Prioridades</a><a href="#desempenho">Desempenho</a><a href="#provas-antigas">Provas antigas</a><a href="#treino" id="nav-treino" hidden>Treino extra</a>
 </div></nav>
 
 <main class="wrap">
@@ -256,6 +256,19 @@ footer{border-top:1px solid var(--line);padding-block:18px 28px;color:var(--mute
     <div id="incid"></div>
     <div class="card" id="temas" hidden></div>
     <div class="card" id="metodo"></div>
+  </section>
+
+  <section class="vista" id="v-treino" hidden>
+    <div class="card"><h2>Provas parecidas para treinar Dermatologia</h2><p class="sub" id="tr-intro" style="margin:4px 0 0;max-width:72ch"></p></div>
+    <div class="card"><h2>Ranking</h2><p class="sub" style="margin:2px 0 10px;max-width:72ch" id="tr-como"></p><div class="tab-wrap"><table class="rk" id="tr-rank"></table></div></div>
+    <div class="grade">
+      <div class="card"><h2>O que mais cai, por categoria</h2><p class="sub" style="margin:2px 0 10px" id="tr-cat-sub"></p><div class="barras" id="tr-cat"></div></div>
+      <div style="display:grid;gap:16px">
+        <div class="card"><h2>Toda banca cobra</h2><div id="tr-transv"></div></div>
+        <div class="card"><h2>Pode passar despercebido</h2><div id="tr-desp"></div></div>
+      </div>
+    </div>
+    <div class="card"><h2>Subtemas que se repetem</h2><div id="tr-subs"></div></div>
   </section>
 </main>
 <footer><div class="wrap">Dados das provas: editais e provas oficiais de cada instituição; cálculo em <span id="gerado"></span>. Confirme datas e horários no edital. Feito por Geraldo Brito Neto · <a href="https://github.com/GeraldoNeto" target="_blank" rel="noopener">github.com/GeraldoNeto</a> · <a href="https://residencia-dermatologia.vercel.app/" target="_blank" rel="noopener">painel de residência</a></div></footer>
@@ -526,6 +539,29 @@ function rAntigas() {
   $('#gerado').textContent = fD(D.gerado_em) + '/' + D.gerado_em.slice(0, 4);
 }
 
+function rTreino() {
+  const S = D.similares;
+  if (!S || !S.provas || !S.provas.length) return;
+  $('#nav-treino').hidden = false;
+  $('#tr-intro').textContent = `As cinco provas do RJ não publicam caderno. Estas são provas públicas de outras instituições, com caderno e gabarito, em que achamos questões de Dermatologia: ${S.total_provas} provas e ${S.total_questoes} questões de Dermatologia classificadas por assunto. Use para treinar e para ver o que todas as bancas cobram.`;
+  $('#tr-como').textContent = 'Ordem pela soma de: tipo de prova (pós em Dermatologia vale mais que título de especialista, que vale mais que acesso direto), semelhança dos assuntos com a prova da UFF 2026, quantos assuntos batem com os editais do RJ, número de questões de Dermatologia, ano e se tem gabarito definitivo. Tudo medido nas questões classificadas.';
+  const g = v => v === 'alta' ? 'p-ok' : v === 'média' ? 'p-media' : 'p-baixa';
+  $('#tr-rank').innerHTML = `<thead><tr><th class="n">#</th><th>Prova</th><th class="n">Dermatologia</th><th>Principais assuntos</th><th>Semelhança</th><th>Arquivos</th></tr></thead><tbody>${S.provas.map((p, i) => `<tr>
+    <td class="n" data-r="Posição">${i + 1}</td>
+    <td><b>${esc(p.instituicao)} ${p.ano}</b>${p.uf ? ` <span class="sub">${esc(p.uf)}</span>` : ''}<div class="det">${esc(p.tipo_rot)}${p.banca ? ' · banca: ' + esc(p.banca) : ''}</div></td>
+    <td class="n" data-r="Dermatologia">${p.n}${p.total ? `<div class="det">de ${p.total}</div>` : ''}</td>
+    <td data-r="Principais assuntos" style="font-size:13px">${esc(p.temas.slice(0, 4).join('; ')) || '—'}</td>
+    <td data-r="Semelhança"><span class="pill ${g(p.grau)}">${esc(p.grau)}</span>${p.semelUff != null ? `<div class="det">${String(p.semelUff).replace('.', ',')} com a UFF${p.iguais ? ` · ${p.iguais} iguais` : ''}</div>` : ''}</td>
+    <td data-r="Arquivos" style="font-size:13px">${p.fonte_prova ? `<a href="${esc(p.fonte_prova)}" target="_blank" rel="noopener">prova</a>` : '—'}${p.fonte_gabarito ? ` · <a href="${esc(p.fonte_gabarito)}" target="_blank" rel="noopener">gabarito ${esc(p.gabarito_tipo)}</a>` : ''}${p.gabarito_preliminar ? ` · <a href="${esc(p.gabarito_preliminar)}" target="_blank" rel="noopener">preliminar</a>` : ''}${p.selo === 'secundaria' ? '<div class="det">cópia não oficial</div>' : ''}</td></tr>`).join('')}</tbody>`;
+  const mx = Math.max(...S.categorias.map(c => c.n), 1);
+  $('#tr-cat-sub').textContent = `${S.total_questoes} questões de Dermatologia de todas as provas parecidas. Percentual do total.`;
+  $('#tr-cat').innerHTML = S.categorias.map(c => `<div class="barra" title="${esc(c.categoria)}: ${c.n} questões"><span class="r">${esc(c.categoria)}</span><span class="trilho"><span class="ench" style="width:${(c.n / mx * 100).toFixed(1)}%"></span></span><span class="v">${pct(c.pct)}</span></div>`).join('');
+  const lista = (l, f, vazio) => l && l.length ? `<ul style="margin:0;padding-left:18px;font-size:14.5px">${l.map(f).join('')}</ul>` : `<p class="vazio">${vazio}</p>`;
+  $('#tr-transv').innerHTML = `<p class="sub" style="margin:0 0 8px">Caem em provas de tipos diferentes e em 3 ou mais provas.</p>` + lista(S.transversais, t => `<li><b>${esc(t.assunto)}</b> <span class="sub">${t.provas} provas, ${t.n} questões</span></li>`, 'Ainda não há assunto em provas de tipos diferentes.');
+  $('#tr-desp').innerHTML = `<p class="sub" style="margin:0 0 8px">Caem nas provas parecidas, mas não caíram na UFF 2026.</p>` + lista(S.despercebidos, t => `<li><b>${esc(t.assunto)}</b> <span class="sub">${t.provas} provas, ${t.n} questões</span></li>`, 'Nenhum.');
+  $('#tr-subs').innerHTML = lista(S.subtemas_repetidos, t => `<li>${esc(t.tema.replace(' | ', ': '))} <span class="sub">${t.n} questões em ${t.provas} provas</span></li>`, 'Nenhum subtema apareceu em 3 ou mais provas.');
+}
+
 /* ---------- interações ---------- */
 document.addEventListener('change', e => {
   const t = e.target;
@@ -563,7 +599,7 @@ $('#f-s').addEventListener('submit', e => {
 });
 
 /* ---------- navegação ---------- */
-const VISTAS = ['hoje', 'cronograma', 'prioridades', 'desempenho', 'provas-antigas'];
+const VISTAS = ['hoje', 'cronograma', 'prioridades', 'desempenho', 'provas-antigas', 'treino'];
 function mostra() {
   const v = VISTAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'hoje';
   VISTAS.forEach(x => $('#v-' + x).hidden = x !== v);
@@ -571,7 +607,7 @@ function mostra() {
 }
 window.addEventListener('hashchange', () => { mostra(); scrollTo(0, 0); });
 function tudo() {
-  calcula(); rProvas(); rHoje(); rCronograma(); rPrioridades(); rDesempenho(); rAntigas();
+  calcula(); rProvas(); rHoje(); rCronograma(); rPrioridades(); rDesempenho(); rAntigas(); rTreino();
   $('#fq-a').innerHTML = ['Clínica Médica', 'Dermatologia', 'Inglês'].map(d => `<optgroup label="${d}">${Object.values(ASS).filter(a => a.disciplina === d).map(a => `<option value="${a.id}">${esc(a.assunto)}</option>`).join('')}</optgroup>`).join('');
 }
 tudo(); mostra();

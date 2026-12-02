@@ -1,0 +1,58 @@
+{
+ "frente": "bancas",
+ "instituicao": "Universidade Federal Fluminense — Hospital Universitário Antonio Pedro (HUAP), Processo Seletivo para Residência Médica (COREME)",
+ "uf": "RJ",
+ "banca": "COSEAC/UFF com a COREME do HUAP (a COSEAC fez a seleção de 2002 a 2021; desde 2022 a seleção do HUAP é feita pela EBSERH/ENARE)",
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto (Prova A: inclui o programa de Dermatologia)",
+ "gabarito_tipo": "definitivo",
+ "selo": "oficial",
+ "onde_achou": "Portal antigo da COSEAC (www.coseacuff.net.br, espelho do antigo www.coseac.uff.br, ligado como 'Portal Antigo' em portal.coseac.uff.br); a página de provas também está no Wayback Machine. O host www.coseac.uff.br recusou a conexão em 02/12/2026.",
+ "conferencia_gabarito": "Gabarito após recursos; anuladas 16, 18 e 52 (nenhuma de Dermatologia). Preliminar não localizado.",
+ "id": "bancas-uff-2020",
+ "ano": 2020,
+ "total_questoes": 90,
+ "fonte_prova": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_prova.pdf",
+ "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
+ "gabarito_definitivo_url": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uff-2020/caderno-provaA-2020.pdf",
+  "estudo-rj/provas-similares/bancas-uff-2020/gabarito-provaA-apos-recursos-2020.pdf",
+  "estudo-rj/provas-similares/bancas-uff-2020/julgamento-recursos-2020.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 51,
+   "assunto": "Hanseníase",
+   "subassunto": "Hanseníase: exame dos nervos, apresentação PB×MB e baciloscopia",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "igual_uff": 12,
+   "obs": "Seção de Medicina Preventiva e Social, mas o conteúdo é clínico-dermatológico (Guia prático do MS). Alternativas longas com detalhe de classificação PB/MB."
+  },
+  {
+   "n": 55,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Sífilis: teste treponêmico positivo e VDRL negativo (cicatriz sorológica)",
+   "cobranca": "exame-complementar",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "B",
+   "anulada": false,
+   "igual_uff": 7,
+   "obs": "Limítrofe (seção de GO). Interpretação sorológica, mesmo ponto da UFF pós 2026 Q7."
+  }
+ ],
+ "outras_disciplinas": {
+  "Cirurgia Geral": 18,
+  "Clínica Médica": 18,
+  "Medicina Preventiva e Social": 18,
+  "Ginecologia e Obstetrícia": 18,
+  "Pediatria": 18
+ },
+ "estilo": "90 questões, 18 por área, A–E, sem imagem. Clínica Médica com predomínio de caso clínico curto (13 de 18 começam com idade/sexo) pedindo diagnóstico ou conduta; poucas negativas. Alternativas em geral curtas em CM e muito longas em Preventiva. A única questão dermatológica pura (hanseníase) vem em Preventiva, no formato 'qual afirmação é evidência para a prática', copiando trechos de manual do MS.",
+ "obs": "Ingresso 2020 (prova aplicada no fim de 2019; data exata não verificada). Existe também um caderno de termo aditivo (50 questões) para Neurocirurgia, GO e Psiquiatria, não classificado. Não entram: Q66 (candidíase vulvovaginal complicada, ginecologia), Q79 (queimaduras em criança), Q83 (equimoses na LLA), Q73 (SHU). Fora do intervalo 2021–2026 pedido, mas é a mesma banca: incluída para medir repetição. Contagem de outras_disciplinas = questões por seção do caderno (as de Dermatologia listadas estão dentro dessas seções)."
+}

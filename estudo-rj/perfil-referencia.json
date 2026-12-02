@@ -1,0 +1,718 @@
+{
+ "_nota": "Perfil das provas de referência (as cinco especializações em Dermatologia do RJ com prova marcada para jan/fev 2027, mais a UFF 2026, única prova com caderno). Gerado em 02/12/2026 a partir de estudo-rj/dados-estudo.json, edital-assuntos.json e classificacao/uff-2026.json.",
+ "provas": [
+  {
+   "inst": "uerj",
+   "nome": "UERJ",
+   "data": "2027-01-06",
+   "composicao": "35 de Clínica Médica e 15 de Dermatologia",
+   "banca": "CEPUERJ (Centro de Produção da UERJ) + comissão do Serviço de Dermatologia do HUPE"
+  },
+  {
+   "inst": "hcap",
+   "nome": "HCAP / Instituto Carlos Chagas",
+   "data": "2027-01-11",
+   "composicao": "55 questões de Dermatologia, Clínica Médica, Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem divisão publicada",
+   "banca": "Instituto Superior de Ciências da Saúde Carlos Chagas (ICC)"
+  },
+  {
+   "inst": "azulay",
+   "nome": "Azulay (Santa Casa)",
+   "data": "2027-01-15",
+   "composicao": "25 de Clínica Médica (peso 2) e 25 de Dermatologia",
+   "banca": "banca própria do Instituto de Dermatologia Prof. Rubem David Azulay (Santa Casa RJ)"
+  },
+  {
+   "inst": "pgrj",
+   "nome": "Policlínica Geral do RJ",
+   "data": "2027-01-29",
+   "composicao": "5 de Clínica Médica e 25 de Dermatologia",
+   "banca": "banca própria do Serviço de Dermatologia da Policlínica Geral do RJ"
+  },
+  {
+   "inst": "hce",
+   "nome": "HCE / UNIFASE",
+   "data": "2027-02-02",
+   "composicao": "30 de Clínica Médica (2 pontos cada) e 10 de Inglês",
+   "banca": "FMP/UNIFASE (Petrópolis), prova no HCE"
+  }
+ ],
+ "uff_2026": {
+  "banca": "Faculdade de Medicina da UFF (Comissão do Edital Unificado CMM)",
+  "questoes": 50,
+  "so_dermatologia": true,
+  "distribuicao_assuntos": {
+   "Semiologia e Lesões elementares": 1,
+   "Psoríase e Erupções eritematoescamosas": 4,
+   "Eczemas e Dermatites": 1,
+   "Infecções bacterianas": 2,
+   "Infecções virais e IST": 2,
+   "Micoses superficiais e profundas": 5,
+   "Leishmaniose e Doenças tropicais": 1,
+   "Hanseníase": 2,
+   "Cabelos e Unhas": 3,
+   "Dermatopatologia e Exames complementares": 3,
+   "Tumores benignos e Lesões pré-malignas": 2,
+   "Linfomas cutâneos e Outros tumores malignos": 2,
+   "Câncer de pele não melanoma": 2,
+   "Melanoma": 1,
+   "Colagenoses e Vasculites cutâneas": 4,
+   "Doenças bolhosas autoimunes": 5,
+   "Urticária, Reações a drogas e Farmacodermias": 1,
+   "Genodermatoses e Dermatologia pediátrica": 1,
+   "Manifestações cutâneas de doenças sistêmicas": 3,
+   "Dermatozoonoses": 1,
+   "Terapêutica dermatológica e Cirurgia": 1,
+   "Acne, Rosácea e Anexos glandulares": 2,
+   "Fotobiologia e Cosmiatria": 1
+  },
+  "questoes_classificadas": [
+   {
+    "n": 1,
+    "assunto": "Semiologia e Lesões elementares",
+    "subassunto": "Estrutura da pele: células e matriz extracelular",
+    "nivel": "dificil"
+   },
+   {
+    "n": 2,
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "subassunto": "Dermatoses eritematoescamosas: diagnóstico diferencial clínico",
+    "nivel": "facil"
+   },
+   {
+    "n": 3,
+    "assunto": "Eczemas e Dermatites",
+    "subassunto": "Dermatite de contato: alérgica × irritativa",
+    "nivel": "medio"
+   },
+   {
+    "n": 4,
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "subassunto": "Psoríase: formas clínicas e desencadeantes",
+    "nivel": "facil"
+   },
+   {
+    "n": 5,
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "subassunto": "Psoríase: tratamento sistêmico e imunobiológicos",
+    "nivel": "medio"
+   },
+   {
+    "n": 6,
+    "assunto": "Infecções bacterianas",
+    "subassunto": "Piodermites e outras infecções bacterianas: agentes e clínica",
+    "nivel": "dificil"
+   },
+   {
+    "n": 7,
+    "assunto": "Infecções virais e IST",
+    "subassunto": "Sífilis: história natural e sorologia",
+    "nivel": "medio"
+   },
+   {
+    "n": 8,
+    "assunto": "Micoses superficiais e profundas",
+    "subassunto": "Dermatofitoses: agentes e tratamento",
+    "nivel": "medio"
+   },
+   {
+    "n": 9,
+    "assunto": "Leishmaniose e Doenças tropicais",
+    "subassunto": "Leishmaniose tegumentar: clínica e tratamento",
+    "nivel": "dificil"
+   },
+   {
+    "n": 10,
+    "assunto": "Micoses superficiais e profundas",
+    "subassunto": "Micoses subcutâneas e oportunistas: clínica",
+    "nivel": "dificil"
+   },
+   {
+    "n": 11,
+    "assunto": "Micoses superficiais e profundas",
+    "subassunto": "Micetomas: clínica e tratamento",
+    "nivel": "dificil"
+   },
+   {
+    "n": 12,
+    "assunto": "Hanseníase",
+    "subassunto": "Hanseníase: formas clínicas e alteração de sensibilidade",
+    "nivel": "medio"
+   },
+   {
+    "n": 13,
+    "assunto": "Hanseníase",
+    "subassunto": "Reação hansênica tipo 2: indicações de corticoide",
+    "nivel": "medio"
+   },
+   {
+    "n": 14,
+    "assunto": "Micoses superficiais e profundas",
+    "subassunto": "Paracoccidioidomicose: formas clínicas e sequelas",
+    "nivel": "medio"
+   },
+   {
+    "n": 15,
+    "assunto": "Micoses superficiais e profundas",
+    "subassunto": "Esporotricose: diagnóstico",
+    "nivel": "facil"
+   },
+   {
+    "n": 16,
+    "assunto": "Cabelos e Unhas",
+    "subassunto": "Semiologia ungueal: sinais e causas",
+    "nivel": "medio"
+   },
+   {
+    "n": 17,
+    "assunto": "Dermatopatologia e Exames complementares",
+    "subassunto": "Psoríase: histopatologia",
+    "nivel": "facil"
+   },
+   {
+    "n": 18,
+    "assunto": "Cabelos e Unhas",
+    "subassunto": "Tumores ungueais",
+    "nivel": "medio"
+   },
+   {
+    "n": 19,
+    "assunto": "Tumores benignos e Lesões pré-malignas",
+    "subassunto": "Nevo recorrente: características e diferencial com melanoma",
+    "nivel": "dificil"
+   },
+   {
+    "n": 20,
+    "assunto": "Tumores benignos e Lesões pré-malignas",
+    "subassunto": "Tumores cutâneos benignos dolorosos",
+    "nivel": "dificil"
+   },
+   {
+    "n": 21,
+    "assunto": "Linfomas cutâneos e Outros tumores malignos",
+    "subassunto": "Micose fungoide: variantes e prognóstico",
+    "nivel": "medio"
+   },
+   {
+    "n": 22,
+    "assunto": "Câncer de pele não melanoma",
+    "subassunto": "Carcinoma espinocelular: fatores de alto risco",
+    "nivel": "medio"
+   },
+   {
+    "n": 23,
+    "assunto": "Câncer de pele não melanoma",
+    "subassunto": "Carcinoma basocelular: estratificação de risco",
+    "nivel": "medio"
+   },
+   {
+    "n": 24,
+    "assunto": "Melanoma",
+    "subassunto": "Melanoma: biópsia, estadiamento e terapia-alvo",
+    "nivel": "medio"
+   },
+   {
+    "n": 25,
+    "assunto": "Linfomas cutâneos e Outros tumores malignos",
+    "subassunto": "Sarcoma de Kaposi: histopatologia e imuno-histoquímica",
+    "nivel": "facil"
+   },
+   {
+    "n": 26,
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "subassunto": "Colagenoses: manifestações cutâneas e lúpus induzido por drogas",
+    "nivel": "medio"
+   },
+   {
+    "n": 27,
+    "assunto": "Dermatopatologia e Exames complementares",
+    "subassunto": "Granuloma anular: histopatologia",
+    "nivel": "facil"
+   },
+   {
+    "n": 28,
+    "assunto": "Doenças bolhosas autoimunes",
+    "subassunto": "Pênfigo vulgar: histopatologia",
+    "nivel": "facil"
+   },
+   {
+    "n": 29,
+    "assunto": "Dermatopatologia e Exames complementares",
+    "subassunto": "Esclerodermia: histopatologia",
+    "nivel": "medio"
+   },
+   {
+    "n": 30,
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "subassunto": "Lúpus eritematoso cutâneo: formas clínicas e autoanticorpos",
+    "nivel": "medio"
+   },
+   {
+    "n": 31,
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "subassunto": "Dermatomiosite: clínica",
+    "nivel": "facil"
+   },
+   {
+    "n": 32,
+    "assunto": "Urticária, Reações a drogas e Farmacodermias",
+    "subassunto": "Farmacodermias graves: DRESS, AGEP e NET",
+    "nivel": "dificil"
+   },
+   {
+    "n": 33,
+    "assunto": "Genodermatoses e Dermatologia pediátrica",
+    "subassunto": "Genodermatoses: características clínicas",
+    "nivel": "dificil"
+   },
+   {
+    "n": 34,
+    "assunto": "Doenças bolhosas autoimunes",
+    "subassunto": "Dermatose por IgA linear induzida por droga: histopatologia",
+    "nivel": "dificil"
+   },
+   {
+    "n": 35,
+    "assunto": "Doenças bolhosas autoimunes",
+    "subassunto": "Dermatose por IgA linear: imunofluorescência",
+    "nivel": "medio"
+   },
+   {
+    "n": 36,
+    "assunto": "Doenças bolhosas autoimunes",
+    "subassunto": "Dermatose por IgA linear induzida por vancomicina: tratamento",
+    "nivel": "medio"
+   },
+   {
+    "n": 37,
+    "assunto": "Doenças bolhosas autoimunes",
+    "subassunto": "Imunobuloses: antígenos, epidemiologia e tratamento",
+    "nivel": "medio"
+   },
+   {
+    "n": 38,
+    "assunto": "Manifestações cutâneas de doenças sistêmicas",
+    "subassunto": "Necrobiose lipoídica: clínica e complicações",
+    "nivel": "dificil"
+   },
+   {
+    "n": 39,
+    "assunto": "Infecções bacterianas",
+    "subassunto": "Tuberculose cutânea: formas clínicas",
+    "nivel": "medio"
+   },
+   {
+    "n": 40,
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "subassunto": "Eritrodermia: causas",
+    "nivel": "medio"
+   },
+   {
+    "n": 41,
+    "assunto": "Dermatozoonoses",
+    "subassunto": "Escabiose: clínica e transmissão",
+    "nivel": "facil"
+   },
+   {
+    "n": 42,
+    "assunto": "Infecções virais e IST",
+    "subassunto": "Dermatoviroses: clínica",
+    "nivel": "medio"
+   },
+   {
+    "n": 43,
+    "assunto": "Terapêutica dermatológica e Cirurgia",
+    "subassunto": "Imunossupressores e outras drogas sistêmicas: efeitos adversos",
+    "nivel": "medio"
+   },
+   {
+    "n": 44,
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "subassunto": "Vasculites cutâneas: associações",
+    "nivel": "medio"
+   },
+   {
+    "n": 45,
+    "assunto": "Acne, Rosácea e Anexos glandulares",
+    "subassunto": "Acne: epidemiologia e variantes",
+    "nivel": "medio"
+   },
+   {
+    "n": 46,
+    "assunto": "Acne, Rosácea e Anexos glandulares",
+    "subassunto": "Acne induzida por drogas",
+    "nivel": "facil"
+   },
+   {
+    "n": 47,
+    "assunto": "Manifestações cutâneas de doenças sistêmicas",
+    "subassunto": "Dermatoses metabólicas: porfiria e xantomas",
+    "nivel": "medio"
+   },
+   {
+    "n": 48,
+    "assunto": "Fotobiologia e Cosmiatria",
+    "subassunto": "Fotodermatoses: clínica",
+    "nivel": "medio"
+   },
+   {
+    "n": 49,
+    "assunto": "Cabelos e Unhas",
+    "subassunto": "Alopecias e doenças do couro cabeludo",
+    "nivel": "medio"
+   },
+   {
+    "n": 50,
+    "assunto": "Manifestações cutâneas de doenças sistêmicas",
+    "subassunto": "Diabetes mellitus: manifestações cutâneas",
+    "nivel": "medio"
+   }
+  ]
+ },
+ "temas_do_edital": {
+  "_nota": "Temas do conteúdo programático de cada edital 2027, convertidos para a tabela de assuntos do BRIEF-PROVAS.md (correspondência feita à mão em 01/12/2026). Azulay usa a mesma lista de HCAP e Policlínica. HCE cita só a bibliografia (Harrison, Goldman-Cecil): vale toda a Clínica Médica. UERJ lista 'Principais doenças da pele': vale toda a Dermatologia.",
+  "uerj": [
+   "Cardiologia",
+   "Pneumologia",
+   "Gastroenterologia e Hepatologia",
+   "Nefrologia e Distúrbios hidroeletrolíticos",
+   "Neurologia",
+   "Reumatologia",
+   "Infectologia",
+   "Psiquiatria",
+   "Farmacologia e Outros",
+   "Emergência e Terapia intensiva",
+   "Semiologia e Lesões elementares",
+   "Dermatopatologia e Exames complementares",
+   "Eczemas e Dermatites",
+   "Psoríase e Erupções eritematoescamosas",
+   "Acne, Rosácea e Anexos glandulares",
+   "Cabelos e Unhas",
+   "Discromias",
+   "Urticária, Reações a drogas e Farmacodermias",
+   "Doenças bolhosas autoimunes",
+   "Colagenoses e Vasculites cutâneas",
+   "Infecções bacterianas",
+   "Micoses superficiais e profundas",
+   "Hanseníase",
+   "Leishmaniose e Doenças tropicais",
+   "Infecções virais e IST",
+   "Dermatozoonoses",
+   "Tumores benignos e Lesões pré-malignas",
+   "Câncer de pele não melanoma",
+   "Melanoma",
+   "Linfomas cutâneos e Outros tumores malignos",
+   "Genodermatoses e Dermatologia pediátrica",
+   "Manifestações cutâneas de doenças sistêmicas",
+   "Terapêutica dermatológica e Cirurgia",
+   "Fotobiologia e Cosmiatria",
+   "Compreensão de texto"
+  ],
+  "hcap": [
+   "Cardiologia",
+   "Gastroenterologia e Hepatologia",
+   "Pneumologia",
+   "Endocrinologia e Metabologia",
+   "Hematologia",
+   "Nefrologia e Distúrbios hidroeletrolíticos",
+   "Neurologia",
+   "Reumatologia",
+   "Farmacologia e Outros",
+   "Infectologia",
+   "Semiologia e Lesões elementares",
+   "Discromias",
+   "Psoríase e Erupções eritematoescamosas",
+   "Eczemas e Dermatites",
+   "Doenças bolhosas autoimunes",
+   "Manifestações cutâneas de doenças sistêmicas",
+   "Colagenoses e Vasculites cutâneas",
+   "Urticária, Reações a drogas e Farmacodermias",
+   "Infecções virais e IST",
+   "Infecções bacterianas",
+   "Micoses superficiais e profundas",
+   "Leishmaniose e Doenças tropicais",
+   "Dermatozoonoses",
+   "Hanseníase",
+   "Tumores benignos e Lesões pré-malignas",
+   "Câncer de pele não melanoma",
+   "Melanoma",
+   "Linfomas cutâneos e Outros tumores malignos",
+   "Genodermatoses e Dermatologia pediátrica",
+   "Acne, Rosácea e Anexos glandulares"
+  ],
+  "pgrj": [
+   "Cardiologia",
+   "Gastroenterologia e Hepatologia",
+   "Pneumologia",
+   "Endocrinologia e Metabologia",
+   "Hematologia",
+   "Nefrologia e Distúrbios hidroeletrolíticos",
+   "Neurologia",
+   "Reumatologia",
+   "Farmacologia e Outros",
+   "Infectologia",
+   "Semiologia e Lesões elementares",
+   "Discromias",
+   "Psoríase e Erupções eritematoescamosas",
+   "Eczemas e Dermatites",
+   "Doenças bolhosas autoimunes",
+   "Manifestações cutâneas de doenças sistêmicas",
+   "Colagenoses e Vasculites cutâneas",
+   "Urticária, Reações a drogas e Farmacodermias",
+   "Infecções virais e IST",
+   "Infecções bacterianas",
+   "Micoses superficiais e profundas",
+   "Leishmaniose e Doenças tropicais",
+   "Dermatozoonoses",
+   "Hanseníase",
+   "Tumores benignos e Lesões pré-malignas",
+   "Câncer de pele não melanoma",
+   "Melanoma",
+   "Linfomas cutâneos e Outros tumores malignos",
+   "Genodermatoses e Dermatologia pediátrica",
+   "Acne, Rosácea e Anexos glandulares",
+   "Terapêutica dermatológica e Cirurgia"
+  ],
+  "hce": [
+   "Cardiologia",
+   "Pneumologia",
+   "Gastroenterologia e Hepatologia",
+   "Nefrologia e Distúrbios hidroeletrolíticos",
+   "Endocrinologia e Metabologia",
+   "Reumatologia",
+   "Hematologia",
+   "Infectologia",
+   "Neurologia",
+   "Emergência e Terapia intensiva",
+   "Oncologia clínica",
+   "Geriatria",
+   "Psiquiatria",
+   "Farmacologia e Outros",
+   "Compreensão de texto"
+  ],
+  "azulay": [
+   "Cardiologia",
+   "Gastroenterologia e Hepatologia",
+   "Pneumologia",
+   "Endocrinologia e Metabologia",
+   "Hematologia",
+   "Nefrologia e Distúrbios hidroeletrolíticos",
+   "Neurologia",
+   "Reumatologia",
+   "Farmacologia e Outros",
+   "Infectologia",
+   "Semiologia e Lesões elementares",
+   "Discromias",
+   "Psoríase e Erupções eritematoescamosas",
+   "Eczemas e Dermatites",
+   "Doenças bolhosas autoimunes",
+   "Manifestações cutâneas de doenças sistêmicas",
+   "Colagenoses e Vasculites cutâneas",
+   "Urticária, Reações a drogas e Farmacodermias",
+   "Infecções virais e IST",
+   "Infecções bacterianas",
+   "Micoses superficiais e profundas",
+   "Leishmaniose e Doenças tropicais",
+   "Dermatozoonoses",
+   "Hanseníase",
+   "Tumores benignos e Lesões pré-malignas",
+   "Câncer de pele não melanoma",
+   "Melanoma",
+   "Linfomas cutâneos e Outros tumores malignos",
+   "Genodermatoses e Dermatologia pediátrica",
+   "Acne, Rosácea e Anexos glandulares"
+  ]
+ },
+ "relatos": [
+  {
+   "inst": "azulay",
+   "tema": "Câncer de mama (questão isolada, fora do padrão Clínica + Dermato)"
+  },
+  {
+   "inst": "azulay",
+   "tema": "Perfil da prova: só Clínica Médica e Dermatologia; sem GO, Pediatria e Preventiva"
+  },
+  {
+   "inst": "ufrj",
+   "tema": "Especialização da UFRJ: prova de todas as áreas, parecida com a de residência"
+  },
+  {
+   "inst": "azulay",
+   "tema": "Perfil da prova: metade Clínica Médica, metade Dermatologia aprofundada; prova difícil"
+  },
+  {
+   "inst": "ufrj",
+   "tema": "Inglês: tradução de um caso clínico"
+  },
+  {
+   "inst": "ufrj",
+   "tema": "Especialização da UFRJ: muita Clínica Médica; não lembrou de Pediatria apesar do edital"
+  },
+  {
+   "inst": "pgrj",
+   "tema": "Policlínica: bem mais Dermatologia do que Clínica Médica"
+  },
+  {
+   "inst": "uff",
+   "tema": "Especialização da UFF: só Dermatologia e Clínica Médica; Dermato aprofundada, lesões complexas e diagnóstico diferencial"
+  }
+ ],
+ "temas_gerais_relatados": [
+  {
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Fenômenos e sinais com epônimo (Koebner, Renbök, Wolf, Nikolsky, Darier, patergia, Zileri, tríplice reação de Lewis)"
+  },
+  {
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Curetagem metódica de Brocq (sinal da vela, membrana de Duncan, orvalho sangrante)"
+  },
+  {
+   "assunto": "Dermatopatologia e Exames complementares",
+   "tema": "Lâmpada de Wood: cor da fluorescência em cada dermatose"
+  },
+  {
+   "assunto": "Doenças bolhosas autoimunes",
+   "tema": "Pênfigo vulgar x foliáceo (desmogleínas 3 e 1, mucosa, variantes vegetante, fogo selvagem, Senear-Usher)"
+  },
+  {
+   "assunto": "Doenças bolhosas autoimunes",
+   "tema": "Penfigoide bolhoso: bolha tensa e imunofluorescência linear na membrana basal"
+  },
+  {
+   "assunto": "Manifestações cutâneas de doenças sistêmicas",
+   "tema": "Porfiria cutânea tardia: gatilhos (álcool, hemocromatose, hepatite C)"
+  },
+  {
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Lúpus cutâneo: subtipos e chance de evoluir para lúpus sistêmico"
+  },
+  {
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Lúpus: autoanticorpos (anti-Ro/SSA, anti-La/SSB, anti-dsDNA, anti-Sm)"
+  },
+  {
+   "assunto": "Terapêutica dermatológica e Cirurgia",
+   "tema": "Imunobiológicos (indicações e alvos)"
+  },
+  {
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Dermatomiosite: pápulas de Gottron, heliotropo, calcinose na forma juvenil"
+  },
+  {
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Esclerose sistêmica limitada: síndrome CREST e autoanticorpos (anticentrômero, anti-Scl-70)"
+  },
+  {
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "tema": "Morfeia linear em golpe de sabre e síndrome de Parry-Romberg"
+  },
+  {
+   "assunto": "Hanseníase",
+   "tema": "Hanseníase: estados reacionais (tipo 1 e tipo 2) x recidiva"
+  },
+  {
+   "assunto": "Hanseníase",
+   "tema": "Efeitos adversos da poliquimioterapia (rifampicina, dapsona, clofazimina)"
+  },
+  {
+   "assunto": "Infecções virais e IST",
+   "tema": "Herpes-zóster: síndrome de Ramsay Hunt e sinal de Hutchinson; herpesvírus humanos por número"
+  },
+  {
+   "assunto": "Infecções virais e IST",
+   "tema": "Molusco contagioso (poxvírus; diferenciais no imunossuprimido)"
+  },
+  {
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "Leishmaniose tegumentar: ciclo, úlcera de borda emoldurada, L. braziliensis, tratamento"
+  },
+  {
+   "assunto": "Eczemas e Dermatites",
+   "tema": "Dermatite atópica: critérios diagnósticos, Dennie-Morgan, sinal de Hertoghe"
+  },
+  {
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Psoríase: drogas que exacerbam; pustulosa generalizada após retirada de corticoide"
+  },
+  {
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Psoríase: imunobiológicos e a interleucina que cada um inibe"
+  },
+  {
+   "assunto": "Cabelos e Unhas",
+   "tema": "Psoríase ungueal: pitting e mancha de óleo"
+  },
+  {
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "tema": "Pitiríase rósea: etiologia (herpesvírus 6 e 7), medalhão"
+  },
+  {
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "tema": "Erupção fixa medicamentosa (imagem)"
+  },
+  {
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "tema": "DRESS associada a anticonvulsivantes"
+  },
+  {
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Tinha do couro cabeludo: microspórica x tricofítica; griseofulvina x terbinafina"
+  },
+  {
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Paracoccidioidomicose: estomatite moriforme, roda de leme"
+  },
+  {
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Esporotricose: forma linfocutânea (imagem)"
+  },
+  {
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Esporotricose: tratamento (itraconazol, iodeto de potássio, anfotericina B)"
+  },
+  {
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "PLECT: diagnóstico diferencial das lesões verrucosas"
+  },
+  {
+   "assunto": "Câncer de pele não melanoma",
+   "tema": "Carcinoma verrucoso: subtipos (papilomatose oral florida, Buschke-Löwenstein, epitelioma cuniculatum)"
+  },
+  {
+   "assunto": "Câncer de pele não melanoma",
+   "tema": "Carcinoma basocelular: área H e critérios de alto risco"
+  },
+  {
+   "assunto": "Melanoma",
+   "tema": "Melanoma: índice de Breslow e sinal de Hutchinson ungueal"
+  },
+  {
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Perfil da prova: quadro clínico e diagnóstico diferencial pesam mais que tratamento"
+  },
+  {
+   "assunto": "Dermatopatologia e Exames complementares",
+   "tema": "Perfil da prova: histopatologia pouco cobrada (exceção: buloses)"
+  },
+  {
+   "assunto": "Micoses superficiais e profundas",
+   "tema": "Pitiríase versicolor: sinal de Zileri e micológico direto"
+  },
+  {
+   "assunto": "Infecções bacterianas",
+   "tema": "Dermatoses por bactérias corineformes (eritrasma, tricomicose, ceratólise)"
+  },
+  {
+   "assunto": "Leishmaniose e Doenças tropicais",
+   "tema": "Leishmaniose: anfotericina B como escolha na gestante"
+  },
+  {
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Semiologia: termos e fenômenos da parte introdutória"
+  },
+  {
+   "assunto": "Semiologia e Lesões elementares",
+   "tema": "Perfil das provas de pós (cita Azulay e UFF): Dermatologia aprofundada, estilo diferente da residência"
+  }
+ ]
+}

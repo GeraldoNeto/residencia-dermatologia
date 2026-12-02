@@ -1,0 +1,66 @@
+{
+  "id": "acesso-sesrj-2026",
+  "frente": "acesso",
+  "instituicao": "Secretaria de Estado de Saúde do Rio de Janeiro (SES-RJ) e parceiros SMSDC/FMSN, Residência Médica 2026",
+  "uf": "RJ",
+  "banca": "FUNDATEC",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 60,
+  "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2025/10/1022.0011_Acesso_Direto_NS_DM_POS-PRELO.pdf",
+  "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
+  "selo": "secundaria",
+  "onde_achou": "Estratégia MED (cópias dos documentos oficiais: caderno com rodapé da FUNDATEC e Editais SES-RJ nº 10/2025 e 14/2025 com assinatura eletrônica); o edital diz que os modelos de prova ficam no site da FUNDATEC",
+  "conferencia_gabarito": "Preliminar (Edital 10/2025, 27/10/2025) e definitivo (Edital 14/2025, 18/11/2025) conferidos no bloco dos programas de acesso direto (mesmo gabarito de 60 questões). A Q30 (exantema súbito; preliminar C) foi ANULADA no definitivo; também anuladas Q35 e Q44, que não são de Dermatologia.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-sesrj-2026/prova.pdf",
+    "estudo-rj/provas-similares/acesso-sesrj-2026/gabarito-preliminar.pdf",
+    "estudo-rj/provas-similares/acesso-sesrj-2026/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 4,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Úlceras genitais dolorosas com bubão supurado: cancroide, azitromicina ou ciprofloxacino",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 30,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Exantema súbito: exantema róseo após três dias de febre em lactente",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": null,
+      "anulada": true,
+      "obs": "preliminar C; anulada no definitivo. Exantema pediátrico, fronteira Pediatria"
+    },
+    {
+      "n": 34,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Pitiríase versicolor: fatores de risco, exame direto e recorrência (NÃO)",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 11,
+    "Cirurgia": 12,
+    "Pediatria": 10,
+    "Ginecologia e Obstetrícia": 12,
+    "Medicina Preventiva e Social": 12
+  },
+  "estilo": "60 questões, 5 alternativas, blocos de 12 por área. Mistura casos clínicos (Clínica, Cirurgia) com enunciados-aula seguidos de pergunta direta ou 'NÃO está de acordo' (Pediatria, Preventiva). Dermatologia no nível do generalista: IST ulcerativa, exantema infantil e micose superficial.",
+  "obs": "Áreas contadas pelos blocos de 12, conferidos pelo conteúdo (Clínica 1–12, Cirurgia 13–24, Pediatria 25–36, GO 37–48, Preventiva 49–60). Única prova de acesso direto do RJ encontrada com caderno. Não incluídas: Q6 (nefrite lúpica com rash malar; conduta renal), Q25 (Kawasaki: só tratamento com imunoglobulina), Q29 (ancilostomíase por penetração na pele)."
+}

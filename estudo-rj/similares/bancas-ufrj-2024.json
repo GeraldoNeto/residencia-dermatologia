@@ -1,0 +1,102 @@
+{
+ "id": "bancas-ufrj-2024",
+ "frente": "bancas",
+ "instituicao": "Universidade Federal do Rio de Janeiro (HUCFF/UFRJ), prova unificada com CSEGSF, HCA, HCE (Hospital Central do Exército), HAAF, HFAG e INCA",
+ "uf": "RJ",
+ "banca": "Coordenação de Atividades Educacionais do HUCFF/UFRJ (banca própria da UFRJ)",
+ "ano": 2023,
+ "ingresso": 2024,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto (Quadro I - Prova de Conhecimentos Médicos Gerais)",
+ "total_questoes": 150,
+ "fonte_prova": "https://www.residencia.ufrj.br/images/2024/PROVAS/QUADROI/PROVA_DE_CONHECIMENTOS_GERAIS_2024_-_FINAL_compressed.pdf",
+ "fonte_gabarito": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
+ "selo": "oficial",
+ "onde_achou": "residencia.ufrj.br (site oficial fora do ar/recusando conexão em 02/12/2026; arquivos baixados da cópia do Internet Archive de 20/04/2024)",
+ "conferencia_gabarito": "Gabarito preliminar (images/2024/GABARITOS_PRELIMINARES/gab_quadro_I.pdf) e definitivo conferidos: definitivo anulou 19 e 31; nenhuma questão de Dermatologia mudou.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-ufrj-2024/prova-conhecimentos-gerais-quadro-I-2024.pdf",
+  "estudo-rj/provas-similares/bancas-ufrj-2024/gabarito-definitivo-quadro-I-2024.pdf",
+  "estudo-rj/provas-similares/bancas-ufrj-2024/gabarito-preliminar-quadro-I-2024.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 16,
+   "assunto": "Doenças bolhosas autoimunes",
+   "subassunto": "Dermatite herpetiforme: IgA granular nas papilas x IgA linear",
+   "cobranca": "diagnostico-diferencial",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "igual_uff": 35,
+   "obs": "Caso clínico + histopatologia + IFD; mesma diferenciação por imunofluorescência da UFF 35 (IgA linear)."
+  },
+  {
+   "n": 20,
+   "assunto": "Manifestações cutâneas de doenças sistêmicas",
+   "subassunto": "Sarcoidose: eritema nodoso, lúpus pérnio, síndrome de Löfgren",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Questão de Clínica Médica que depende de reconhecer eritema nodoso e lúpus pérnio."
+  },
+  {
+   "n": 54,
+   "assunto": "Terapêutica dermatológica e Cirurgia",
+   "subassunto": "Queimadura de 2º grau superficial: profundidade na derme",
+   "cobranca": "semiologia-epônimo",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "B",
+   "anulada": false,
+   "obs": "Limítrofe: questão de Cirurgia (queimados) que cobra camadas da pele."
+  },
+  {
+   "n": 100,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Sífilis congênita tardia: estigmas (rágades, tíbia em sabre)",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Limítrofe: Pediatria; os estigmas são mais ósseos e dentários, a pele entra pelas fissuras periorais."
+  },
+  {
+   "n": 110,
+   "assunto": "Urticária, Reações a drogas e Farmacodermias",
+   "subassunto": "Reação tipo doença do soro à amoxicilina: urticária e artralgia",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "B",
+   "anulada": false
+  },
+  {
+   "n": 114,
+   "assunto": "Psoríase e Erupções eritematoescamosas",
+   "subassunto": "Pitiríase rósea: medalhão e evolução autolimitada",
+   "cobranca": "diagnostico-diferencial",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "C",
+   "anulada": false,
+   "igual_uff": 2,
+   "obs": "Diferencial com líquen plano, psoríase e exantema súbito, como na UFF 2 (diferencial das eritematoescamosas)."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 30,
+  "Cirurgia": 30,
+  "Ginecologia e Obstetrícia": 30,
+  "Pediatria": 30,
+  "Medicina Preventiva e Social": 30
+ },
+ "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas; o caderno não traz títulos de área). Em Clínica Médica, 14 de 30 são casos clínicos (enunciado médio de ~300 caracteres) e o resto pergunta direta ('Pode-se afirmar...'), 2 no formato 'Analise as afirmativas I-III', 2 com figura. Dermatologia aparece dentro de Clínica (bulose com histopatologia e IFD; sarcoidose) e Pediatria (pitiríase rósea, farmacodermia), sempre como caso curto com diagnóstico.",
+ "obs": "Caderno de 2024 (prova aplicada em 2023). A mesma prova vale para o Hospital Central do Exército (HCE) e outros hospitais listados na capa. Questões 108 (dermatite atópica como contexto de rinite) e 18 (eritema nodoso como distrator na histoplasmose) não contadas."
+}

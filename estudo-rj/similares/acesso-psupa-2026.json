@@ -1,0 +1,91 @@
+{
+  "id": "acesso-psupa-2026",
+  "frente": "acesso",
+  "instituicao": "Processo Seletivo Unificado para Residência Médica do Pará (PSU-PA) 2026, Grupo A: acesso direto",
+  "uf": "PA",
+  "banca": "UEPA (Diretoria de Acesso e Avaliação / PROGRAD), banca própria",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf",
+  "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
+  "selo": "oficial",
+  "onde_achou": "site prosel.uepa.br (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito oficial definitivo retificado. A Q73 (herpes genital, Dermatologia/IST) teve a resposta alterada de A para D. Anuladas: Q14, Q21, Q42, Q44, Q45, Q47, Q48, Q50, Q56; nenhuma de Dermatologia.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-psupa-2026/prova-grupoA.pdf",
+    "estudo-rj/provas-similares/acesso-psupa-2026/gabarito-definitivo-retificado.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 29,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Púrpura palpável, glomerulonefrite e HCV: crioglobulinemia mista",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "dificil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 44,
+      "obs": "diagnóstico pela biópsia renal; fronteira Nefrologia/Reumatologia"
+    },
+    {
+      "n": 35,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Carbamazepina, eosinofilia, hepatite e HHV-6: DRESS × SSJ/NET/eritema multiforme",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 32
+    },
+    {
+      "n": 36,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Angioedema com IECA × anafilaxia: adrenalina IM mesmo sem urticária",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "fronteira Emergência/Alergia"
+    },
+    {
+      "n": 40,
+      "assunto": "Manifestações cutâneas de doenças sistêmicas",
+      "subassunto": "Sinal da prece e pele espessada no diabético: queiroartropatia",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 50,
+      "obs": "fronteira Endocrinologia/Reumatologia"
+    },
+    {
+      "n": 73,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Vesículas agrupadas que ulceram na genitália: herpes simples",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "gabarito alterado de A para D no definitivo"
+    }
+  ],
+  "outras_disciplinas": {
+    "Medicina Preventiva e Social": 20,
+    "Clínica Médica": 16,
+    "Cirurgia": 20,
+    "Ginecologia e Obstetrícia": 19,
+    "Pediatria": 20
+  },
+  "estilo": "Mesma banca da UEPA, mas em 2026 os casos ficaram longos e laboratoriais, com 5 alternativas. A Dermatologia migrou da Preventiva (hanseníase em 2025) para a Clínica: farmacodermia grave com eosinofilia e HHV-6, angioedema, vasculite crioglobulinêmica e pele do diabético.",
+  "obs": "Blocos pela ordem do caderno (Preventiva 1–20, Clínica 21–40, Cirurgia 41–60, GO 61–80, Pediatria 81–100). Não incluídas: Q21 (coiloníquia como pista de anemia ferropriva), Q43 (lesão por pressão), Q87 (abscessos de repetição como sinal de imunodeficiência), Q91 (probióticos; cita dermatite atópica numa alternativa), Q92 (corticoide sistêmico em pediatria; alternativas citam dermatite atópica e DRESS, resposta é de asma), Q95 (BCG em contatos de hanseníase, imunização)."
+}

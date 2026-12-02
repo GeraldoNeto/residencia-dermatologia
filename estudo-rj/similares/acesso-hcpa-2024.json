@@ -1,0 +1,77 @@
+{
+  "id": "acesso-hcpa-2024",
+  "frente": "acesso",
+  "instituicao": "Hospital de Clínicas de Porto Alegre (HCPA), Residência Médica 2024",
+  "uf": "RS",
+  "banca": "FUNDMED (Fundação Médica do RS) para o HCPA",
+  "ano": 2024,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto.pdf",
+  "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
+  "selo": "oficial",
+  "onde_achou": "fundmed.org.br/residencias (lista de provas); link já guardado em dados/fase3",
+  "conferencia_gabarito": "Anexo I – Gabarito definitivo: anuladas Q44 e Q59; alteradas Q21 (D→A) e Q40 (B→A). Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-hcpa-2024/prova.pdf",
+    "estudo-rj/provas-similares/acesso-hcpa-2024/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 16,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Eritema infeccioso: face esbofeteada e exantema rendilhado fotoagravado",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    },
+    {
+      "n": 65,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Onicomicose extensa por T. rubrum: terbinafina oral 3 meses",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 8
+    },
+    {
+      "n": 96,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose do adulto com contato domiciliar: princípios do tratamento",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 41
+    },
+    {
+      "n": 97,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Angioedema facial sem urticária em uso de captopril: mediação por bradicinina",
+      "cobranca": "fisiopatologia-imunologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false
+    }
+  ],
+  "outras_disciplinas": {
+    "Pediatria": 19,
+    "Ginecologia e Obstetrícia": 20,
+    "Cirurgia": 20,
+    "Clínica Médica": 19,
+    "Medicina Preventiva e Social": 18
+  },
+  "estilo": "Casos clínicos médios com 4 alternativas e assertivas a julgar ('assinale a assertiva correta'). Dermatologia de ambulatório (UBS): diagnóstico clínico pela descrição, tratamento de primeira linha com dose e tempo, e mecanismo de reação a droga. Sem fotos dermatológicas.",
+  "obs": "Blocos de 20 sem título impresso, conferidos pelo conteúdo: Pediatria 1–20, GO 21–40, Cirurgia 41–60, Clínica 61–80, Medicina de Família/Preventiva 81–100. Não incluídas: Q10 (alergia à proteína do leite em criança com dermatite atópica; a questão é de gastro), Q60 (câncer de canal anal, Cirurgia)."
+}

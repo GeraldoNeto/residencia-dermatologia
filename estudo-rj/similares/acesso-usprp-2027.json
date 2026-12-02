@@ -1,0 +1,73 @@
+{
+  "id": "acesso-usprp-2027",
+  "frente": "acesso",
+  "instituicao": "Hospital das Clínicas da FMRP-USP (USP Ribeirão Preto), Residência Médica 2027, acesso direto",
+  "uf": "SP",
+  "banca": "COREME do HCFMRP-USP (banca própria)",
+  "ano": 2027,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/11/26133303/USP-RP-SP-2027-R1.pdf",
+  "fonte_gabarito": null,
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Medway (prova na íntegra, redigitada; prova aplicada em 20/11/2026). Sem gabarito no arquivo; o oficial não foi encontrado (o site do HC mudou para hcribeirao.sp.gov.br).",
+  "conferencia_gabarito": "Sem gabarito disponível em 02/12/2026; gabaritos deixados em null.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-usprp-2027/prova-e-gabarito-medway.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 23,
+      "assunto": "Hanseníase",
+      "subassunto": "Máculas hipocrômicas anestésicas: histologia esperada na hanseníase tuberculoide",
+      "cobranca": "histopatologia",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": false,
+      "igual_uff": 12
+    },
+    {
+      "n": 24,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Lesão pruriginosa infraumbilical crônica em atópico: exame complementar (contato × atopia)",
+      "cobranca": "exame-complementar",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": false,
+      "igual_uff": 3,
+      "obs": "alternativas: prick test, anatomopatológico, IgE total, patch test"
+    },
+    {
+      "n": 37,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "LES juvenil com malar, lúpus discoide no couro cabeludo e citopenias: fator de risco",
+      "cobranca": "fisiopatologia-imunologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": false,
+      "igual_uff": 30
+    },
+    {
+      "n": 49,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Doença de Kawasaki em lactente: achados laboratoriais de apoio",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": false,
+      "obs": "Kawasaki; fronteira Pediatria"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (sem divisão impressa)": 96
+  },
+  "estilo": "Casos clínicos com foto em grande parte das questões de Dermatologia, 4 alternativas. A banca do HCFMRP põe Dermatologia em todas as áreas (Clínica, Cirurgia, Pediatria, MFC) e cobra o passo seguinte ao diagnóstico visual: exame complementar (patch test, KOH, Wood, histologia), conduta ou complicação. É a prova de acesso direto com mais Dermatologia e mais imagem entre as de SP.",
+  "obs": "Na cópia redigitada as alternativas de algumas questões com figura aparecem deslocadas para a questão vizinha; conferido pelo conteúdo. Não incluídas: Q57 (pele sem lesões em doença celíaca), Q58 (pele rendilhada em choque cardiogênico neonatal), Q65 (cobertura de partes moles), Q81 (febre com exantema discreto em surto no Pará; questão de doença parasitária sistêmica)."
+}

@@ -1,0 +1,33 @@
+{
+ "id": "bancas-uerj-2022",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2022,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 60,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/163698272712323604d0b8391f5e5029ba80cbee78e7ee39a/562101169.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/163698333725400084d0b8391f5e5029ba80cbee78e7ee39a/502324204.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/163956401476019594d0b8391f5e5029ba80cbee78e7ee39a/309667234.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2022)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso: Q50 anulada; sem trocas de letra.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2022/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2022/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2022/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [],
+ "outras_disciplinas": {
+  "Clínica Médica": 12,
+  "Cirurgia": 12,
+  "Ginecologia e Obstetrícia": 12,
+  "Pediatria": 12,
+  "Medicina de Família e Comunidade": 12
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2022; caderno publicado em 15/11/2021. Nenhuma questão de Dermatologia. Fora da conta: Q41 (CMV congênito com petéquias), Q43 (pênfigo palmoplantar só como distrator em meningite tuberculosa), Q40 (rash em encefalite)."
+}

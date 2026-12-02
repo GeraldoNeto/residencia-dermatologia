@@ -1,0 +1,45 @@
+{
+ "id": "bancas-uerj-2021",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2021,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 60,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/160727969492663874d0b8391f5e5029ba80cbee78e7ee39a/697011814.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/160728122795808714d0b8391f5e5029ba80cbee78e7ee39a/543984052.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/161124967099972534d0b8391f5e5029ba80cbee78e7ee39a/1078201016.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2021)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso: Q18 anulada; Q55 D→C; Q56 C→B. Nenhuma de Dermatologia mudou.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2021/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2021/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2021/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 41,
+   "assunto": "Eczemas e Dermatites",
+   "subassunto": "Dermatite atópica: tratamento inicial de primeira linha",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Bloco de Pediatria; pergunta direta, sem caso."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 12,
+  "Cirurgia": 12,
+  "Ginecologia e Obstetrícia": 12,
+  "Pediatria": 11,
+  "Medicina Preventiva": 12
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2021; caderno publicado no site em 06/12/2020 (data da prova não conferida). Formato de 60 questões (12 por área). Fora da conta: Q1 (retocolite com pioderma gangrenoso: o diagnóstico sai da colonoscopia), Q4 (petéquias da PTI, hematologia). outras_disciplinas já descontam as questões de Dermatologia da área de origem."
+}

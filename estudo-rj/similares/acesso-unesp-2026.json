@@ -1,0 +1,25 @@
+{
+  "frente": "acesso",
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "arquivos_locais": [],
+  "id": "acesso-unesp-2026",
+  "instituicao": "Faculdade de Medicina de Botucatu (Unesp), Residência Médica 2026, áreas básicas e acesso direto",
+  "uf": "SP",
+  "banca": "VUNESP",
+  "ano": 2026,
+  "total_questoes": 100,
+  "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzQ5MDg3Nw%3d%3d",
+  "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzQ5MDg3MQ%3d%3d",
+  "onde_achou": "link oficial já guardado em dados/fase3; lido no navegador embutido",
+  "conferencia_gabarito": "Gabarito divulgado antes dos recursos (prova de 29/11/2025). Sem questão de Dermatologia a conferir.",
+  "questoes_derm": [],
+  "outras_disciplinas": {
+    "Não discriminado (100 questões; Clínica, Cirurgia, Pediatria, GO e Preventiva sem divisão impressa)": 100
+  },
+  "estilo": "VUNESP para a Unesp: casos clínicos curtos com siglas padronizadas (lista de abreviaturas no caderno), 4 alternativas, fotos clínicas próprias ('arquivo pessoal'). Quando cobra Dermatologia, usa foto + exame direto (micológico) ou foto de lesão para conduta, e alterna com pergunta conceitual sobre sífilis.",
+  "obs": "PDF não salvo localmente: documento.vunesp.com.br responde 'Access Denied' a curl/WebFetch; caderno e gabarito lidos no navegador embutido (texto extraído com pdf.js). Nenhuma questão exige Dermatologia. Tangenciam a pele sem cobrar Dermatologia: Q49 (psoríase só como antecedente de espondiloartrite), Q67 (CEC de amígdala por HPV), Q77 (dermatite periostomal como complicação de ileostomia, Cirurgia)."
+}

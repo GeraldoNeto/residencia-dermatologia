@@ -1,0 +1,84 @@
+{
+  "id": "acesso-unicamp-2026",
+  "frente": "acesso",
+  "instituicao": "Universidade Estadual de Campinas (UNICAMP/FCM), Residência Médica 2026, 1ª fase acesso direto",
+  "uf": "SP",
+  "banca": "Comissão de Residência Médica da FCM/UNICAMP, com apoio da COMVEST",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/16191132/prova-residencia-medica-unicamp-manha-tarde-r1-2026.pdf",
+  "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/16191128/gabarito-residencia-medica-unicamp-manha-tarde-r1-2026.pdf",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Medway (página 'Prova de residência médica e gabarito da Unicamp'); são os cadernos e o gabarito com cabeçalho oficial da FCM, publicados no dia da prova (16/11/2025). Não achei o arquivo no portal da FCM.",
+  "conferencia_gabarito": "Gabarito de respostas esperadas divulgado no dia da prova (preliminar). Não achei edital de recursos do acesso direto 2026; o de 'Especialidades clínicas' não se aplica.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-unicamp-2026/prova-manha-tarde.pdf",
+    "estudo-rj/provas-similares/acesso-unicamp-2026/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 1,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Herpes-zóster torácico em diabético: antiviral oral",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "aciclovir ou valaciclovir VO",
+      "anulada": false,
+      "igual_uff": 42
+    },
+    {
+      "n": 22,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Infecção grave de partes moles com choque em criança: S. pyogenes",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "Streptococcus pyogenes",
+      "anulada": false,
+      "igual_uff": 6,
+      "obs": "fronteira Pediatria/Infectologia (celulite/fasceíte com choque tóxico)"
+    },
+    {
+      "n": 29,
+      "assunto": "Genodermatoses e Dermatologia pediátrica",
+      "subassunto": "Eritema tóxico neonatal: diagnóstico por foto",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "facil",
+      "gabarito": "eritema tóxico neonatal",
+      "anulada": false
+    },
+    {
+      "n": 49,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Dermatite de contato ocupacional nas mãos: teste de contato confirma",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "teste de contato (patch test)",
+      "anulada": false,
+      "igual_uff": 3
+    },
+    {
+      "n": 99,
+      "assunto": "Hanseníase",
+      "subassunto": "Lesões infiltradas difusas e baciloscopia positiva na biópsia: forma virchowiana",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "virchowiana",
+      "anulada": false,
+      "igual_uff": 12
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (2 cadernos de 50, manhã e tarde, com todas as áreas misturadas)": 95
+  },
+  "estilo": "Formato único entre as grandes: respostas curtas escritas (não há alternativas), com imagem em muitas questões (foto de pele, histologia, radiograma). Dermatologia aparece em toda a prova, como zóster, dermatite de contato, hanseníase com foto e histologia, lesão neonatal com foto; exige nomear o diagnóstico, o agente ou o exame, sem pista de alternativa.",
+  "obs": "gabarito é texto de resposta esperada, não letra. Não incluídas: Q14 (profundidade de queimadura), Q55 (paracoccidioidomicose com insuficiência adrenal: pergunta hormonal), Q56 (prurido em colangite biliar primária), Q80 (sífilis congênita: conduta no RN, Pediatria), Q83 (candidíase vulvovaginal)."
+}

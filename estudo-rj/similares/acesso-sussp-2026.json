@@ -1,0 +1,52 @@
+{
+  "id": "acesso-sussp-2026",
+  "frente": "acesso",
+  "instituicao": "SUS-SP (Secretaria de Estado da Saúde de São Paulo), Seleção Pública para Residência Médica 2026",
+  "uf": "SP",
+  "banca": "VUNESP",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ2Mw%3d%3d",
+  "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ0OA%3d%3d",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://documento.vunesp.com.br/documento/stream/NzU5MTQ4OA%3d%3d",
+  "selo": "oficial",
+  "onde_achou": "vunesp.com.br/SESA2504 (Editais e Documentos); lido no navegador embutido porque o servidor de documentos da VUNESP bloqueia download automatizado",
+  "conferencia_gabarito": "Gabarito de divulgação à imprensa (prova de 14/12/2025) + Edital de Divulgação da Análise de Recurso contra o Gabarito: anuladas Q4, Q21, Q23 e Q36 (versão 1); nenhuma alteração de letra. As duas questões de Dermatologia mantiveram a resposta.",
+  "arquivos_locais": [],
+  "questoes_derm": [
+    {
+      "n": 42,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Molusco contagioso em criança: diagnóstico e conduta expectante",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 42
+    },
+    {
+      "n": 50,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Síndrome da pele escaldada estafilocócica × impetigo bolhoso e escarlatina",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 6
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 20,
+    "Cirurgia": 20,
+    "Pediatria": 18,
+    "Ginecologia e Obstetrícia": 20,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "Casos clínicos objetivos com 5 alternativas, blocos de 20 questões por área impressos no caderno. Dermatologia só na Pediatria, como descrição morfológica precisa da lesão (pápula umbilicada, bolhas rotas periorais em criança toxemiada) sem foto, cobrando diagnóstico diferencial entre entidades parecidas.",
+  "obs": "PDF não salvo localmente: documento.vunesp.com.br responde 'Access Denied' a curl/WebFetch; o caderno foi lido pelo navegador embutido (texto extraído com pdf.js). Não incluídas: Q18 (herpes simples como reconstituição imune em TARV), Q21 (erisipela só como cenário de pneumonia nosocomial; anulada), Q32 (doença pilonidal), Q84 (exposição de gestante à varicela: profilaxia com imunoglobulina), Q100 (sífilis congênita como falha de sistemas de informação)."
+}

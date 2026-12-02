@@ -1,0 +1,152 @@
+{
+  "id": "acesso-usprp-2026",
+  "frente": "acesso",
+  "instituicao": "Hospital das Clínicas da FMRP-USP (USP Ribeirão Preto), Residência Médica 2026, acesso direto",
+  "uf": "SP",
+  "banca": "COREME do HCFMRP-USP (banca própria)",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/21103847/USP-RP-SP-2026-Objetiva.pdf",
+  "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/21103847/USP-RP-SP-2026-Objetiva.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Medway (página 'Prova de residência médica e gabarito da USP-RP 2026'): caderno redigitado com fotos e gabarito ao fim. O HCFMRP publica gabaritos em extranet.hcrp.usp.br, mas não achei o de 2026 nem o caderno oficial.",
+  "conferencia_gabarito": "Gabarito da cópia Medway, sem indicação de preliminar/definitivo; não conferido com documento oficial.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-usprp-2026/prova-e-gabarito-medway.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 9,
+      "assunto": "Câncer de pele não melanoma",
+      "subassunto": "Úlcera de Marjolin: tumor sobre cicatriz de queimadura antiga, por foto",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 22
+    },
+    {
+      "n": 18,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Gangrena de Fournier com piora após desbridamento: reabordagem cirúrgica",
+      "cobranca": "conduta-tratamento",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "fasceíte necrosante; fronteira com Cirurgia"
+    },
+    {
+      "n": 32,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sarampo com Koplik e exantema craniocaudal por fotos: vitamina A",
+      "cobranca": "conduta-tratamento",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira Pediatria/MFC"
+    },
+    {
+      "n": 36,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis latente tardia (VDRL 1:2): penicilina benzatina 3 doses",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 40,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Loxoscelismo cutâneo: lesão necrótica após mexer em entulho, por foto",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "acidente por animal peçonhento (aranha-marrom)"
+    },
+    {
+      "n": 42,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Púrpura de Henoch-Schönlein com bolhas hemáticas: rastrear intussuscepção",
+      "cobranca": "exame-complementar",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 44
+    },
+    {
+      "n": 46,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Escarlatina: exantema áspero com sinal de Pastia, penicilina benzatina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 6,
+      "obs": "exantema infeccioso pediátrico"
+    },
+    {
+      "n": 58,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Herpes neonatal com vesículas e apneia: história materna de lesão genital",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "fronteira Neonatologia"
+    },
+    {
+      "n": 81,
+      "assunto": "Hanseníase",
+      "subassunto": "Eritema nodoso hansênico com febre e alteração sensitiva, por foto",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 13
+    },
+    {
+      "n": 84,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Eczema facial que piora com perfume: teste de contato",
+      "cobranca": "exame-complementar",
+      "imagem": true,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 3
+    },
+    {
+      "n": 85,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Intertrigo inguinal em diabética usando corticoide: pseudo-hifas no KOH",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 8,
+      "obs": "diferencial com eritrasma (Wood coral), psoríase invertida e dermatite de contato"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (100 questões com Clínica, Cirurgia, Pediatria, GO e MFC sem divisão impressa na cópia)": 89
+  },
+  "estilo": "Casos clínicos com foto em grande parte das questões de Dermatologia, 4 alternativas. A banca do HCFMRP põe Dermatologia em todas as áreas (Clínica, Cirurgia, Pediatria, MFC) e cobra o passo seguinte ao diagnóstico visual: exame complementar (patch test, KOH, Wood, histologia), conduta ou complicação. É a prova de acesso direto com mais Dermatologia e mais imagem entre as de SP.",
+  "obs": "Prova de 2025 para ingresso em 2026. Não incluídas: Q20 (prolapso hemorroidário), Q49 (anafilaxia por picada de inseto), Q67 (síndrome geniturinária da menopausa)."
+}

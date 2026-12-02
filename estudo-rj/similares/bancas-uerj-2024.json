@@ -1,0 +1,78 @@
+{
+ "id": "bancas-uerj-2024",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2024,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 100,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/170035953370693964d0b8391f5e5029ba80cbee78e7ee39a/571175591.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/170036188730786134d0b8391f5e5029ba80cbee78e7ee39a/343839097.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/170186794422906184d0b8391f5e5029ba80cbee78e7ee39a/1290307710.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2024)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso anulou Q46 e Q84; nenhuma de Dermatologia.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2024/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2024/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2024/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 2,
+   "assunto": "Hanseníase",
+   "subassunto": "Hanseníase: classificação operacional e esquema de tratamento",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "C",
+   "anulada": false,
+   "obs": "Bloco de Clínica Médica. Enunciado diz 'segundo Harrison (2022)': gabarito = paucibacilar com rifampicina e dapsona por 6 meses, diferente da PQT-U de 3 drogas do Ministério da Saúde. Mesmo tema da UFF Q12, ponto diferente."
+  },
+  {
+   "n": 13,
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "subassunto": "FAN nucleolar: esclerose sistêmica (Raynaud, espessamento cutâneo)",
+   "cobranca": "exame-complementar",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "C",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Bloco de Clínica Médica (reumatologia)."
+  },
+  {
+   "n": 78,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Sarampo: manchas de Koplik, descamação furfurácea e complicações",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Bloco de Pediatria; exantema descrito, pergunta pelos outros sinais."
+  },
+  {
+   "n": 80,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Infecções congênitas: pênfigo palmoplantar na sífilis congênita e outros achados",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "D",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. A alternativa de pele é verdadeira; a resposta é a falsa (CMV com persistência do canal arterial)."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 18,
+  "Cirurgia": 20,
+  "Ginecologia e Obstetrícia": 20,
+  "Pediatria": 18,
+  "Medicina de Família e Comunidade": 20
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2024; caderno publicado em 19/11/2023. Fora da conta: Q7 (endocardite com nódulos de Osler: o achado de pele não é necessário), Q45 (acantose em SOP, distrator), Q72 (anafilaxia por amendoim). outras_disciplinas já descontam as questões de Dermatologia da área de origem."
+}

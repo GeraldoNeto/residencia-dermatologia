@@ -1,0 +1,67 @@
+{
+  "id": "acesso-pucsp-2024",
+  "frente": "acesso",
+  "instituicao": "Pontifícia Universidade Católica de São Paulo (PUC-SP), Residência Médica 2024 (Sorocaba)",
+  "uf": "SP",
+  "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+  "ano": 2024,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 75,
+  "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2024/abad/gabarito-e-provas/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2024-A4-v2.pdf",
+  "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2024/abad/gabarito-e-provas/1-AREA-BASICA-ACESSO-DIRETO-RM2024-Alterado.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "site do Nucvest (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito 'alterado' (prova de 20/11/2023), com anuladas Q13, Q42 e Q56, o que indica versão após recursos; o documento não diz 'definitivo'. Nenhuma questão de Dermatologia anulada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-pucsp-2024/prova.pdf",
+    "estudo-rj/provas-similares/acesso-pucsp-2024/gabarito-alterado.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 15,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis secundária por foto palmar: evolução, notificação, sorologia e parceria",
+      "cobranca": "conduta-tratamento",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 37,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Doença mão-pé-boca: agente pelo padrão vesicular palmoplantar e oral",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    },
+    {
+      "n": 65,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Condiloma acuminado vulvar: tratamento com imiquimode",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "bloco de GO"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 14,
+    "Cirurgia": 15,
+    "Pediatria": 14,
+    "Medicina Preventiva e Social": 15,
+    "Ginecologia e Obstetrícia": 14
+  },
+  "estilo": "Formato menor (75 questões, 15 por área), 4 alternativas, perguntas diretas. Dermatologia com foto clínica de sífilis secundária e diagnóstico de lesões genitais e exantemas, sempre no nível do generalista.",
+  "obs": "O PDF usa fonte com codificação deslocada; o texto foi decodificado por script e as questões de Dermatologia foram conferidas nas páginas renderizadas. Divisão por área no gabarito (Clínica 1–15, Cirurgia 16–30, Pediatria 31–45, Preventiva 46–60, GO 61–75). Não incluída: Q39 (síndrome hemolítico-urêmica com manchas roxas)."
+}

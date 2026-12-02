@@ -177,6 +177,8 @@ const dados = {
     n: s.n, anos: s.anos, recorrencia: +s.recorrencia.toFixed(2), tendencia: s.tendencia, dificil: s.difPct == null ? null : +s.difPct.toFixed(2), imagem: s.imagem,
     porInst: s.porInst, porProva: Object.fromEntries(Object.entries(s.porProva).map(([k, v]) => [k, +v.toFixed(5)])), edital: s.edital, subs: s.subTop})),
   anos_analisados: anosOrd,
+  // provas parecidas (gerado por similares.js); a página mostra na aba Treino extra
+  similares: fs.existsSync(R('similares-dados.json')) ? JSON.parse(fs.readFileSync(R('similares-dados.json'), 'utf8')) : null,
   avisos,
 };
 fs.writeFileSync(R('dados-estudo.json'), JSON.stringify(dados, null, 1));

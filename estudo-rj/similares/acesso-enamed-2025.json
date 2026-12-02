@@ -1,0 +1,52 @@
+{
+  "id": "acesso-enamed-2025",
+  "frente": "acesso",
+  "instituicao": "Exame Nacional de Avaliação da Formação Médica (Enamed) / ENARE",
+  "uf": "BR",
+  "banca": "INEP (Ministério da Educação)",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf",
+  "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+  "selo": "oficial",
+  "onde_achou": "site do INEP (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito definitivo v2 (após nota de retificação do Inep): anuladas/excluídas Q2, Q7, Q9, Q10, Q40, Q43, Q76, Q88, Q100; nenhuma é de Dermatologia.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-enamed-2025/prova-caderno1.pdf",
+    "estudo-rj/provas-similares/acesso-enamed-2025/gabarito-caderno1-v2.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 5,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Esporotricose após arranhadura de gato: diagnóstico histológico e itraconazol",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 15
+    },
+    {
+      "n": 70,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose em surto prisional: tratamento coletivo simultâneo e notificação",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 41,
+      "obs": "cenário de Saúde Coletiva"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (prova sem divisão por área)": 98
+  },
+  "estilo": "Mesmo formato do Enamed 2026: casos de atenção primária, 4 alternativas. Dermatologia com raciocínio de generalista: lesão após arranhadura de gato com histologia (corpos asteroides) e manejo coletivo de surto de escabiose.",
+  "obs": "O PDF tem fonte sem mapa de caracteres; o texto foi decodificado pela tabela de glifos da Calibri para a leitura. Não incluída: Q34 (sensibilidade/especificidade de teste de triagem de hanseníase, pura bioestatística)."
+}

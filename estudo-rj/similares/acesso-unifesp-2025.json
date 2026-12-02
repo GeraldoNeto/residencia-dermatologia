@@ -1,0 +1,62 @@
+{
+  "id": "acesso-unifesp-2025",
+  "frente": "acesso",
+  "instituicao": "Universidade Federal de São Paulo (UNIFESP/EPM), Residência Médica 2025, 1ª fase acesso direto",
+  "uf": "SP",
+  "banca": "COREME/UNIFESP (banca própria)",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150008/UNIFESP-2025-r1.pdf",
+  "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150008/UNIFESP-2025-r1.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Medway (cópia redigitada com gabarito ao fim); oficial só na área do candidato da COREME/UNIFESP",
+  "conferencia_gabarito": "Gabarito da cópia Medway marca Q42 e Q60 como anuladas e Q78 com duas respostas (indica versão pós-recursos). Q42 é cópia literal da Q40 (SSJ por carbamazepina) e foi anulada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-unifesp-2025/prova-e-gabarito-medway.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 35,
+      "assunto": "Hanseníase",
+      "subassunto": "Eritema nodoso hansênico com neurite em multibacilar: manter PQT, prednisona e talidomida",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 13
+    },
+    {
+      "n": 40,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Síndrome de Stevens-Johnson por carbamazepina: 10% de descolamento",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 32
+    },
+    {
+      "n": 42,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Repetição da Q40 (SSJ por carbamazepina)",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": null,
+      "anulada": true,
+      "igual_uff": 32,
+      "obs": "questão duplicada no caderno, anulada"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (sem divisão impressa na cópia)": 97
+  },
+  "estilo": "Casos clínicos curtos e diretos, 4 alternativas, sem divisão de área impressa. Dermatologia entra pela Clínica Médica como farmacodermia grave (DRESS × SSJ × NET, com % de descolamento) e como pele de doença sistêmica ou fotossensibilidade por droga; pergunta de diagnóstico em uma etapa, nível de generalista bem preparado.",
+  "obs": "Ingresso 2025. Não incluídas: Q8 (enxerto de pele em ferida traumática, Cirurgia Plástica), Q56 (balanopostite por dapagliflozina, conduta no diabetes)."
+}

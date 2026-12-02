@@ -1,0 +1,29 @@
+{
+ "id": "pos-uepa-2024",
+ "frente": "pos",
+ "instituicao": "Universidade do Estado do Pará (UEPA), CCBS: Curso de Especialização (lato sensu) em Dermatologia, Belém; Edital nº 16/2024",
+ "uf": "PA",
+ "banca": "banca própria do Serviço de Dermatologia da UEPA (CCBS)",
+ "ano": 2024,
+ "data_prova": "2024-03-11",
+ "ingresso": 2024,
+ "tipo": "pos-dermatologia",
+ "especialidade": "Dermatologia (pós credenciada SBD)",
+ "total_questoes": 50,
+ "fonte_prova": null,
+ "fonte_gabarito": "https://www.uepa.br/sites/default/files/editais/edital162024_gabaritodefinitivo.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.uepa.br/sites/default/files/editais/edital162024_gabaritodefinitivo.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do edital no site da UEPA (https://www.uepa.br/pt-br/content/edital-16-2024)",
+ "conferencia_gabarito": "Só o gabarito definitivo após recursos (15/03/2024) está publicado; não há preliminar nem caderno para comparar.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/pos-uepa-2024/gabarito-definitivo-2024_uepa.pdf",
+  "estudo-rj/provas-similares/pos-uepa-2024/edital-16-2024_uepa.pdf"
+ ],
+ "gabarito_letras": "1B 2B 3D 4A 5B 6D 7A 8C 9D 10D 11C 12C 13D 14D 15B 16D 17A 18C 19C 20B 21A 22D 23D 24D 25D 26C 27D 28C 29A 30C 31B 32C 33D 34B 35D 36B 37A 38B 39D 40D 41C 42C 43C 44C 45D 46B 47C 48A 49C 50C",
+ "questoes_derm": [],
+ "outras_disciplinas": {},
+ "estilo": "Caderno não publicado. Pelo edital, mesmo formato de 2023: 50 questões objetivas de Dermatologia, prova de 4 horas no auditório da Dermatologia da UEPA.",
+ "obs": "Sem caderno: não dá para classificar. O boletim de questões não foi anexado à página do edital (testados os nomes de arquivo do padrão de 2023, todos 404) e não há captura no Internet Archive. A seleção de 2025 (Edital nº 09/2025, de 05/02/2025; prova no fim de fevereiro de 2025, data exata ilegível no cronograma) não tem nem gabarito nem caderno na página (https://www.uepa.br/pt-br/content/edital-9-2025). Contato do curso: posdermatoluepa@gmail.com."
+}

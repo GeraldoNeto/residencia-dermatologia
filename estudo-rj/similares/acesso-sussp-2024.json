@@ -1,0 +1,55 @@
+{
+  "id": "acesso-sussp-2024",
+  "frente": "acesso",
+  "instituicao": "SUS-SP (Secretaria de Estado da Saúde de São Paulo), Seleção Pública para Residência Médica 2024",
+  "uf": "SP",
+  "banca": "Instituto Quadrix",
+  "ano": 2024,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2023/12/100-121_ACESSO_DIRETO_Selecao_Publica_RM-2024_SES-SP_SUS-SP.pdf",
+  "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
+  "selo": "secundaria",
+  "onde_achou": "cópia dos documentos oficiais (caderno Quadrix e gabarito definitivo da SES-SP) hospedada no portal Estratégia MED; o site da Quadrix não mantém o arquivo",
+  "conferencia_gabarito": "Gabarito definitivo (prova de 16/12/2023): anuladas Q12, Q24, Q28, Q54, Q81; Q42 alterada para C e Q77 para D. Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-sussp-2024/prova.pdf",
+    "estudo-rj/provas-similares/acesso-sussp-2024/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 13,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Exantema por fenitoína: critérios de DRESS × SSJ/NET",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 32
+    },
+    {
+      "n": 25,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Condiloma acuminado: indicação e contraindicações da podofilina 25%",
+      "cobranca": "farmacologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "questão do bloco de Cirurgia (proctologia)"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 19,
+    "Cirurgia": 19,
+    "Pediatria": 20,
+    "Ginecologia e Obstetrícia": 20,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "Quadrix: 5 alternativas, muitas questões em formato 'assinale a correta' com afirmativas longas, situação hipotética curta e imagens de ECG/ultrassom. Dermatologia aparece como farmacodermia (alternativas que testam definição de DRESS e o limite de 30% da NET) e tratamento de IST; cobra definição de livro.",
+  "obs": "Áreas impressas no caderno (20 questões cada). O texto do caderno sai em duas colunas embaralhadas; posições conferidas pelo layout. Não incluídas: Q14 (pele escurecida em hemocromatose, questão de Hepatologia), Q18 (rash malar só como dado de LES), Q53 (vacinas do PNI)."
+}

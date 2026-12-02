@@ -1,0 +1,78 @@
+{
+  "id": "acesso-enare-2024",
+  "frente": "acesso",
+  "instituicao": "Exame Nacional de Residência (ENARE) 2024/2025, acesso direto",
+  "uf": "BR",
+  "banca": "FGV (FGV Conhecimento) para a EBSERH",
+  "ano": 2024,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/133876/fgv-2024-ebserh-acesso-direto-prova.pdf",
+  "fonte_gabarito": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
+  "selo": "secundaria",
+  "onde_achou": "Caderno tipo 1 (ADAceDirT01, PDF original da FGV) em cópia do QConcursos; gabarito definitivo de 28/11/2024 em cópia do Medprovas (documento com cabeçalho oficial da EBSERH); comunicado oficial de retificação no gov.br/hubrasil (anexos-residencia-medica/Comunicadoanulacaomedica_retiricado.pdf). Não achei o caderno nem o gabarito no gov.br.",
+  "conferencia_gabarito": "Gabarito definitivo de 28/11/2024, depois retificado pela FGV anulando a Q16 do tipo 1 (Clínica Médica, não é de Dermatologia). Nenhuma questão de Dermatologia anulada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-enare-2024/prova-tipo1-qconcursos.pdf",
+    "estudo-rj/provas-similares/acesso-enare-2024/gabarito-definitivo-medprovas.pdf",
+    "estudo-rj/provas-similares/acesso-enare-2024/comunicado-anulacao-retificado.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 4,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Herpes-zóster facial em lúpus imunossuprimido: internação, isolamento e aciclovir venoso",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 42
+    },
+    {
+      "n": 11,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Alopurinol, exantema, eosinofilia, linfonodos e hepatite: DRESS",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 32
+    },
+    {
+      "n": 21,
+      "assunto": "Melanoma",
+      "subassunto": "Lesão acastanhada irregular ulcerada com linfonodo axilar: melanoma, excisão e linfonodo",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 24
+    },
+    {
+      "n": 43,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Exantema súbito: exantema após defervescência no lactente",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "E",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira Pediatria"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 18,
+    "Cirurgia": 19,
+    "Pediatria": 19,
+    "Ginecologia e Obstetrícia": 20,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "FGV: casos longos e ricos em dados, 5 alternativas longas (frases inteiras, várias condutas combinadas). Dermatologia em casos clássicos bem descritos (DRESS por alopurinol, zóster no imunossuprimido, melanoma com linfonodo, exantema súbito), sem foto; a dificuldade está em descartar alternativas parcialmente certas.",
+  "obs": "Blocos pela ordem do caderno (Clínica 1–20, Cirurgia 21–40, Pediatria 41–60, GO 61–80, Preventiva 81–100; cabeçalhos impressos até GO). Não incluídas: Q5 (POEMS com lesões hipercrômicas como dado acessório), Q18 (leptospirose com exantema), Q22 (CEC de língua, cabeça e pescoço), Q82 (rubéola, confirmação laboratorial na vigilância), Q100 (difteria, vacinação)."
+}

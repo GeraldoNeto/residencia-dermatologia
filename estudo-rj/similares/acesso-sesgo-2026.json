@@ -1,0 +1,145 @@
+{
+  "id": "acesso-sesgo-2026",
+  "frente": "acesso",
+  "instituicao": "Secretaria de Estado da Saúde de Goiás (COREME SES-GO), Residência Médica 2026",
+  "uf": "GO",
+  "banca": "Instituto Verbena / UFG",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf",
+  "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
+  "selo": "oficial",
+  "onde_achou": "sistema do Instituto Verbena/UFG; link já guardado em dados/fase3",
+  "conferencia_gabarito": "Gabarito final tipo A (16/12/2025): anuladas Q10, Q16, Q49, Q71, Q80. Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-sesgo-2026/prova-tipoA.pdf",
+    "estudo-rj/provas-similares/acesso-sesgo-2026/gabarito-final-tipoA.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 20,
+      "assunto": "Tumores benignos e Lesões pré-malignas",
+      "subassunto": "Pápulas verrucosas acastanhadas benignas no idoso: ceratose seborreica",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false
+    },
+    {
+      "n": 21,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Onicomicose por T. rubrum em uso de estatina e colchicina: terbinafina",
+      "cobranca": "farmacologia",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 8
+    },
+    {
+      "n": 22,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Varicela pela evolução em surtos: idade da vacina no calendário",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "reconhecer varicela pelo exantema é o 1º passo; resposta é calendário vacinal; fronteira Pediatria"
+    },
+    {
+      "n": 40,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Úlcera genital indolor granulomatosa sem adenopatia: donovanose",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false
+    },
+    {
+      "n": 64,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose em criança >15 kg: ivermectina oral",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 41
+    },
+    {
+      "n": 65,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Pediculose do couro cabeludo: o que são lêndeas",
+      "cobranca": "semiologia-epônimo",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false
+    },
+    {
+      "n": 66,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Pediculose: remoção mecânica como tratamento mais eficaz",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false
+    },
+    {
+      "n": 67,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Larva migrans cutânea em criança: tiabendazol tópico",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false
+    },
+    {
+      "n": 68,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Tungíase extensa em criança: ivermectina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false
+    },
+    {
+      "n": 75,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "RN de mãe adequadamente tratada para sífilis, VDRL negativo: seguimento",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "sífilis congênita, fronteira com Pediatria"
+    },
+    {
+      "n": 77,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis na gestante: penicilina benzatina",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "fronteira com Obstetrícia"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (prova sem divisão por área; Clínica, Cirurgia, Pediatria, GO e Saúde Coletiva intercaladas)": 89
+  },
+  "estilo": "Perguntas curtas e diretas, muitas sem caso clínico ('Qual é o tratamento de escolha...'), 4 alternativas. Em 2026 a banca pôs uma sequência de Dermatologia pediátrica de ectoparasitoses (escabiose, piolho, larva migrans, tungíase) e cobrou interação medicamentosa no tratamento da onicomicose.",
+  "obs": "Texto em duas colunas; numeração conferida por extração em coluna. Não incluídas: Q47 (hanseníase, só organização da rede/APS), Q76 (calendário de consultas oftalmológicas e audiológicas na sífilis congênita), Q38 (acne como dado para escolher contraceptivo)."
+}

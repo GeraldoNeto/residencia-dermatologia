@@ -1,0 +1,63 @@
+{
+  "id": "acesso-unifesp-2026",
+  "frente": "acesso",
+  "instituicao": "Universidade Federal de São Paulo (UNIFESP/EPM), Residência Médica 2026, 1ª fase acesso direto",
+  "uf": "SP",
+  "banca": "COREME/UNIFESP (banca própria)",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150021/UNIFESP-SP-2026-r1.pdf",
+  "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150021/UNIFESP-SP-2026-r1.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "secundaria",
+  "onde_achou": "Medway (página 'Confira as últimas provas e gabaritos da UNIFESP'); caderno redigitado pelo cursinho com gabarito ao fim. O gabarito oficial fica na área do candidato da COREME/UNIFESP (site.unifesp.br/coreme), não aberta.",
+  "conferencia_gabarito": "Gabarito da cópia Medway (traz Q53, Q55 e Q100 com duas respostas, o que sugere versão pós-recursos), não conferido com documento oficial.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-unifesp-2026/prova-e-gabarito-medway.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 22,
+      "assunto": "Manifestações cutâneas de doenças sistêmicas",
+      "subassunto": "Pelagra no etilista: dermatite fotoexposta com bolhas, diarreia e confusão",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 47,
+      "obs": "deficiência nutricional (niacina)"
+    },
+    {
+      "n": 31,
+      "assunto": "Fotobiologia e Cosmiatria",
+      "subassunto": "Fototipo I com queratoses e eritema fotoexposto: suspender hidroclorotiazida",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "igual_uff": 48,
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "fotossensibilidade por droga e risco de câncer de pele"
+    },
+    {
+      "n": 39,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "DRESS por carbamazepina: exantema, edema facial e linfonodomegalia",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 32
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (100 questões de Clínica, Cirurgia, Pediatria, GO e Preventiva sem divisão impressa na cópia)": 97
+  },
+  "estilo": "Casos clínicos curtos e diretos, 4 alternativas, sem divisão de área impressa. Dermatologia entra pela Clínica Médica como farmacodermia grave (DRESS × SSJ × NET, com % de descolamento) e como pele de doença sistêmica ou fotossensibilidade por droga; pergunta de diagnóstico em uma etapa, nível de generalista bem preparado.",
+  "obs": "Ingresso 2026, prova de 30/11/2025. Não incluídas: Q45 (carcinoma escamoso de vulva, conduta ginecológica), Q58 (PrEP em gestante com sífilis prévia), Q97 (anafilaxia por leite)."
+}

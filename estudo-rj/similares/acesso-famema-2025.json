@@ -1,0 +1,48 @@
+{
+  "frente": "acesso",
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "arquivos_locais": [],
+  "id": "acesso-famema-2025",
+  "instituicao": "Faculdade de Medicina de Marília (FAMEMA), Residência Médica 2025, áreas básicas e acesso direto",
+  "uf": "SP",
+  "banca": "VUNESP",
+  "ano": 2025,
+  "total_questoes": 100,
+  "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NjYzOTYyMw%3d%3d",
+  "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NjYzOTYxOA%3d%3d",
+  "onde_achou": "link oficial já guardado em dados/fase3; lido no navegador embutido",
+  "conferencia_gabarito": "Gabarito divulgado antes dos recursos (prova de 08/12/2024); análise de recursos não conferida.",
+  "questoes_derm": [
+    {
+      "n": 42,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Doenças exantemáticas: diferenciais (Kawasaki, sarampo com Koplik, exantema súbito)",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico"
+    },
+    {
+      "n": 54,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Úlcera genital: manejo sindrômico do Ministério da Saúde",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 7
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (sem divisão impressa)": 98
+  },
+  "estilo": "VUNESP para a FAMEMA (Marília): casos clínicos médios, 4 alternativas, sem divisão de área impressa. Dermatologia de generalista: dermatite atópica e de contato, herpes neonatal, exantemas e IST; aparece também como pergunta de vigilância (notificação de dermatose ocupacional).",
+  "obs": "PDF não salvo localmente: documento.vunesp.com.br responde 'Access Denied' a curl/WebFetch; caderno e gabarito lidos no navegador embutido (texto extraído com pdf.js). Não incluídas: Q33 (prova do laço na dengue), Q78 (vacinas contra IST), Q80 (geo-helmintíases)."
+}

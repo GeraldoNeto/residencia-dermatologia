@@ -1,0 +1,45 @@
+{
+  "id": "acesso-amp-2026",
+  "frente": "acesso",
+  "instituicao": "Associação Médica do Paraná (AMP), Exame AMP 2026 (prova geral, ciclo 2027; HDS, UNIOESTE, HNSG, Santa Casa de Curitiba e outros)",
+  "uf": "PR",
+  "banca": "Associação Médica do Paraná (banca própria)",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf",
+  "fonte_gabarito": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/gabarito-oficial-2026_1793890235.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/gabarito-oficial-2026_1793890235.pdf",
+  "selo": "oficial",
+  "onde_achou": "site da AMP (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito oficial pós-recursos (imagem escaneada, lida na página renderizada). Q90, Q92, Q93 e Q94 marcadas com X vermelho (anuladas); a única questão de Dermatologia (Q92, sífilis) foi ANULADA, provavelmente porque o caderno juntou o enunciado de outra questão no meio dela.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-amp-2026/prova-geral.pdf",
+    "estudo-rj/provas-similares/acesso-amp-2026/gabarito-oficial.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 92,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Gestante com VDRL 1:2 no pré-natal: cicatriz sorológica × tratar",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": true,
+      "igual_uff": 7,
+      "obs": "anulada (X no gabarito oficial); bloco de Atenção Primária"
+    }
+  ],
+  "outras_disciplinas": {
+    "Pediatria": 20,
+    "Ginecologia e Obstetrícia": 20,
+    "Clínica Médica": 20,
+    "Cirurgia": 20,
+    "Medicina Preventiva e Social / APS": 19
+  },
+  "estilo": "Banca própria da AMP: 5 alternativas, muitas questões de afirmativas V/F e 'assinale a correta' em formato de revisão de livro (cita Sabiston). Dermatologia praticamente ausente: nenhuma questão de lesão de pele; o tema aparece só como detalhe (urticária na anafilaxia, isotretinoína em item de dislipidemia).",
+  "obs": "Sem divisão impressa; contagem por blocos conferida pelo conteúdo (Pediatria 1–20, GO 21–40, Clínica 41–60, Cirurgia 61–80, APS/Preventiva 81–100). Não incluídas: Q2 (anafilaxia ao ovo com urticária: conduta é adrenalina), Q55 (item sobre isotretinoína e HDL dentro de questão de dislipidemia), Q12 (febre sem sinais localizatórios)."
+}

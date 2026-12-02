@@ -1,0 +1,58 @@
+{
+ "id": "bancas-ufrj-2025",
+ "frente": "bancas",
+ "instituicao": "Universidade Federal do Rio de Janeiro (HUCFF/UFRJ), prova unificada com CGABEG, CSEGSF, HAAF, HCA, HCE (Hospital Central do Exército) e HFAG",
+ "uf": "RJ",
+ "banca": "Coordenação de Atividades Educacionais do HUCFF/UFRJ (banca própria da UFRJ)",
+ "ano": 2024,
+ "ingresso": 2025,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto (Quadro I - Prova de Conhecimentos Médicos Gerais)",
+ "total_questoes": 150,
+ "fonte_prova": "https://www.residencia.ufrj.br/images/2025/conhecimentos_compressed.pdf",
+ "fonte_gabarito": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
+ "selo": "oficial",
+ "onde_achou": "residencia.ufrj.br (site oficial recusando conexão em 02/12/2026; arquivos baixados da cópia do Internet Archive de 16/01/2025)",
+ "conferencia_gabarito": "O arquivo se intitula 'Gabarito Definitivo'; anula 8 e 75, o que bate com o 'Resultado Definitivo dos Recursos' (images/2025/RECURSOS_2025_.pdf). Nenhum recurso em questão de Dermatologia. O gabarito preliminar não foi localizado.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-ufrj-2025/prova-conhecimentos-gerais-quadro-I-2025.pdf",
+  "estudo-rj/provas-similares/bancas-ufrj-2025/gabarito-definitivo-quadro-I-2025.pdf",
+  "estudo-rj/provas-similares/bancas-ufrj-2025/resultado-definitivo-recursos-2025.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 117,
+   "assunto": "Micoses superficiais e profundas",
+   "subassunto": "Tinha do couro cabeludo microspórica: griseofulvina após falha da terbinafina",
+   "cobranca": "conduta-tratamento",
+   "imagem": true,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "igual_uff": 8,
+   "obs": "Pediatria com foto clínica. Repete um tema relatado pelas aprovadas (microspórica x tricofítica; griseofulvina x terbinafina)."
+  },
+  {
+   "n": 34,
+   "assunto": "Terapêutica dermatológica e Cirurgia",
+   "subassunto": "Lesão por pressão: estadiamento (perda parcial da pele = II)",
+   "cobranca": "semiologia-epônimo",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Limítrofe: questão do bloco de Cirurgia."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 30,
+  "Cirurgia": 30,
+  "Ginecologia e Obstetrícia": 30,
+  "Pediatria": 30,
+  "Medicina Preventiva e Social": 30
+ },
+ "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas). Em Clínica Médica, 17 de 30 são casos clínicos curtos (~250 caracteres) e o resto pergunta direta de fato isolado ('Pode-se afirmar...', 'É contraindicação absoluta...'), 1 no formato de afirmativas e 3 com figura. Pouca Dermatologia: só uma questão clara (foto de tinha do couro cabeludo, conduta).",
+ "obs": "Questões não contadas: 49 (queimadura química, Cirurgia), 102 (anafilaxia com urticas), 104 (exantema no Mycoplasma), 129 (dermatite de contato ocupacional no Sinan), 10 (rubor facial na síndrome carcinoide), 7 (mordedura de cão). A partir do ingresso 2026 a UFRJ passou a selecionar pelo ENARE."
+}

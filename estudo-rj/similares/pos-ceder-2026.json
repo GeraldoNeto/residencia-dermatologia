@@ -1,0 +1,32 @@
+{
+ "id": "pos-ceder-2026",
+ "frente": "pos",
+ "instituicao": "Centro de Estudos Dermatológicos do Recife (CEDER): Processo Seletivo do Curso de Especialização em Dermatologia credenciado pela SBD, ingresso 2026 (CEDER 2026)",
+ "uf": "PE",
+ "banca": "IAUPE Concursos / UPENET (Instituto de Apoio à Fundação Universidade de Pernambuco)",
+ "ano": 2025,
+ "data_prova": "2025-12-21",
+ "ingresso": 2026,
+ "tipo": "pos-dermatologia",
+ "especialidade": "Dermatologia (pós credenciada SBD)",
+ "total_questoes": 50,
+ "fonte_prova": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/CLINICA%20M%C3%89DICA.pdf",
+ "fonte_gabarito": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/GABARITO%20DEFINITIVO.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/GABARITO%20DEFINITIVO.pdf",
+ "gabarito_preliminar_url": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/GABARITO%20PRELIMINAR.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do concurso na UPENET (http://www.upenet.com.br/concursos/2026/26_Ceder/), ligada na página inicial da UPENET; a mesma prova e o mesmo gabarito definitivo (arquivos idênticos, mesmo MD5) estão no QConcursos rotulados 'upenet-iaupe-2025-ceder' (arquivos.qconcursos.com/prova/arquivo_prova/149241/...)",
+ "conferencia_gabarito": "Preliminar x definitivo: 6 letras trocadas (Q3 D→C, Q5 B→D, Q6 E→B, Q7 B→E, Q22 E→C, Q23 C→E), aparentemente por troca de ordem das alternativas na correção; nenhuma anulada. Nenhuma questão de Dermatologia na prova.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/pos-ceder-2026/prova-clinica-medica_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2026/gabarito-preliminar_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2026/gabarito-definitivo_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2026/edital_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2026/comunicado-01-conteudo_upenet.pdf"
+ ],
+ "questoes_derm": [],
+ "outras_disciplinas": {"Clínica Médica": 50},
+ "estilo": "Mesma banca e mesmo molde do ano anterior: 50 questões de Clínica Médica, 5 alternativas, sem imagem, casos clínicos com sinais vitais e exames, perguntando conduta imediata, exame confirmatório ou a alternativa INCORRETA. Enunciados mais longos e com mais dados laboratoriais que em 2025. Repetiu temas do ano anterior: pancreatite, ITU, hipercalcemia da malignidade, câncer colorretal, ICFEP, DPOC, asma, LES (EULAR/ACR 2019), gota, dengue, leptospirose, mononucleose, cetoacidose, anafilaxia.",
+ "obs": "Zero questões de Dermatologia. A Q20 (LES) traz rash malar no caso, mas a resposta (biópsia renal não é obrigatória) não exige conhecimento dermatológico; a Q26 (mononucleose com exantema após amoxicilina) pergunta o exame confirmatório; a Q5 é anafilaxia por contraste. O comunicado nº 01 (18/12/2025) tirou o conteúdo de SUS. Prova aplicada em 21/12/2025, recursos 22–23/12, definitivo em 05/01/2026. Inscrição R$ 900, 3 vagas."
+}

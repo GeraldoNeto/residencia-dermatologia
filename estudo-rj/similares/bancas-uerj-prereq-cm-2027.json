@@ -1,0 +1,84 @@
+{
+ "id": "bancas-uerj-prereq-cm-2027",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica 2027, pré-requisito em Clínica Médica (R1 dos programas 301–309) e R3 de Clínica Médica (505)",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2027,
+ "tipo": "outra",
+ "especialidade": "Pré-requisito em Clínica Médica (candidatos que já fizeram residência de Clínica Médica)",
+ "total_questoes": 50,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/1f7fb618fe153934ab49914872e58529dcc3ff68179d67ed7b31169f286a1843.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/5395caf9e842db3974cbe3ba737f1f70efbcc0776496add90010e804415f9f70.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/3991c64d1f3a9a314e65cca6d2058ad9dfc11b30cdb6a7981a7d32c32bcc4378.pdf",
+ "selo": "oficial",
+ "onde_achou": "Site do CEPUERJ, página do processo Residência Médica UERJ 2027 (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2027), seção Prova: 'Pré-requisito e R3 - Clínica Médica'",
+ "conferencia_gabarito": "Gabarito pós-recurso dos programas de pré-requisito (o bloco de Clínica Médica é a segunda linha; a primeira é Cirurgia Geral): Clínica Médica sem anuladas e sem trocas.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-prereq-cm-2027/caderno-prerequisito-clinica-medica.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-prereq-cm-2027/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-prereq-cm-2027/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 34,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Artrite gonocócica com lesões papulopustulosas acrais",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "B",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Mesmo caso da Q16 do acesso direto 2025."
+  },
+  {
+   "n": 36,
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "subassunto": "LES com lesões anulares fotoexpostas e artrite: escolha do imunobiológico",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "dificil",
+   "gabarito": "B",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Lesão de lúpus cutâneo subagudo descrita; a pergunta é a conduta no LES."
+  },
+  {
+   "n": 40,
+   "assunto": "Micoses superficiais e profundas",
+   "subassunto": "Fusariose cutânea no neutropênico: lesão necrótica, anfotericina B",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "dificil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Micose oportunista com porta de entrada cutânea; mesmo tema da UFF Q10, ponto diferente."
+  },
+  {
+   "n": 45,
+   "assunto": "Infecções bacterianas",
+   "subassunto": "Angiomatose bacilar no HIV: diferencial com sarcoma de Kaposi",
+   "cobranca": "diagnostico-diferencial",
+   "imagem": false,
+   "nivel": "dificil",
+   "gabarito": "D",
+   "anulada": false
+  },
+  {
+   "n": 46,
+   "assunto": "Linfomas cutâneos e Outros tumores malignos",
+   "subassunto": "Nódulo da irmã Maria José na carcinomatose peritoneal",
+   "cobranca": "semiologia-epônimo",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "C",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Epônimo cutâneo como resposta de caso de ascite."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 45
+ },
+ "estilo": "Mesmo molde do acesso direto, mais longo e mais difícil: 50 questões de Clínica Médica, 4 alternativas, 49 casos clínicos (média de cerca de 700 caracteres, até 1.460) com exames completos e comando de conduta ou diagnóstico; cobra condutas atualizadas (papel do PET-TC na endocardite de valva nativa, belimumabe no LES, antifúngico na fusariose). A pele entra como pista de doença sistêmica ou infecciosa (gonococcemia, lúpus, fusariose, angiomatose bacilar, nódulo da irmã Maria José).",
+ "obs": "Prova de nível R3 de Clínica Médica, da mesma banca da prova de referência da UERJ (35 de Clínica). Útil para treinar o estilo de Clínica da CEPUERJ, mas é mais difícil que um acesso direto. Fora da conta: Q20 (endocardite com nódulos de Osler), Q29 (anemia hemolítica no LES), Q32 (paralisia de Bell sem vesículas). Contagem de Clínica Médica = 50 menos as 5 de Dermatologia."
+}

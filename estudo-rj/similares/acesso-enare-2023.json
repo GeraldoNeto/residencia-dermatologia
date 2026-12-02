@@ -1,0 +1,110 @@
+{
+  "id": "acesso-enare-2023",
+  "frente": "acesso",
+  "instituicao": "Exame Nacional de Residência (ENARE) 2023/2024, 4ª edição, acesso direto (todos os programas)",
+  "uf": "BR",
+  "banca": "Instituto AOCP para a EBSERH",
+  "ano": 2023,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf",
+  "fonte_gabarito": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/gabarito-pre-requisito-ano-adicional-area-de-atuacao-e-acesso-direto.pdf",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "gov.br/hubrasil, ENARE, Edições anteriores > 2023/2024 > Provas > Área Médica",
+  "conferencia_gabarito": "Só o gabarito preliminar (prova 1) está na página de provas; o definitivo não foi localizado nas páginas da edição. Ano = ano de aplicação (edital 03/2023, ingresso 2024).",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-enare-2023/prova-t361-tipo1.pdf",
+    "estudo-rj/provas-similares/acesso-enare-2023/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 6,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Reação de Jarisch-Herxheimer no início do tratamento da sífilis",
+      "cobranca": "farmacologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 10,
+      "assunto": "Hanseníase",
+      "subassunto": "Coloração da baciloscopia na hanseníase: Ziehl-Neelsen",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false
+    },
+    {
+      "n": 38,
+      "assunto": "Melanoma",
+      "subassunto": "Lesão pigmentada suspeita com história familiar: biópsia excisional",
+      "cobranca": "procedimento-cirurgia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 24
+    },
+    {
+      "n": 59,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Exantema súbito: exantema surge quando a febre cede",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira Pediatria"
+    },
+    {
+      "n": 64,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Líquen escleroso vulvar na pós-menopausa: clobetasol",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "obs": "fronteira Ginecologia; líquen escleroso classificado junto às esclerodermias localizadas"
+    },
+    {
+      "n": 69,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis secundária: condiloma plano",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 74,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Herpes genital primário na gestação: esquema de aciclovir",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "fronteira Obstetrícia"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 18,
+    "Cirurgia": 19,
+    "Pediatria": 19,
+    "Ginecologia e Obstetrícia": 17,
+    "Medicina Preventiva e Social / MFC": 20
+  },
+  "estilo": "Instituto AOCP: 5 alternativas, mistura de perguntas diretas de memorização ('qual coloração...', 'é manifestação de...') e casos curtos. Dermatologia frequente (7 questões) mas superficial: sífilis, herpes, hanseníase, exantema súbito, líquen escleroso e biópsia de lesão pigmentada, sem foto e sem epônimo difícil.",
+  "obs": "Blocos impressos no caderno (Clínica 1–20, Cirurgia 21–40, Pediatria 41–60, Obstetrícia/GO 61–80, Preventiva/MFC 81–100). Não incluídas: Q29 (biópsia de lesão de perna por enfermeira, questão ética), Q39 (sarcoma de Kaposi, mas a pergunta é sigilo médico), Q51 (urticária como sintoma de APLV), Q77 (necrose cutânea por varfarina como indicação de investigar trombofilia), Q86 (febre maculosa, notificação)."
+}

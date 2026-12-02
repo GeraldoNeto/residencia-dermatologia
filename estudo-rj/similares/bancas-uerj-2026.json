@@ -1,0 +1,78 @@
+{
+ "id": "bancas-uerj-2026",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2026,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 100,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/3cc9bedb1261fdf43ae83b1a8954bebf3462a20c6859ac644d9e9312d9fc9826.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/ff8c5d9122e1b1e2c1e607802372101232687c89c72ded205740da5a8859db66.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2026)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso anulou Q21, Q33, Q36, Q43, Q69, Q82 e Q92; nenhuma de Dermatologia.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2026/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2026/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2026/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 17,
+   "assunto": "Manifestações cutâneas de doenças sistêmicas",
+   "subassunto": "Colangite biliar primária: prurido, icterícia e hiperpigmentação",
+   "cobranca": "diagnostico",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "D",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Bloco de Clínica Médica."
+  },
+  {
+   "n": 72,
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "subassunto": "Doença de Kawasaki: critérios mucocutâneos e conduta",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Bloco de Pediatria."
+  },
+  {
+   "n": 73,
+   "assunto": "Infecções bacterianas",
+   "subassunto": "Impetigo não bolhoso localizado: mupirocina tópica",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "D",
+   "anulada": false,
+   "obs": "Bloco de Pediatria."
+  },
+  {
+   "n": 74,
+   "assunto": "Infecções bacterianas",
+   "subassunto": "Escarlatina: exantema em lixa e tratamento",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "A",
+   "anulada": false,
+   "obs": "Bloco de Pediatria."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 19,
+  "Cirurgia": 20,
+  "Ginecologia e Obstetrícia": 20,
+  "Pediatria": 17,
+  "Medicina de Família e Comunidade": 20
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2026 (prova no fim de 2025). Fora da conta: Q31 (herpes-zóster só como distrator), Q71 (eritema nodoso como distrator na febre reumática), Q75 (exantema na síndrome inflamatória multissistêmica). outras_disciplinas já descontam as questões de Dermatologia da área de origem."
+}

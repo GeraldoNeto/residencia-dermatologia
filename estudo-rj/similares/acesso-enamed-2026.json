@@ -1,0 +1,62 @@
+{
+  "id": "acesso-enamed-2026",
+  "frente": "acesso",
+  "instituicao": "Exame Nacional de Avaliação da Formação Médica (Enamed) / ENARE",
+  "uf": "BR",
+  "banca": "INEP (Ministério da Educação), prova usada pelo ENARE e por vários PSU como 1ª etapa",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
+  "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
+  "gabarito_tipo": "preliminar",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "site do INEP (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito preliminar do caderno 1; definitivo previsto para 04/12/2026 (ainda não publicado em 02/12/2026).",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-enamed-2026/prova-caderno1.pdf",
+    "estudo-rj/provas-similares/acesso-enamed-2026/gabarito-caderno1-preliminar.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 16,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Exantema súbito: agente pelo exantema que surge após a febre",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    },
+    {
+      "n": 52,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Impetigo não bolhoso periorificial em criança: diagnóstico por foto",
+      "cobranca": "diagnostico",
+      "imagem": true,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 6
+    },
+    {
+      "n": 65,
+      "assunto": "Micoses superficiais e profundas",
+      "subassunto": "Tinea corporis anular: tratamento tópico com azólico",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "igual_uff": 8
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (prova sem divisão por área: Clínica, Cirurgia, GO, Pediatria, Saúde Coletiva/MFC e Saúde Mental misturadas)": 97
+  },
+  "estilo": "Casos clínicos curtos ambientados na atenção primária (UBS), 4 alternativas. Dermatologia aparece como diagnóstico de lesão comum com foto (impetigo) ou conduta de primeira linha (tinha). Cobra o básico do médico generalista, sem epônimos nem detalhe de livro-texto.",
+  "obs": "Caderno 2 traz as mesmas questões em outra ordem; classificado só o caderno 1. Não incluídas: Q5 (dengue com exantema), Q72 (mononucleose com exantema, diagnóstico pela faringite), Q94 (acne como achado em amenorreia)."
+}

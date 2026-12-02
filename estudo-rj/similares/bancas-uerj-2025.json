@@ -1,0 +1,45 @@
+{
+ "id": "bancas-uerj-2025",
+ "frente": "bancas",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2025,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 100,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/173301965438690794d0b8391f5e5029ba80cbee78e7ee39a/766307404.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/173301965438690794d0b8391f5e5029ba80cbee78e7ee39a/765894930.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/173446515942074584d0b8391f5e5029ba80cbee78e7ee39a/706086236.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do processo no site do CEPUERJ (concursos2.php?concurso=S04597), seções Prova e Gabarito (https://www.cepuerj.uerj.br/concursos2.php?concurso=S04597&ano=2025)",
+ "conferencia_gabarito": "Preliminar e pós-recurso guardados. Pós-recurso anulou Q36, Q66 e Q96; nenhuma de Dermatologia.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/bancas-uerj-2025/caderno-acesso-direto.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2025/gabarito-preliminar.pdf",
+  "estudo-rj/provas-similares/bancas-uerj-2025/gabarito-pos-recurso.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 16,
+   "assunto": "Infecções virais e IST",
+   "subassunto": "Gonococcemia disseminada: pústulas e artrite, ceftriaxona",
+   "cobranca": "conduta-tratamento",
+   "imagem": false,
+   "nivel": "facil",
+   "gabarito": "B",
+   "anulada": false,
+   "obs": "Limítrofe: questão de outra área em que o achado de pele ajuda a chegar à resposta. Bloco de Clínica Médica."
+  }
+ ],
+ "outras_disciplinas": {
+  "Clínica Médica": 19,
+  "Cirurgia": 20,
+  "Ginecologia e Obstetrícia": 20,
+  "Pediatria": 20,
+  "Medicina de Família e Comunidade": 20
+ },
+ "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio.",
+ "obs": "Processo de ingresso 2025; caderno publicado em 01/12/2024. Fora da conta: Q2 (rash da febre do Oropouche), Q73 (petéquias em LLA x púrpura de Henoch-Schönlein), Q74 (anafilaxia), Q79 (exantema na síndrome inflamatória multissistêmica). outras_disciplinas já descontam as questões de Dermatologia da área de origem."
+}

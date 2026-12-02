@@ -1,0 +1,96 @@
+{
+  "id": "acesso-hcpa-2025",
+  "frente": "acesso",
+  "instituicao": "Hospital de Clínicas de Porto Alegre (HCPA), Residência Médica 2025",
+  "uf": "RS",
+  "banca": "FUNDMED (Fundação Médica do RS) para o HCPA",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-2025-ACESSO-DIRETO-E-PROVA-DE-AUTOAVALIACAO-1o-EDITAL.pdf",
+  "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+  "selo": "oficial",
+  "onde_achou": "fundmed.org.br/residencias (lista de provas); link já guardado em dados/fase3",
+  "conferencia_gabarito": "Anexo I – Gabarito definitivo (PDF em imagem, lido por renderização): anuladas Q39 e Q50. Nenhuma de Dermatologia afetada.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-hcpa-2025/prova.pdf",
+    "estudo-rj/provas-similares/acesso-hcpa-2025/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 3,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Neurossífilis congênita sem acesso venoso: completar tratamento",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "dificil",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "sífilis congênita, fronteira com Pediatria"
+    },
+    {
+      "n": 35,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis: rastreamento, secundária, tratamento da recente e neuroinvasão",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "C",
+      "anulada": false,
+      "igual_uff": 7
+    },
+    {
+      "n": 52,
+      "assunto": "Melanoma",
+      "subassunto": "Lesão com critérios ABCDE: principal fator de risco (sol)",
+      "cobranca": "epidemiologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false
+    },
+    {
+      "n": 92,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Úlcera genital sem microscopia: abordagem sindrômica (cancroide e sífilis)",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false
+    },
+    {
+      "n": 93,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Dermatite seborreica de face e couro cabeludo: cetoconazol tópico",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false
+    },
+    {
+      "n": 98,
+      "assunto": "Eczemas e Dermatites",
+      "subassunto": "Dermatoses ocupacionais: agente de pérnio, miliária, contato alérgica e irritativa",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 3
+    }
+  ],
+  "outras_disciplinas": {
+    "Pediatria": 19,
+    "Ginecologia e Obstetrícia": 19,
+    "Cirurgia": 19,
+    "Clínica Médica": 20,
+    "Medicina Preventiva e Social": 17
+  },
+  "estilo": "Mesmo padrão FUNDMED: casos de UBS e emergência, 4 alternativas, muitas 'assinale a assertiva correta' e questões de associar colunas. Dermatologia concentrada no bloco de Medicina de Família (dermatite seborreica, úlcera genital, dermatoses ocupacionais), com dose e esquema do Ministério da Saúde.",
+  "obs": "Blocos de 20 sem título, conferidos pelo conteúdo (Pediatria 1–20, GO 21–40, Cirurgia 41–60, Clínica 61–80, Medicina de Família/Preventiva 81–100). Não incluídas: Q18 (eritema marginado na febre reumática; pergunta sobre exames), Q24 (prurido da colestase gestacional sem lesão), Q85 (mpox, só epidemiologia/notificação). O caderno do processo seguinte (gabarito definitivo em 2026/11) não foi publicado na lista de provas da FUNDMED."
+}

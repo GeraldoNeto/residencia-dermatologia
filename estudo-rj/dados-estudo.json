@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01",
+ "gerado_em": "2026-12-02",
  "provas": [
   {
    "inst": "uerj",
@@ -2081,6 +2081,2070 @@
  "anos_analisados": [
   2026
  ],
+ "similares": {
+  "gerado_em": "2026-12-02",
+  "pesos": {
+   "tipo": 0.3,
+   "semelhanca": 0.2,
+   "cobertura": 0.15,
+   "quantidade": 0.15,
+   "atualidade": 0.1,
+   "disponibilidade": 0.1
+  },
+  "total_provas": 51,
+  "total_questoes": 555,
+  "sem_derm": [
+   {
+    "id": "acesso-amp-2026",
+    "instituicao": "AMP (Paraná), residência",
+    "ano": 2026,
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "fonte_prova": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/prova-geral_1793579147.pdf",
+    "fonte_gabarito": "https://cms.amp.org.br/arquivos/bibliotecaarquivos/gabarito-oficial-2026_1793890235.pdf",
+    "obs": "Sem divisão impressa; contagem por blocos conferida pelo conteúdo (Pediatria 1–20, GO 21–40, Clínica 41–60, Cirurgia 61–80, APS/Preventiva 81–100). Não incluídas: Q2 (anafilaxia ao ovo com urticária: conduta é adrenalina), Q55 (item sobre isotretinoína e HDL dentro de questão de dislipidemia), Q12 (febre sem sinais localizatórios)."
+   },
+   {
+    "id": "acesso-suspe-2026",
+    "instituicao": "SUS-PE, residência",
+    "ano": 2026,
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "fonte_prova": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/PROVAS/GR%2001%20ACESSO.pdf",
+    "fonte_gabarito": "https://www.upenet.com.br/concursos/2026/26_RED_MED/provas-e-gab/GABARITOS%20DEFITIVOS/GABARITO%20DEFINITIVO%20ACESSO%20DIRETO%202026.pdf",
+    "obs": "Blocos impressos no caderno (Clínica 1–20, Cirurgia 21–40, GO 41–60, Pediatria 61–80, Preventiva 81–100). Checadas e não incluídas: Q62 (histiocitose de Langerhans sem lesão de pele descrita, paracoccidioidomicose só como alternativa), Q78 (dermatite atópica como antecedente em esofagite eosinofílica)."
+   },
+   {
+    "id": "pos-ceder-2026",
+    "instituicao": "CEDER, pós em Dermatologia (Recife)",
+    "ano": 2025,
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 50,
+    "fonte_prova": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/CLINICA%20M%C3%89DICA.pdf",
+    "fonte_gabarito": "http://www.upenet.com.br/concursos/2026/26_Ceder/Provas_e_gaba/GABARITO%20DEFINITIVO.pdf",
+    "obs": "Zero questões de Dermatologia. A Q20 (LES) traz rash malar no caso, mas a resposta (biópsia renal não é obrigatória) não exige conhecimento dermatológico; a Q26 (mononucleose com exantema após amoxicilina) pergunta o exame confirmatório; a Q5 é anafilaxia por contraste. O comunicado nº 01 (18/12/2025) tirou o conteúdo de SUS. Prova aplicada em 21/12/2025, recursos 22–23/12, definitivo em 05/01/2026. Inscrição R$ 900, 3 vagas."
+   },
+   {
+    "id": "acesso-unesp-2026",
+    "instituicao": "Unesp Botucatu, residência",
+    "ano": 2026,
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzQ5MDg3Nw%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzQ5MDg3MQ%3d%3d",
+    "obs": "PDF não salvo localmente: documento.vunesp.com.br responde 'Access Denied' a curl/WebFetch; caderno e gabarito lidos no navegador embutido (texto extraído com pdf.js). Nenhuma questão exige Dermatologia. Tangenciam a pele sem cobrar Dermatologia: Q49 (psoríase só como antecedente de espondiloartrite), Q67 (CEC de amígdala por HPV), Q77 (dermatite periostomal como complicação de ileostomia, Cirurgia)."
+   },
+   {
+    "id": "bancas-uerj-2022",
+    "instituicao": "UERJ, residência",
+    "ano": 2022,
+    "tipo_rot": "Residência, acesso direto",
+    "total": 60,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/163698272712323604d0b8391f5e5029ba80cbee78e7ee39a/562101169.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/163956401476019594d0b8391f5e5029ba80cbee78e7ee39a/309667234.pdf",
+    "obs": "Processo de ingresso 2022; caderno publicado em 15/11/2021. Nenhuma questão de Dermatologia. Fora da conta: Q41 (CMV congênito com petéquias), Q43 (pênfigo palmoplantar só como distrator em meningite tuberculosa), Q40 (rash em encefalite)."
+   },
+   {
+    "id": "pos-uepa-2024",
+    "instituicao": "UEPA, pós em Dermatologia (Belém)",
+    "ano": 2024,
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 50,
+    "fonte_prova": null,
+    "fonte_gabarito": "https://www.uepa.br/sites/default/files/editais/edital162024_gabaritodefinitivo.pdf",
+    "obs": "Sem caderno: não dá para classificar. O boletim de questões não foi anexado à página do edital (testados os nomes de arquivo do padrão de 2023, todos 404) e não há captura no Internet Archive. A seleção de 2025 (Edital nº 09/2025, de 05/02/2025; prova no fim de fevereiro de 2025, data exata ilegível no cronograma) não tem nem gabarito nem caderno na página (https://www.uepa.br/pt-br/content/edital-9-2025). Contato do curso: posdermatoluepa@gmail.com."
+   }
+  ],
+  "provas": [
+   {
+    "id": "pos-uepa-2023",
+    "instituicao": "UEPA, pós em Dermatologia (Belém)",
+    "uf": null,
+    "banca": "banca própria do Serviço de Dermatologia da UEPA (CCBS)",
+    "ano": 2023,
+    "tipo": "pos-dermatologia",
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 50,
+    "n": 50,
+    "anuladas": 0,
+    "temas": [
+     "Micoses superficiais e profundas (7)",
+     "Infecções virais e IST (6)",
+     "Semiologia e Lesões elementares (5)",
+     "Hanseníase (4)",
+     "Doenças bolhosas autoimunes (4)",
+     "Infecções bacterianas (3)"
+    ],
+    "semelUff": 0.73,
+    "cobertura": 0.98,
+    "iguais": 11,
+    "grau": "alta",
+    "pontuacao": 0.878,
+    "fonte_prova": "https://www.uepa.br/sites/default/files/editais/edital102023_boletimdequestoes.pdf",
+    "fonte_gabarito": "https://www.uepa.br/sites/default/files/editais/edital102023_gabaritofinal.pdf",
+    "gabarito_preliminar": "https://www.uepa.br/sites/default/files/editais/edital102023_gabaritofinal.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Prova só de Dermatologia, 50 questões de 4 alternativas (a–d), sem imagem. Mistura casos clínicos curtos (diagnóstico ou conduta) com perguntas diretas de livro-texto e muitas questões de 'analise as afirmativas I a IV'; várias pedem a alternativa INCORRETA. Nível de residência/graduação avançada, menos detalhista que a UFF 2026: cobra clássicos (Wood, Brocq, Nikolsky, Koebner, Rollet, roda de leme, anti-histona, desmogleínas) e muita infecciosa/tropical (hanseníase, micoses, leishmaniose, IST), com bibliografia Azulay e Belda/Tratado."
+   },
+   {
+    "id": "pos-unitau-2022",
+    "instituicao": "UNITAU, aperfeiçoamento em Dermatologia (Taubaté)",
+    "uf": null,
+    "banca": "banca própria do Serviço de Dermatologia do H.MUT/UNITAU (PREX)",
+    "ano": 2022,
+    "tipo": "pos-dermatologia",
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 34,
+    "n": 34,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (5)",
+     "Infecções bacterianas (3)",
+     "Terapêutica dermatológica e Cirurgia (3)",
+     "Micoses superficiais e profundas (3)",
+     "Colagenoses e Vasculites cutâneas (3)",
+     "Hanseníase (2)"
+    ],
+    "semelUff": 0.75,
+    "cobertura": 0.82,
+    "iguais": 7,
+    "grau": "alta",
+    "pontuacao": 0.812,
+    "fonte_prova": "https://unitau.br/arquivos/concursos/prova-aperfeicoamento-em-dermatologia-2022-1-fase.pdf",
+    "fonte_gabarito": "https://unitau.br/arquivos/concursos/gabarito-oficial-dermatologia.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "oficial",
+    "estilo": "Prova só de Dermatologia em duas partes: 4 dissertativas (5 pontos cada, sem espelho publicado) e 30 de múltipla escolha com 5 alternativas (1 ponto cada), sem imagem. Perguntas curtas e diretas, muitas de associação (sinais x doenças, exames x condições) e de epônimos; alguns casos curtos. Nível de graduação a início de residência, com algumas pegadinhas de detalhe (triancinolona, Mitsuda, eritromelalgia) e um pouco de cosmiatria."
+   },
+   {
+    "id": "pos-unitau-2023",
+    "instituicao": "UNITAU, aperfeiçoamento em Dermatologia (Taubaté)",
+    "uf": null,
+    "banca": "banca própria do Serviço de Dermatologia do H.MUT/UNITAU (PREX)",
+    "ano": 2023,
+    "tipo": "pos-dermatologia",
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 34,
+    "n": 30,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (4)",
+     "Colagenoses e Vasculites cutâneas (3)",
+     "Infecções bacterianas (3)",
+     "Manifestações cutâneas de doenças sistêmicas (2)",
+     "Cabelos e Unhas (2)",
+     "Tumores benignos e Lesões pré-malignas (2)"
+    ],
+    "semelUff": 0.72,
+    "cobertura": 0.93,
+    "iguais": 7,
+    "grau": "alta",
+    "pontuacao": 0.802,
+    "fonte_prova": "https://unitau.br/arquivos/concursos/prova-aperfeicoamento-em-dermatologia.pdf",
+    "fonte_gabarito": null,
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem gabarito",
+    "selo": "oficial",
+    "estilo": "Mesmo molde de 2022, mas mais difícil: 30 objetivas de 5 alternativas, sem imagem, perguntas diretas de livro-texto e casos curtos, com mais detalhe (Stewart-Treves, GLUT-1, tricoptilose, colarete de Biett, ZMB, forma intrínseca da DA) e várias 'assinale a incorreta'. Cobra drogas novas (dupilumabe) e dermatoses paraneoplásicas."
+   },
+   {
+    "id": "bancas-uff-medico-dermatologia-2025",
+    "instituicao": "UFF, concurso de médico dermatologista",
+    "uf": "RJ",
+    "banca": "COSEAC/UFF",
+    "ano": 2025,
+    "tipo": "concurso-dermatologia",
+    "tipo_rot": "Concurso para dermatologista",
+    "total": 65,
+    "n": 34,
+    "anuladas": 1,
+    "temas": [
+     "Manifestações cutâneas de doenças sistêmicas (5)",
+     "Micoses superficiais e profundas (4)",
+     "Doenças bolhosas autoimunes (4)",
+     "Infecções virais e IST (3)",
+     "Dermatopatologia e Exames complementares (3)",
+     "Colagenoses e Vasculites cutâneas (2)"
+    ],
+    "semelUff": 0.85,
+    "cobertura": 0.82,
+    "iguais": 13,
+    "grau": "média",
+    "pontuacao": 0.789,
+    "fonte_prova": "https://portal.coseac.uff.br/wp-content/uploads/2025/09/UFF_Edital_2025_SUPERIOR_MEDICO_AREA_DERMATOLOGIA.pdf",
+    "fonte_gabarito": "https://portal.coseac.uff.br/wp-content/uploads/2025/10/UFF_2025_gabarito_aposrecursos_Medico_Area_Dermatologia.pdf",
+    "gabarito_preliminar": "https://portal.coseac.uff.br/wp-content/uploads/2025/10/UFF_2025_gabarito_aposrecursos_Medico_Area_Dermatologia.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "35 questões de Dermatologia com 5 alternativas (A–E), sem imagem. Quase todas no formato 'assinale a correta sobre X', com cinco afirmações soltas de detalhe de livro-texto (Sampaio-Rivitti e Azulay são citados nos pareceres dos recursos), além de epônimos e sinais (Zileri, Pautrier, corimbiformes, nevo de Ota), lacunas, I–V e um 'exceto'. Só 3 casos clínicos, dois deles compartilhados (esporotricose 33–34; penfigoide por gliptina 37–39, na sequência histopatologia → IF → tratamento). Nível alto: cobra raridades (pitiríase rotunda, sarcoma epitelioide, degeneração mixoide)."
+   },
+   {
+    "id": "ted-sbd-2025",
+    "instituicao": "SBD, Título de Especialista (TED)",
+    "uf": null,
+    "banca": "Comissão de Título de Especialista da SBD (elaboração); aplicação pela plataforma da SBD/eduCAT; título certificado pela AMB",
+    "ano": 2025,
+    "tipo": "ted-sbd",
+    "tipo_rot": "Título de especialista (SBD)",
+    "total": 80,
+    "n": 78,
+    "anuladas": 2,
+    "temas": [
+     "Manifestações cutâneas de doenças sistêmicas (10)",
+     "Terapêutica dermatológica e Cirurgia (10)",
+     "Colagenoses e Vasculites cutâneas (8)",
+     "Genodermatoses e Dermatologia pediátrica (6)",
+     "Psoríase e Erupções eritematoescamosas (5)",
+     "Cabelos e Unhas (4)"
+    ],
+    "semelUff": 0.72,
+    "cobertura": 0.74,
+    "iguais": 23,
+    "grau": "média",
+    "pontuacao": 0.76,
+    "fonte_prova": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2025/07/Prova-TED-2025-Gabarito.pdf",
+    "fonte_gabarito": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2025/07/Prova-TED-2025-Gabarito.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Mesmo molde de 2026: muitas associações de colunas e V/F, casos clínicos curtos pedindo o diagnóstico de síndrome rara pelo epônimo (Grover, Dowling-Degos, Gardner-Diamond, Morbihan, Howel-Evans) e pesada parte de cirurgia dermatológica (retalhos, enxertos, M-plastia, Mohs, eletrocirurgia, radioterapia), lasers e procedimentos estéticos. Pergunta detalhes de fisiopatologia (genes IL36RN, c-KIT, filagrina, RAS/MEK, laminina-2) e farmacologia (iJAK, corticoide, antissépticos)."
+   },
+   {
+    "id": "ted-sbd-2026",
+    "instituicao": "SBD, Título de Especialista (TED)",
+    "uf": null,
+    "banca": "Comissão de Título de Especialista da SBD (elaboração); aplicação pela eduCAT; título certificado pela AMB",
+    "ano": 2026,
+    "tipo": "ted-sbd",
+    "tipo_rot": "Título de especialista (SBD)",
+    "total": 80,
+    "n": 78,
+    "anuladas": 2,
+    "temas": [
+     "Terapêutica dermatológica e Cirurgia (9)",
+     "Manifestações cutâneas de doenças sistêmicas (9)",
+     "Fotobiologia e Cosmiatria (7)",
+     "Urticária, Reações a drogas e Farmacodermias (6)",
+     "Cabelos e Unhas (6)",
+     "Doenças bolhosas autoimunes (5)"
+    ],
+    "semelUff": 0.69,
+    "cobertura": 0.65,
+    "iguais": 29,
+    "grau": "média",
+    "pontuacao": 0.754,
+    "fonte_prova": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2026/05/Prova-TED-1a-Fase-2.pdf",
+    "fonte_gabarito": "https://www.grupomedcof.com.br/blog/ted-gabarito/",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Prova de livro-texto: a maioria das questões é afirmativa isolada ('assinale a correta'), V/F com 4 itens, I-II-III ou associação de colunas, mais algumas de asserção-razão ('I PORQUE II'); só cerca de um quarto tem caso clínico curto. Cobra detalhe numérico e epidemiológico (percentuais, idade, proporção por sexo, dias de latência), epônimos e síndromes raras (Schnitzler, Still, McDuffie, Chédiak-Higashi, eritema gyratum repens), histopatologia de paniculites e de pigmentação, unhas e uma fatia grande de cirurgia/cosmiatria (suturas, anestesia, peelings, toxina, crioterapia). Sem imagem na 1ª fase (as imagens ficam na 2ª fase teórico-prática)."
+   },
+   {
+    "id": "ted-sbd-2022",
+    "instituicao": "SBD, Título de Especialista (TED)",
+    "uf": null,
+    "banca": "Comissão de Título de Especialista da SBD (elaboração); aplicação pela Gestão de Concursos (FUNDEP/UFMG), que publicava caderno e gabarito em gestaodeconcursos.com.br",
+    "ano": 2022,
+    "tipo": "ted-sbd",
+    "tipo_rot": "Título de especialista (SBD)",
+    "total": 80,
+    "n": 80,
+    "anuladas": 0,
+    "temas": [
+     "Manifestações cutâneas de doenças sistêmicas (12)",
+     "Infecções virais e IST (7)",
+     "Micoses superficiais e profundas (5)",
+     "Fotobiologia e Cosmiatria (5)",
+     "Cabelos e Unhas (4)",
+     "Psoríase e Erupções eritematoescamosas (4)"
+    ],
+    "semelUff": 0.78,
+    "cobertura": 0.81,
+    "iguais": 26,
+    "grau": "média",
+    "pontuacao": 0.746,
+    "fonte_prova": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2026/03/PROVA-TED-2022.pdf",
+    "fonte_gabarito": "https://www.grupomedcof.com.br/blog/wp-content/uploads/2026/03/PROVA-TED-2022.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Prova com mais casos clínicos curtos que 2025/2026, mas o núcleo é o mesmo: detalhes de livro-texto (Azulay/Sampaio/Bolognia), epônimos (Borst-Jadassohn, Ferguson-Smith, Grzybowski, Stewart-Treves, Heller), imunologia (citocinas na dermatite atópica, Th1/Th2 na hanseníase, IgG4 no fogo selvagem), dermatoscopia e lasers com gráficos. Usa formato I-II-III e 'assinale a incorreta' com frequência."
+   },
+   {
+    "id": "acesso-usprp-2026",
+    "instituicao": "USP Ribeirão Preto, residência",
+    "uf": "SP",
+    "banca": "COREME do HCFMRP-USP (banca própria)",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 11,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (3)",
+     "Infecções bacterianas (2)",
+     "Câncer de pele não melanoma (1)",
+     "Dermatozoonoses (1)",
+     "Colagenoses e Vasculites cutâneas (1)",
+     "Hanseníase (1)"
+    ],
+    "semelUff": 0.47,
+    "cobertura": 1,
+    "iguais": 8,
+    "grau": "média",
+    "pontuacao": 0.597,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/21103847/USP-RP-SP-2026-Objetiva.pdf",
+    "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/21103847/USP-RP-SP-2026-Objetiva.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Casos clínicos com foto em grande parte das questões de Dermatologia, 4 alternativas. A banca do HCFMRP põe Dermatologia em todas as áreas (Clínica, Cirurgia, Pediatria, MFC) e cobra o passo seguinte ao diagnóstico visual: exame complementar (patch test, KOH, Wood, histologia), conduta ou complicação. É a prova de acesso direto com mais Dermatologia e mais imagem entre as de SP."
+   },
+   {
+    "id": "acesso-sesgo-2026",
+    "instituicao": "SES-GO, residência",
+    "uf": "GO",
+    "banca": "Instituto Verbena / UFG",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 11,
+    "anuladas": 0,
+    "temas": [
+     "Dermatozoonoses (5)",
+     "Infecções virais e IST (4)",
+     "Tumores benignos e Lesões pré-malignas (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": 0.25,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "média",
+    "pontuacao": 0.573,
+    "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/provas/%C3%81REAS%20B%C3%81SICAS%20E%20ESPECIALIDADES%20DE%20ACESSO%20DIRETO%20(R1)%20TIPO%20A.pdf",
+    "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
+    "gabarito_preliminar": "https://sistemas.institutoverbena.ufg.br/2026/coreme-ses/sistema/provas_gabaritos/gabaritos_finais/Gabarito%20Final%20-%20Acesso%20direto%20tipo%20A.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Perguntas curtas e diretas, muitas sem caso clínico ('Qual é o tratamento de escolha...'), 4 alternativas. Em 2026 a banca pôs uma sequência de Dermatologia pediátrica de ectoparasitoses (escabiose, piolho, larva migrans, tungíase) e cobrou interação medicamentosa no tratamento da onicomicose."
+   },
+   {
+    "id": "acesso-psupa-2025",
+    "instituicao": "PSU-PA, residência",
+    "uf": "PA",
+    "banca": "UEPA (Diretoria de Acesso e Avaliação / PROGRAD), banca própria",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 7,
+    "anuladas": 1,
+    "temas": [
+     "Hanseníase (3)",
+     "Infecções virais e IST (2)",
+     "Dermatozoonoses (1)",
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": 0.32,
+    "cobertura": 1,
+    "iguais": 7,
+    "grau": "média",
+    "pontuacao": 0.53,
+    "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2025.pdf",
+    "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
+    "gabarito_preliminar": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2025-1.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Banca própria da UEPA com 5 alternativas, muitas perguntas diretas ('no que se refere a..., assinale a correta') e casos curtos. Dermatologia concentrada em hanseníase (3 questões, com detalhe de baciloscopia, globias, lesões foveolares e reações) e sífilis, ambas dentro do bloco de Preventiva; alternativas recheadas de epônimos dermatológicos (Auspitz, Zileri, Brocq)."
+   },
+   {
+    "id": "acesso-huem-2026",
+    "instituicao": "HUEM Mackenzie, residência",
+    "uf": "PR",
+    "banca": "FGV Conhecimento",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 6,
+    "anuladas": 0,
+    "temas": [
+     "Manifestações cutâneas de doenças sistêmicas (2)",
+     "Melanoma (1)",
+     "Genodermatoses e Dermatologia pediátrica (1)",
+     "Infecções virais e IST (1)",
+     "Dermatozoonoses (1)"
+    ],
+    "semelUff": 0.32,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "média",
+    "pontuacao": 0.528,
+    "fonte_prova": "https://conhecimento.fgv.br/sites/default/files/concursos/101-prova-geral-nsc101-tipo-1.pdf",
+    "fonte_gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
+    "gabarito_preliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "FGV: 20 questões por área, 5 alternativas, casos curtos e objetivos; usa afirmativas I/II/III e 'está correto o que se afirma em'. Dermatologia concentrada em Pediatria (dermatoses do recém-nascido, exantemas, escabiose) e Cirurgia (margem do melanoma), com sinais cutâneos como pista em Clínica."
+   },
+   {
+    "id": "bancas-uerj-prereq-cm-2027",
+    "instituicao": "UERJ, pré-requisito de Clínica Médica",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2027,
+    "tipo": "outra",
+    "tipo_rot": "Outra",
+    "total": 50,
+    "n": 5,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Colagenoses e Vasculites cutâneas (1)",
+     "Micoses superficiais e profundas (1)",
+     "Infecções bacterianas (1)",
+     "Linfomas cutâneos e Outros tumores malignos (1)"
+    ],
+    "semelUff": 0.56,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "baixa",
+    "pontuacao": 0.522,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/1f7fb618fe153934ab49914872e58529dcc3ff68179d67ed7b31169f286a1843.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/3991c64d1f3a9a314e65cca6d2058ad9dfc11b30cdb6a7981a7d32c32bcc4378.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/5395caf9e842db3974cbe3ba737f1f70efbcc0776496add90010e804415f9f70.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Mesmo molde do acesso direto, mais longo e mais difícil: 50 questões de Clínica Médica, 4 alternativas, 49 casos clínicos (média de cerca de 700 caracteres, até 1.460) com exames completos e comando de conduta ou diagnóstico; cobra condutas atualizadas (papel do PET-TC na endocardite de valva nativa, belimumabe no LES, antifúngico na fusariose). A pele entra como pista de doença sistêmica ou infecciosa (gonococcemia, lúpus, fusariose, angiomatose bacilar, nódulo da irmã Maria José)."
+   },
+   {
+    "id": "acesso-psupa-2026",
+    "instituicao": "PSU-PA, residência",
+    "uf": "PA",
+    "banca": "UEPA (Diretoria de Acesso e Avaliação / PROGRAD), banca própria",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 5,
+    "anuladas": 0,
+    "temas": [
+     "Urticária, Reações a drogas e Farmacodermias (2)",
+     "Colagenoses e Vasculites cutâneas (1)",
+     "Manifestações cutâneas de doenças sistêmicas (1)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": 0.34,
+    "cobertura": 1,
+    "iguais": 4,
+    "grau": "média",
+    "pontuacao": 0.517,
+    "fonte_prova": "https://prosel.uepa.br/wp-content/uploads/Grupo-A-Acesso-Direto2026.pdf",
+    "fonte_gabarito": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
+    "gabarito_preliminar": "https://prosel.uepa.br/wp-content/uploads/Grupo-A_GAB_Acesso-Direto_-PSURM_2026.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Mesma banca da UEPA, mas em 2026 os casos ficaram longos e laboratoriais, com 5 alternativas. A Dermatologia migrou da Preventiva (hanseníase em 2025) para a Clínica: farmacodermia grave com eosinofilia e HHV-6, angioedema, vasculite crioglobulinêmica e pele do diabético."
+   },
+   {
+    "id": "acesso-psuba-2026",
+    "instituicao": "PSU-BA, residência",
+    "uf": "BA",
+    "banca": "Strix Educação para a ABAEM",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 75,
+    "n": 7,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (4)",
+     "Urticária, Reações a drogas e Farmacodermias (3)"
+    ],
+    "semelUff": 0.18,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "média",
+    "pontuacao": 0.515,
+    "fonte_prova": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+    "fonte_gabarito": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
+    "gabarito_preliminar": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Formato próprio: situações-problema com 3 questões encadeadas; 1–45 de múltipla escolha (4 alternativas) e 46–75 de resposta curta escrita, corrigida por padrão de resposta. Dermatologia aparece como bloco inteiro de um caso (urticária aguda, sífilis na gestação, sarampo), cobrando mecanismo, conduta e protocolo do Ministério da Saúde."
+   },
+   {
+    "id": "bancas-ufrj-2024",
+    "instituicao": "UFRJ, residência",
+    "uf": "RJ",
+    "banca": "Coordenação de Atividades Educacionais do HUCFF/UFRJ (banca própria da UFRJ)",
+    "ano": 2023,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 150,
+    "n": 6,
+    "anuladas": 0,
+    "temas": [
+     "Doenças bolhosas autoimunes (1)",
+     "Manifestações cutâneas de doenças sistêmicas (1)",
+     "Terapêutica dermatológica e Cirurgia (1)",
+     "Infecções virais e IST (1)",
+     "Urticária, Reações a drogas e Farmacodermias (1)",
+     "Psoríase e Erupções eritematoescamosas (1)"
+    ],
+    "semelUff": 0.54,
+    "cobertura": 0.83,
+    "iguais": 2,
+    "grau": "média",
+    "pontuacao": 0.51,
+    "fonte_prova": "https://www.residencia.ufrj.br/images/2024/PROVAS/QUADROI/PROVA_DE_CONHECIMENTOS_GERAIS_2024_-_FINAL_compressed.pdf",
+    "fonte_gabarito": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
+    "gabarito_preliminar": "https://www.residencia.ufrj.br/images/2024/Gabaritosfinais/QUADROI.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas; o caderno não traz títulos de área). Em Clínica Médica, 14 de 30 são casos clínicos (enunciado médio de ~300 caracteres) e o resto pergunta direta ('Pode-se afirmar...'), 2 no formato 'Analise as afirmativas I-III', 2 com figura. Dermatologia aparece dentro de Clínica (bulose com histopatologia e IFD; sarcoidose) e Pediatria (pitiríase rósea, farmacodermia), sempre como caso curto com diagnóstico."
+   },
+   {
+    "id": "acesso-unesp-2025",
+    "instituicao": "Unesp Botucatu, residência",
+    "uf": "SP",
+    "banca": "VUNESP",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 7,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (4)",
+     "Infecções bacterianas (1)",
+     "Urticária, Reações a drogas e Farmacodermias (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": 0.3,
+    "cobertura": 1,
+    "iguais": 5,
+    "grau": "média",
+    "pontuacao": 0.507,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NjYyMTMwMQ%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NjYyMTI5OQ%3d%3d",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "VUNESP para a Unesp: casos clínicos curtos com siglas padronizadas (lista de abreviaturas no caderno), 4 alternativas, fotos clínicas próprias ('arquivo pessoal'). Quando cobra Dermatologia, usa foto + exame direto (micológico) ou foto de lesão para conduta, e alterna com pergunta conceitual sobre sífilis."
+   },
+   {
+    "id": "acesso-hcpa-2025",
+    "instituicao": "HCPA, residência",
+    "uf": "RS",
+    "banca": "FUNDMED (Fundação Médica do RS) para o HCPA",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 6,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (3)",
+     "Eczemas e Dermatites (2)",
+     "Melanoma (1)"
+    ],
+    "semelUff": 0.2,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "média",
+    "pontuacao": 0.491,
+    "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-2025-ACESSO-DIRETO-E-PROVA-DE-AUTOAVALIACAO-1o-EDITAL.pdf",
+    "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2025/04/HCPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Mesmo padrão FUNDMED: casos de UBS e emergência, 4 alternativas, muitas 'assinale a assertiva correta' e questões de associar colunas. Dermatologia concentrada no bloco de Medicina de Família (dermatite seborreica, úlcera genital, dermatoses ocupacionais), com dose e esquema do Ministério da Saúde."
+   },
+   {
+    "id": "acesso-fmusp-2026",
+    "instituicao": "FMUSP, residência",
+    "uf": "SP",
+    "banca": "FUVEST para a COREME/FMUSP",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 120,
+    "n": 5,
+    "anuladas": 0,
+    "temas": [
+     "Urticária, Reações a drogas e Farmacodermias (2)",
+     "Câncer de pele não melanoma (1)",
+     "Melanoma (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": 0.31,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "média",
+    "pontuacao": 0.491,
+    "fonte_prova": "https://www.fuvest.br/wp-content/uploads/rm2026-prova-AD1-areasbasicas-acessodireto.pdf",
+    "fonte_gabarito": "https://www.fuvest.br/wp-content/uploads/rm2026-gabarito-AD-areasbasicas-acessodireto-retificado.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "oficial",
+    "estilo": "Casos clínicos detalhados de hospital terciário, 4 alternativas, algumas com foto. Dermatologia entra pela Clínica (prurido, urticária/angioedema), pela Cirurgia (melanoma, lesão anal com foto) e pela Preventiva (esporotricose). Exige conduta atualizada e detalhe (estadiamento do melanoma espesso)."
+   },
+   {
+    "id": "acesso-unicamp-2026",
+    "instituicao": "UNICAMP, residência",
+    "uf": "SP",
+    "banca": "Comissão de Residência Médica da FCM/UNICAMP, com apoio da COMVEST",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 5,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Infecções bacterianas (1)",
+     "Genodermatoses e Dermatologia pediátrica (1)",
+     "Eczemas e Dermatites (1)",
+     "Hanseníase (1)"
+    ],
+    "semelUff": 0.3,
+    "cobertura": 1,
+    "iguais": 4,
+    "grau": "média",
+    "pontuacao": 0.488,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/16191132/prova-residencia-medica-unicamp-manha-tarde-r1-2026.pdf",
+    "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2025/11/16191128/gabarito-residencia-medica-unicamp-manha-tarde-r1-2026.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "secundaria",
+    "estilo": "Formato único entre as grandes: respostas curtas escritas (não há alternativas), com imagem em muitas questões (foto de pele, histologia, radiograma). Dermatologia aparece em toda a prova, como zóster, dermatite de contato, hanseníase com foto e histologia, lesão neonatal com foto; exige nomear o diagnóstico, o agente ou o exame, sem pista de alternativa."
+   },
+   {
+    "id": "acesso-pucsp-2025",
+    "instituicao": "PUC-SP, residência",
+    "uf": "SP",
+    "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 5,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (3)",
+     "Hanseníase (1)",
+     "Genodermatoses e Dermatologia pediátrica (1)"
+    ],
+    "semelUff": 0.22,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "média",
+    "pontuacao": 0.481,
+    "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2025-A4-DIREITO-AUTORAL.pdf",
+    "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
+    "gabarito_preliminar": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Mesmo formato Nucvest: 20 por área, 4 alternativas, enunciados curtos e perguntas de memorização, às vezes em par (diagnóstico numa questão e agente na seguinte). Dermatologia cobrada no nível do generalista: hanseníase em afirmativas, exantemas clássicos, sífilis com testes discordantes."
+   },
+   {
+    "id": "acesso-enare-2023",
+    "instituicao": "ENARE, residência",
+    "uf": "BR",
+    "banca": "Instituto AOCP para a EBSERH",
+    "ano": 2023,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 7,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (4)",
+     "Hanseníase (1)",
+     "Melanoma (1)",
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": 0.28,
+    "cobertura": 1,
+    "iguais": 4,
+    "grau": "média",
+    "pontuacao": 0.478,
+    "fonte_prova": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/programa-de-residencia-com-acesso-direto-todos-os-programas-t361-tipo-1.pdf",
+    "fonte_gabarito": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas/area-medica/gabarito-pre-requisito-ano-adicional-area-de-atuacao-e-acesso-direto.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "Instituto AOCP: 5 alternativas, mistura de perguntas diretas de memorização ('qual coloração...', 'é manifestação de...') e casos curtos. Dermatologia frequente (7 questões) mas superficial: sífilis, herpes, hanseníase, exantema súbito, líquen escleroso e biópsia de lesão pigmentada, sem foto e sem epônimo difícil."
+   },
+   {
+    "id": "acesso-enare-2022",
+    "instituicao": "ENARE, residência",
+    "uf": "BR",
+    "banca": "Instituto AOCP para a EBSERH",
+    "ano": 2022,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 6,
+    "anuladas": 0,
+    "temas": [
+     "Colagenoses e Vasculites cutâneas (2)",
+     "Melanoma (1)",
+     "Terapêutica dermatológica e Cirurgia (1)",
+     "Dermatozoonoses (1)",
+     "Câncer de pele não melanoma (1)"
+    ],
+    "semelUff": 0.38,
+    "cobertura": 0.83,
+    "iguais": 4,
+    "grau": "média",
+    "pontuacao": 0.445,
+    "fonte_prova": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/prm-acesso-direto-todas-as-areas-t361-tipo-1.pdf",
+    "fonte_gabarito": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2022-2023/provas/area-medica/enare2022-medicos-gabaritos.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "Instituto AOCP, 5 alternativas, enunciados curtos e muitas perguntas diretas de conceito. Dermatologia básica do generalista: biópsia de lesão pigmentada, escabiose familiar, vasculites pediátricas e aspecto clínico do CBC; nada de imagem."
+   },
+   {
+    "id": "bancas-uerj-2026",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 4,
+    "anuladas": 0,
+    "temas": [
+     "Infecções bacterianas (2)",
+     "Manifestações cutâneas de doenças sistêmicas (1)",
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "baixa",
+    "pontuacao": 0.432,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/ff8c5d9122e1b1e2c1e607802372101232687c89c72ded205740da5a8859db66.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/3cc9bedb1261fdf43ae83b1a8954bebf3462a20c6859ac644d9e9312d9fc9826.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio."
+   },
+   {
+    "id": "pos-ceder-2025",
+    "instituicao": "CEDER, pós em Dermatologia (Recife)",
+    "uf": null,
+    "banca": "IAUPE Concursos / UPENET (Instituto de Apoio à Fundação Universidade de Pernambuco)",
+    "ano": 2025,
+    "tipo": "pos-dermatologia",
+    "tipo_rot": "Pós em Dermatologia (SBD)",
+    "total": 50,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Colagenoses e Vasculites cutâneas (2)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.422,
+    "fonte_prova": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/PROVA_CLINICA_MEDICA.pdf",
+    "fonte_gabarito": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
+    "gabarito_preliminar": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Prova só de Clínica Médica (o comunicado nº 02 tirou o conteúdo de SUS), 50 questões de 5 alternativas (A–E), sem imagem. Casos clínicos curtos ambientados em Recife e no interior de PE, perguntando conduta inicial, exame confirmatório ou diagnóstico, e muitas questões 'é INCORRETO afirmar'. Cobra diretrizes recentes (EULAR/ACR 2019, ACLS, rastreamento de câncer colorretal) em nível de residência; quase nada de Dermatologia."
+   },
+   {
+    "id": "acesso-enare-2024",
+    "instituicao": "ENARE, residência",
+    "uf": "BR",
+    "banca": "FGV (FGV Conhecimento) para a EBSERH",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 4,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (2)",
+     "Urticária, Reações a drogas e Farmacodermias (1)",
+     "Melanoma (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "baixa",
+    "pontuacao": 0.407,
+    "fonte_prova": "https://arquivos.qconcursos.com/prova/arquivo_prova/133876/fgv-2024-ebserh-acesso-direto-prova.pdf",
+    "fonte_gabarito": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
+    "gabarito_preliminar": "https://medprovas.com.br/blog/wp-content/uploads/2024/12/ENARE-2024-Gabarito-Definitivo-Medica.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "secundaria",
+    "estilo": "FGV: casos longos e ricos em dados, 5 alternativas longas (frases inteiras, várias condutas combinadas). Dermatologia em casos clássicos bem descritos (DRESS por alopurinol, zóster no imunossuprimido, melanoma com linfonodo, exantema súbito), sem foto; a dificuldade está em descartar alternativas parcialmente certas."
+   },
+   {
+    "id": "acesso-hcpa-2024",
+    "instituicao": "HCPA, residência",
+    "uf": "RS",
+    "banca": "FUNDMED (Fundação Médica do RS) para o HCPA",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 4,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Micoses superficiais e profundas (1)",
+     "Dermatozoonoses (1)",
+     "Urticária, Reações a drogas e Farmacodermias (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "baixa",
+    "pontuacao": 0.407,
+    "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto.pdf",
+    "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
+    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2024/04/2024-HCPA-Residencia-Medica-Acesso-Direto-GABARITO.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Casos clínicos médios com 4 alternativas e assertivas a julgar ('assinale a assertiva correta'). Dermatologia de ambulatório (UBS): diagnóstico clínico pela descrição, tratamento de primeira linha com dose e tempo, e mecanismo de reação a droga. Sem fotos dermatológicas."
+   },
+   {
+    "id": "bancas-uerj-2024",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 4,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (2)",
+     "Hanseníase (1)",
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "baixa",
+    "pontuacao": 0.407,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/170035953370693964d0b8391f5e5029ba80cbee78e7ee39a/571175591.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/170186794422906184d0b8391f5e5029ba80cbee78e7ee39a/1290307710.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/170036188730786134d0b8391f5e5029ba80cbee78e7ee39a/343839097.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio."
+   },
+   {
+    "id": "acesso-sesgo-2025",
+    "instituicao": "SES-GO, residência",
+    "uf": "GO",
+    "banca": "Instituto Verbena / UFG",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Micoses superficiais e profundas (1)",
+     "Melanoma (1)",
+     "Eczemas e Dermatites (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.402,
+    "fonte_prova": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/prova/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1.pdf",
+    "fonte_gabarito": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
+    "gabarito_preliminar": "https://sistemas.institutoverbena.ufg.br/2025/coreme-ses/sistema/provas_gabaritos/gabarito_final/areas%20basicas%20e%20especialidades%20de%20acesso%20direto%20r1%20final.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Enunciados curtos ('Leia o caso a seguir'), 4 alternativas, cobrança direta de reconhecimento clássico. Dermatologia pede o diagnóstico pela descrição típica (células muriformes, dobras flexurais) e a conduta-padrão de biópsia do melanoma."
+   },
+   {
+    "id": "acesso-ufcspa-2025",
+    "instituicao": "UFCSPA/Santa Casa POA, residência",
+    "uf": "RS",
+    "banca": "FUNDMED (Fundação Médica do RS)",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Psoríase e Erupções eritematoescamosas (1)",
+     "Colagenoses e Vasculites cutâneas (1)",
+     "Genodermatoses e Dermatologia pediátrica (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.402,
+    "fonte_prova": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-PROCESSO-SELETIVO-PUBLICO-PARA-RESIDENCIAS-MEDICAS-E-ESPECIALIZACAO-MEDICA-2025-ACESSO-DIRETOICSANTA-CASA-1o-EDITAL.pdf",
+    "fonte_gabarito": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_preliminar": "https://fundmed.org.br/website/wp-content/uploads/2025/04/UFCSPA-GABARITO-MEDICA-2025-1o-EDITAL.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Prova com áreas tituladas (Clínica 1–20, Pediatria 21–40, Preventiva 41–60, GO 61–80, Cirurgia 81–100), 4 alternativas, várias questões de afirmativas I–IV. Dermatologia curta e direta: descrição clássica (sinal do orvalho sangrante, púrpura palpável, eritema tóxico) e um detalhe de associação."
+   },
+   {
+    "id": "acesso-sesrj-2026",
+    "instituicao": "SES-RJ, residência",
+    "uf": "RJ",
+    "banca": "FUNDATEC",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 60,
+    "n": 2,
+    "anuladas": 1,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2025/10/1022.0011_Acesso_Direto_NS_DM_POS-PRELO.pdf",
+    "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
+    "gabarito_preliminar": "https://med.estrategia.com/portal/wp-content/uploads/2025/11/1022_Edital_14-2025_GabaritosDefinitivosdasProvasTO_MAdica_691d1e97a9d4c.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "secundaria",
+    "estilo": "60 questões, 5 alternativas, blocos de 12 por área. Mistura casos clínicos (Clínica, Cirurgia) com enunciados-aula seguidos de pergunta direta ou 'NÃO está de acordo' (Pediatria, Preventiva). Dermatologia no nível do generalista: IST ulcerativa, exantema infantil e micose superficial."
+   },
+   {
+    "id": "acesso-sussp-2026",
+    "instituicao": "SUS-SP, residência",
+    "uf": "SP",
+    "banca": "VUNESP",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Infecções bacterianas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ2Mw%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzU5MTQ4OA%3d%3d",
+    "gabarito_preliminar": "https://documento.vunesp.com.br/documento/stream/NzUyNTQ0OA%3d%3d",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Casos clínicos objetivos com 5 alternativas, blocos de 20 questões por área impressos no caderno. Dermatologia só na Pediatria, como descrição morfológica precisa da lesão (pápula umbilicada, bolhas rotas periorais em criança toxemiada) sem foto, cobrando diagnóstico diferencial entre entidades parecidas."
+   },
+   {
+    "id": "acesso-usprp-2027",
+    "instituicao": "USP Ribeirão Preto, residência",
+    "uf": "SP",
+    "banca": "COREME do HCFMRP-USP (banca própria)",
+    "ano": 2027,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 4,
+    "anuladas": 0,
+    "temas": [
+     "Colagenoses e Vasculites cutâneas (2)",
+     "Hanseníase (1)",
+     "Eczemas e Dermatites (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 3,
+    "grau": "baixa",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/11/26133303/USP-RP-SP-2027-R1.pdf",
+    "fonte_gabarito": null,
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem gabarito",
+    "selo": "secundaria",
+    "estilo": "Casos clínicos com foto em grande parte das questões de Dermatologia, 4 alternativas. A banca do HCFMRP põe Dermatologia em todas as áreas (Clínica, Cirurgia, Pediatria, MFC) e cobra o passo seguinte ao diagnóstico visual: exame complementar (patch test, KOH, Wood, histologia), conduta ou complicação. É a prova de acesso direto com mais Dermatologia e mais imagem entre as de SP."
+   },
+   {
+    "id": "acesso-enamed-2026",
+    "instituicao": "Enamed (INEP)",
+    "uf": null,
+    "banca": "INEP (Ministério da Educação), prova usada pelo ENARE e por vários PSU como 1ª etapa",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Infecções bacterianas (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
+    "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "Casos clínicos curtos ambientados na atenção primária (UBS), 4 alternativas. Dermatologia aparece como diagnóstico de lesão comum com foto (impetigo) ou conduta de primeira linha (tinha). Cobra o básico do médico generalista, sem epônimos nem detalhe de livro-texto."
+   },
+   {
+    "id": "acesso-famema-2026",
+    "instituicao": "FAMEMA, residência",
+    "uf": "SP",
+    "banca": "VUNESP",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Eczemas e Dermatites (2)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzUxMzc2MQ%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzUxMzc2MA%3d%3d",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "VUNESP para a FAMEMA (Marília): casos clínicos médios, 4 alternativas, sem divisão de área impressa. Dermatologia de generalista: dermatite atópica e de contato, herpes neonatal, exantemas e IST; aparece também como pergunta de vigilância (notificação de dermatose ocupacional)."
+   },
+   {
+    "id": "acesso-pucsp-2026",
+    "instituicao": "PUC-SP, residência",
+    "uf": "SP",
+    "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 1,
+    "temas": [
+     "Colagenoses e Vasculites cutâneas (2)",
+     "Infecções bacterianas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "baixa",
+    "pontuacao": 0.395,
+    "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2026/abad/gabarito-e-prova/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2026-A4-v3-direito-autoral-dig.pdf",
+    "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2026/abad/gabarito-e-prova/Gabarito-Geral-Acesso-Direto-e-Area-Basica_RM-PUCSP2026_Publicacao_28112025.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "oficial",
+    "estilo": "Prova da PUC-SP (Sorocaba) com 20 questões por área, 4 alternativas, misturando casos curtos e perguntas diretas de memorização (pedem o EXCETO, a correlação, o tratamento padrão). Dermatologia entra por foto clínica em Clínica Médica (hanseníase) e por exantemas e vasculites em Pediatria e Clínica."
+   },
+   {
+    "id": "acesso-uerj-2027",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2027,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 1,
+    "anuladas": 0,
+    "temas": [
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.384,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/de0518ce168ce8827997a6636781110af3707e4a5e90b8b8a4026d5858f39cd6.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/49fdcbb3b0ca6379082a63f39faff7d68dd5973aca68391b8b0e01f8e69d8e9a.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/320b3f8712a8dcd0542a9f4f3dfbd775914fa262ed5fc890ea8a8158e62b6cc7.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Banca CEPUERJ: 20 questões por área, 4 alternativas, casos clínicos médios e alternativas longas que combinam dois itens (diagnóstico e conduta, sinal e exame). Dermatologia quase ausente; só aparece como sinal cutâneo dentro de doença sistêmica (dermatomiosite)."
+   },
+   {
+    "id": "acesso-enamed-2025",
+    "instituicao": "Enamed (INEP)",
+    "uf": null,
+    "banca": "INEP (Ministério da Educação)",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Micoses superficiais e profundas (1)",
+     "Dermatozoonoses (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.382,
+    "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_caderno_1_preliminar.pdf",
+    "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+    "gabarito_preliminar": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Mesmo formato do Enamed 2026: casos de atenção primária, 4 alternativas. Dermatologia com raciocínio de generalista: lesão após arranhadura de gato com histologia (corpos asteroides) e manejo coletivo de surto de escabiose."
+   },
+   {
+    "id": "acesso-sirio-2026",
+    "instituicao": "Sírio-Libanês, residência",
+    "uf": "SP",
+    "banca": "VUNESP",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Infecções bacterianas (1)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.375,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NzQ4NzY3Mw%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NzQ4NzY2NQ%3d%3d",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "VUNESP no formato SUS-SP: 5 alternativas, blocos de 20 por área impressos. Dermatologia mínima, só exantema infeccioso e sífilis na gestação, cobradas por protocolo do Ministério da Saúde."
+   },
+   {
+    "id": "acesso-sussp-2024",
+    "instituicao": "SUS-SP, residência",
+    "uf": "SP",
+    "banca": "Instituto Quadrix",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Urticária, Reações a drogas e Farmacodermias (1)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.37,
+    "fonte_prova": "https://med.estrategia.com/portal/wp-content/uploads/2023/12/100-121_ACESSO_DIRETO_Selecao_Publica_RM-2024_SES-SP_SUS-SP.pdf",
+    "fonte_gabarito": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
+    "gabarito_preliminar": "https://med.estrategia.com/portal/wp-content/uploads/2024/01/1_SES-SP_RM_2024_gabarito_definitivo.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "secundaria",
+    "estilo": "Quadrix: 5 alternativas, muitas questões em formato 'assinale a correta' com afirmativas longas, situação hipotética curta e imagens de ECG/ultrassom. Dermatologia aparece como farmacodermia (alternativas que testam definição de DRESS e o limite de 30% da NET) e tratamento de IST; cobra definição de livro."
+   },
+   {
+    "id": "acesso-pucsp-2024",
+    "instituicao": "PUC-SP, residência",
+    "uf": "SP",
+    "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 75,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (3)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.37,
+    "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2024/abad/gabarito-e-provas/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2024-A4-v2.pdf",
+    "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2024/abad/gabarito-e-provas/1-AREA-BASICA-ACESSO-DIRETO-RM2024-Alterado.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "oficial",
+    "estilo": "Formato menor (75 questões, 15 por área), 4 alternativas, perguntas diretas. Dermatologia com foto clínica de sífilis secundária e diagnóstico de lesões genitais e exantemas, sempre no nível do generalista."
+   },
+   {
+    "id": "acesso-famema-2025",
+    "instituicao": "FAMEMA, residência",
+    "uf": "SP",
+    "banca": "VUNESP",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (2)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.362,
+    "fonte_prova": "https://documento.vunesp.com.br/documento/stream/NjYzOTYyMw%3d%3d",
+    "fonte_gabarito": "https://documento.vunesp.com.br/documento/stream/NjYzOTYxOA%3d%3d",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "oficial",
+    "estilo": "VUNESP para a FAMEMA (Marília): casos clínicos médios, 4 alternativas, sem divisão de área impressa. Dermatologia de generalista: dermatite atópica e de contato, herpes neonatal, exantemas e IST; aparece também como pergunta de vigilância (notificação de dermatose ocupacional)."
+   },
+   {
+    "id": "acesso-psumg-2026",
+    "instituicao": "PSU-MG, residência",
+    "uf": "MG",
+    "banca": "AREMG (Associação de Apoio à Residência Médica de MG), banca própria",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 75,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Infecções bacterianas (1)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.362,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/07/14140058/PSU-MG-2026-Objetiva.pdf",
+    "fonte_gabarito": "https://www.galaxcms.com.br/up_crud_comum/601/GabaritoPreliminarPROVAGERALTIPO1-PSUMG2026-20251130173104.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "preliminar",
+    "selo": "secundaria",
+    "estilo": "75 questões de 4 alternativas, casos curtos e objetivos com comando em caixa alta (MAIS ADEQUADO, CORRETO). Dermatologia quase ausente: entra só por infecção cutânea pediátrica (impetigo) e sífilis na gestante, sem foto nem epônimo."
+   },
+   {
+    "id": "acesso-unifesp-2025",
+    "instituicao": "UNIFESP, residência",
+    "uf": "SP",
+    "banca": "COREME/UNIFESP (banca própria)",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 2,
+    "anuladas": 1,
+    "temas": [
+     "Hanseníase (1)",
+     "Urticária, Reações a drogas e Farmacodermias (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.362,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150008/UNIFESP-2025-r1.pdf",
+    "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150008/UNIFESP-2025-r1.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Casos clínicos curtos e diretos, 4 alternativas, sem divisão de área impressa. Dermatologia entra pela Clínica Médica como farmacodermia grave (DRESS × SSJ × NET, com % de descolamento) e como pele de doença sistêmica ou fotossensibilidade por droga; pergunta de diagnóstico em uma etapa, nível de generalista bem preparado."
+   },
+   {
+    "id": "bancas-uerj-2025",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2025,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 1,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.359,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/173301965438690794d0b8391f5e5029ba80cbee78e7ee39a/766307404.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/173446515942074584d0b8391f5e5029ba80cbee78e7ee39a/706086236.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/173301965438690794d0b8391f5e5029ba80cbee78e7ee39a/765894930.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio."
+   },
+   {
+    "id": "acesso-unifesp-2026",
+    "instituicao": "UNIFESP, residência",
+    "uf": "SP",
+    "banca": "COREME/UNIFESP (banca própria)",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Manifestações cutâneas de doenças sistêmicas (1)",
+     "Fotobiologia e Cosmiatria (1)",
+     "Urticária, Reações a drogas e Farmacodermias (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 0.67,
+    "iguais": 3,
+    "grau": "baixa",
+    "pontuacao": 0.345,
+    "fonte_prova": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150021/UNIFESP-SP-2026-r1.pdf",
+    "fonte_gabarito": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09150021/UNIFESP-SP-2026-r1.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "sem indicação",
+    "selo": "secundaria",
+    "estilo": "Casos clínicos curtos e diretos, 4 alternativas, sem divisão de área impressa. Dermatologia entra pela Clínica Médica como farmacodermia grave (DRESS × SSJ × NET, com % de descolamento) e como pele de doença sistêmica ou fotossensibilidade por droga; pergunta de diagnóstico em uma etapa, nível de generalista bem preparado."
+   },
+   {
+    "id": "bancas-uerj-2023",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2023,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 1,
+    "anuladas": 0,
+    "temas": [
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.334,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/166853482876865534d0b8391f5e5029ba80cbee78e7ee39a/1182905891.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/167102534442406924d0b8391f5e5029ba80cbee78e7ee39a/977271862.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/166853596567128904d0b8391f5e5029ba80cbee78e7ee39a/1064779755.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio."
+   },
+   {
+    "id": "bancas-uff-2021",
+    "instituicao": "UFF, residência",
+    "uf": "RJ",
+    "banca": "COSEAC/UFF com a COREME do HUAP (a COSEAC fez a seleção de 2002 a 2021; desde 2022 a seleção do HUAP é feita pela EBSERH/ENARE)",
+    "ano": 2021,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 50,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (2)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.332,
+    "fonte_prova": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_prova.pdf",
+    "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_gabarito_apos_recursos.pdf",
+    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2021/provas/UFF-Coreme2021_grupoA_gabarito_apos_recursos.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Prova curta (50 questões, 10 por área, 5 alternativas A–E, sem imagem). Em Clínica Médica metade é pergunta direta de diretriz ou conceito (critérios de Light, asma, síndrome metabólica em V/F, indicação de endoscopia) e metade é caso curto de 1 parágrafo com 'diagnóstico/exame' ou 'conduta'; há questões com 'exceto/incorreta' e alternativas longas, quase textuais de manual. Dermatologia só aparece de passagem, dentro de GO (IST, sífilis)."
+   },
+   {
+    "id": "bancas-uff-2019",
+    "instituicao": "UFF, residência",
+    "uf": "RJ",
+    "banca": "COSEAC/UFF com a COREME do HUAP (a COSEAC fez a seleção de 2002 a 2021; desde 2022 a seleção do HUAP é feita pela EBSERH/ENARE)",
+    "ano": 2019,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (2)",
+     "Colagenoses e Vasculites cutâneas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "baixa",
+    "pontuacao": 0.327,
+    "fonte_prova": "http://www.coseac.uff.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf (baixado do espelho https://www.coseacuff.net.br/concursos/coreme/2019/provas/coreme2019_grupoA.pdf)",
+    "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
+    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2019/provas/UFF-Coreme2019_grupoA_gabarito_apos_recurso.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "100 questões, 20 por área, A–E, sem imagem. Clínica Médica muito ancorada em diretrizes brasileiras citadas no enunciado (SBC hipertensão e dislipidemia, GOLD) e em casos encadeados ('leia o caso e responda às questões 9 e 10'), com perguntas de conduta/tratamento. Dermatologia aparece só como achado clínico dentro de Pediatria, GO e Infectologia, em nível fácil a médio."
+   },
+   {
+    "id": "bancas-uff-2020",
+    "instituicao": "UFF, residência",
+    "uf": "RJ",
+    "banca": "COSEAC/UFF com a COREME do HUAP (a COSEAC fez a seleção de 2002 a 2021; desde 2022 a seleção do HUAP é feita pela EBSERH/ENARE)",
+    "ano": 2020,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 90,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Hanseníase (1)",
+     "Infecções virais e IST (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.32,
+    "fonte_prova": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_prova.pdf",
+    "fonte_gabarito": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
+    "gabarito_preliminar": "https://www.coseacuff.net.br/concursos/coreme/2020/provas/UFF-Coreme2020_grupoA_gabarito_aposrecursos.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "90 questões, 18 por área, A–E, sem imagem. Clínica Médica com predomínio de caso clínico curto (13 de 18 começam com idade/sexo) pedindo diagnóstico ou conduta; poucas negativas. Alternativas em geral curtas em CM e muito longas em Preventiva. A única questão dermatológica pura (hanseníase) vem em Preventiva, no formato 'qual afirmação é evidência para a prática', copiando trechos de manual do MS."
+   },
+   {
+    "id": "bancas-uerj-2021",
+    "instituicao": "UERJ, residência",
+    "uf": "RJ",
+    "banca": "CEPUERJ (Centro de Produção da UERJ)",
+    "ano": 2021,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 60,
+    "n": 1,
+    "anuladas": 0,
+    "temas": [
+     "Eczemas e Dermatites (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 0,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.309,
+    "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/160727969492663874d0b8391f5e5029ba80cbee78e7ee39a/697011814.pdf",
+    "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/161124967099972534d0b8391f5e5029ba80cbee78e7ee39a/1078201016.pdf",
+    "gabarito_preliminar": "https://www.cepuerj.uerj.br/uploads/concursos/160728122795808714d0b8391f5e5029ba80cbee78e7ee39a/543984052.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "CEPUERJ: 4 alternativas (a–d), sem imagem, todas as questões de Clínica Médica são casos clínicos de 400 a 900 caracteres com sinais vitais e exames laboratoriais numéricos; o comando pede 'o diagnóstico mais provável e a conduta/exame, respectivamente' (alternativas em pares), raríssimo EXCETO/INCORRETO. Cobra raciocínio clínico de clínica geral (diretrizes, interpretação de gasometria, líquido pleural/ascítico), não detalhe de livro. Dermatologia só aparece como sinal cutâneo dentro de caso de Clínica ou Pediatria (exantemas, piodermites, colagenoses), em nível fácil a médio."
+   },
+   {
+    "id": "bancas-ufrj-2025",
+    "instituicao": "UFRJ, residência",
+    "uf": "RJ",
+    "banca": "Coordenação de Atividades Educacionais do HUCFF/UFRJ (banca própria da UFRJ)",
+    "ano": 2024,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 150,
+    "n": 2,
+    "anuladas": 0,
+    "temas": [
+     "Micoses superficiais e profundas (1)",
+     "Terapêutica dermatológica e Cirurgia (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 0.5,
+    "iguais": 1,
+    "grau": "pouca Dermatologia para comparar",
+    "pontuacao": 0.295,
+    "fonte_prova": "https://www.residencia.ufrj.br/images/2025/conhecimentos_compressed.pdf",
+    "fonte_gabarito": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
+    "gabarito_preliminar": "https://www.residencia.ufrj.br/images/2025/Gabarito_-_Prova_do_Quadro_I.pdf",
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "150 questões, 4 alternativas, 5 áreas com 30 cada (divisão deduzida da ordem dos temas). Em Clínica Médica, 17 de 30 são casos clínicos curtos (~250 caracteres) e o resto pergunta direta de fato isolado ('Pode-se afirmar...', 'É contraindicação absoluta...'), 1 no formato de afirmativas e 3 com figura. Pouca Dermatologia: só uma questão clara (foto de tinha do couro cabeludo, conduta)."
+   }
+  ],
+  "categorias": [
+   {
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 179,
+    "pct": 0.323
+   },
+   {
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 82,
+    "pct": 0.148
+   },
+   {
+    "categoria": "Dermatoses autoimunes e bolhosas",
+    "n": 67,
+    "pct": 0.121
+   },
+   {
+    "categoria": "Tumores cutâneos e câncer de pele",
+    "n": 49,
+    "pct": 0.088
+   },
+   {
+    "categoria": "Manifestações cutâneas de doenças sistêmicas",
+    "n": 44,
+    "pct": 0.079
+   },
+   {
+    "categoria": "Terapêutica, cirurgia e procedimentos",
+    "n": 30,
+    "pct": 0.054
+   },
+   {
+    "categoria": "Hanseníase e doenças granulomatosas",
+    "n": 23,
+    "pct": 0.041
+   },
+   {
+    "categoria": "Dermatologia pediátrica e genodermatoses",
+    "n": 20,
+    "pct": 0.036
+   },
+   {
+    "categoria": "Fotobiologia e cosmiatria",
+    "n": 19,
+    "pct": 0.034
+   },
+   {
+    "categoria": "Doenças dos cabelos e unhas",
+    "n": 18,
+    "pct": 0.032
+   },
+   {
+    "categoria": "Dermatopatologia e exames complementares",
+    "n": 14,
+    "pct": 0.025
+   },
+   {
+    "categoria": "Semiologia e lesões elementares",
+    "n": 10,
+    "pct": 0.018
+   }
+  ],
+  "assuntos": [
+   {
+    "assunto": "Infecções virais e IST",
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 86,
+    "provas": 36,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Manifestações cutâneas de doenças sistêmicas",
+    "categoria": "Manifestações cutâneas de doenças sistêmicas",
+    "n": 44,
+    "provas": 10,
+    "na_uff": 3
+   },
+   {
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "categoria": "Dermatoses autoimunes e bolhosas",
+    "n": 43,
+    "provas": 21,
+    "na_uff": 4
+   },
+   {
+    "assunto": "Micoses superficiais e profundas",
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 36,
+    "provas": 19,
+    "na_uff": 5
+   },
+   {
+    "assunto": "Infecções bacterianas",
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 31,
+    "provas": 17,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Urticária, Reações a drogas e Farmacodermias",
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 30,
+    "provas": 17,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Terapêutica dermatológica e Cirurgia",
+    "categoria": "Terapêutica, cirurgia e procedimentos",
+    "n": 30,
+    "provas": 8,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Eczemas e Dermatites",
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 24,
+    "provas": 13,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Doenças bolhosas autoimunes",
+    "categoria": "Dermatoses autoimunes e bolhosas",
+    "n": 24,
+    "provas": 8,
+    "na_uff": 5
+   },
+   {
+    "assunto": "Hanseníase",
+    "categoria": "Hanseníase e doenças granulomatosas",
+    "n": 23,
+    "provas": 15,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Dermatozoonoses",
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 21,
+    "provas": 12,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Genodermatoses e Dermatologia pediátrica",
+    "categoria": "Dermatologia pediátrica e genodermatoses",
+    "n": 20,
+    "provas": 10,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Fotobiologia e Cosmiatria",
+    "categoria": "Fotobiologia e cosmiatria",
+    "n": 19,
+    "provas": 6,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 18,
+    "provas": 9,
+    "na_uff": 4
+   },
+   {
+    "assunto": "Cabelos e Unhas",
+    "categoria": "Doenças dos cabelos e unhas",
+    "n": 18,
+    "provas": 6,
+    "na_uff": 3
+   },
+   {
+    "assunto": "Câncer de pele não melanoma",
+    "categoria": "Tumores cutâneos e câncer de pele",
+    "n": 16,
+    "provas": 10,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Dermatopatologia e Exames complementares",
+    "categoria": "Dermatopatologia e exames complementares",
+    "n": 14,
+    "provas": 6,
+    "na_uff": 3
+   },
+   {
+    "assunto": "Melanoma",
+    "categoria": "Tumores cutâneos e câncer de pele",
+    "n": 13,
+    "provas": 10,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Tumores benignos e Lesões pré-malignas",
+    "categoria": "Tumores cutâneos e câncer de pele",
+    "n": 11,
+    "provas": 6,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Semiologia e Lesões elementares",
+    "categoria": "Semiologia e lesões elementares",
+    "n": 10,
+    "provas": 5,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Linfomas cutâneos e Outros tumores malignos",
+    "categoria": "Tumores cutâneos e câncer de pele",
+    "n": 9,
+    "provas": 6,
+    "na_uff": 2
+   },
+   {
+    "assunto": "Discromias",
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 7,
+    "provas": 5,
+    "na_uff": 0
+   },
+   {
+    "assunto": "Leishmaniose e Doenças tropicais",
+    "categoria": "Dermatologia infecciosa e parasitária",
+    "n": 5,
+    "provas": 4,
+    "na_uff": 1
+   },
+   {
+    "assunto": "Acne, Rosácea e Anexos glandulares",
+    "categoria": "Dermatologia clínica e doenças inflamatórias",
+    "n": 3,
+    "provas": 3,
+    "na_uff": 2
+   }
+  ],
+  "cobranca": [
+   {
+    "cobranca": "Diagnóstico",
+    "n": 186
+   },
+   {
+    "cobranca": "Conduta e tratamento",
+    "n": 86
+   },
+   {
+    "cobranca": "Fisiopatologia e imunologia",
+    "n": 56
+   },
+   {
+    "cobranca": "Exame complementar",
+    "n": 46
+   },
+   {
+    "cobranca": "Diagnóstico diferencial",
+    "n": 42
+   },
+   {
+    "cobranca": "Farmacologia",
+    "n": 35
+   },
+   {
+    "cobranca": "Epidemiologia",
+    "n": 32
+   },
+   {
+    "cobranca": "Semiologia e epônimos",
+    "n": 30
+   },
+   {
+    "cobranca": "Procedimento e cirurgia",
+    "n": 21
+   },
+   {
+    "cobranca": "Histopatologia",
+    "n": 21
+   }
+  ],
+  "subtemas_repetidos": [
+   {
+    "tema": "Infecções virais e IST | Sífilis",
+    "n": 8,
+    "provas": 7
+   },
+   {
+    "tema": "Hanseníase | Hanseníase",
+    "n": 7,
+    "provas": 6
+   },
+   {
+    "tema": "Infecções bacterianas | Escarlatina",
+    "n": 6,
+    "provas": 6
+   },
+   {
+    "tema": "Eczemas e Dermatites | Dermatite atópica",
+    "n": 7,
+    "provas": 5
+   },
+   {
+    "tema": "Psoríase e Erupções eritematoescamosas | Psoríase",
+    "n": 5,
+    "provas": 5
+   },
+   {
+    "tema": "Infecções virais e IST | Exantema súbito",
+    "n": 4,
+    "provas": 4
+   },
+   {
+    "tema": "Micoses superficiais e profundas | Pitiríase versicolor",
+    "n": 4,
+    "provas": 4
+   },
+   {
+    "tema": "Manifestações cutâneas de doenças sistêmicas | Sarcoidose",
+    "n": 4,
+    "provas": 4
+   },
+   {
+    "tema": "Câncer de pele não melanoma | Carcinoma basocelular",
+    "n": 4,
+    "provas": 3
+   },
+   {
+    "tema": "Doenças bolhosas autoimunes | Pênfigos",
+    "n": 4,
+    "provas": 3
+   },
+   {
+    "tema": "Colagenoses e Vasculites cutâneas | Doença de Kawasaki",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Colagenoses e Vasculites cutâneas | Vasculite por IgA (Henoch-Schönlein)",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Micoses superficiais e profundas | Esporotricose",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Infecções virais e IST | Sarampo",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Doenças bolhosas autoimunes | Penfigoide bolhoso",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Psoríase e Erupções eritematoescamosas | Pitiríase rósea",
+    "n": 3,
+    "provas": 3
+   },
+   {
+    "tema": "Câncer de pele não melanoma | Câncer não melanoma",
+    "n": 3,
+    "provas": 3
+   }
+  ],
+  "transversais": [
+   {
+    "assunto": "Infecções virais e IST",
+    "provas": 36,
+    "n": 86
+   },
+   {
+    "assunto": "Colagenoses e Vasculites cutâneas",
+    "provas": 21,
+    "n": 43
+   },
+   {
+    "assunto": "Micoses superficiais e profundas",
+    "provas": 19,
+    "n": 36
+   },
+   {
+    "assunto": "Infecções bacterianas",
+    "provas": 17,
+    "n": 31
+   },
+   {
+    "assunto": "Urticária, Reações a drogas e Farmacodermias",
+    "provas": 17,
+    "n": 30
+   },
+   {
+    "assunto": "Hanseníase",
+    "provas": 15,
+    "n": 23
+   },
+   {
+    "assunto": "Eczemas e Dermatites",
+    "provas": 13,
+    "n": 24
+   },
+   {
+    "assunto": "Dermatozoonoses",
+    "provas": 12,
+    "n": 21
+   },
+   {
+    "assunto": "Manifestações cutâneas de doenças sistêmicas",
+    "provas": 10,
+    "n": 44
+   },
+   {
+    "assunto": "Genodermatoses e Dermatologia pediátrica",
+    "provas": 10,
+    "n": 20
+   },
+   {
+    "assunto": "Câncer de pele não melanoma",
+    "provas": 10,
+    "n": 16
+   },
+   {
+    "assunto": "Melanoma",
+    "provas": 10,
+    "n": 13
+   },
+   {
+    "assunto": "Psoríase e Erupções eritematoescamosas",
+    "provas": 9,
+    "n": 18
+   },
+   {
+    "assunto": "Terapêutica dermatológica e Cirurgia",
+    "provas": 8,
+    "n": 30
+   },
+   {
+    "assunto": "Doenças bolhosas autoimunes",
+    "provas": 8,
+    "n": 24
+   }
+  ],
+  "bancas": [
+   {
+    "banca": "CEPUERJ (UERJ)",
+    "referencia": "UERJ",
+    "provas": "Residência UERJ 2021–2027 e pré-requisito de Clínica Médica 2027",
+    "estilo": "4 alternativas, sem imagem. Clínica Médica quase toda em caso clínico longo (400 a 700 caracteres), com sinais vitais e exames numéricos e comando duplo (diagnóstico e conduta). Quase nunca usa EXCETO. Segue diretriz atual, mas já seguiu o livro citado no enunciado contra o protocolo do Ministério (hanseníase em 2024).",
+    "dermatologia": "0 a 4 questões por prova de residência, como pista dentro de caso de Clínica ou Pediatria (endocardite com estigmas cutâneos, gonococcemia, dermatomiosite, exantemas).",
+    "repete": "Repete o formato todo ano e temas de Clínica (endocardite, gonococcemia com pústulas, asma, hipoventilação do obeso, doença de Paget).",
+    "para_a_prova": "As 35 de Clínica da pós da UERJ devem vir no molde CEPUERJ. Melhor treino de Clínica: o caderno do pré-requisito de Clínica Médica 2027. As 15 de Dermatologia são da comissão do Serviço de Dermatologia do HUPE: sem prova pública para comparar."
+   },
+   {
+    "banca": "COSEAC / Faculdade de Medicina da UFF",
+    "referencia": "UFF (prova parecida)",
+    "provas": "Pós UFF 2026, concurso de médico dermatologista 2025, residência UFF 2019–2021",
+    "estilo": "Afirmativa correta com detalhe de livro (Sampaio-Rivitti, Azulay), 5 alternativas, sequências de 3 questões sobre o mesmo caso (histopatologia, imunofluorescência, tratamento).",
+    "dermatologia": "Nível de especialista: 34 a 50 questões, todas de Dermatologia, com buloses, farmacodermias graves, micoses profundas, fotodermatoses, unhas e sífilis.",
+    "repete": "Sim: o concurso de 2025 e a pós de 2026 repetem formato e vários pontos (esporotricose articular, xantoma eruptivo, granuloma anular, lúpus induzido, AGEP/NET).",
+    "para_a_prova": "O concurso de 2025 é o melhor simulado achado para a pós da UFF e para a parte de Dermatologia aprofundada do Azulay e da Policlínica. A residência da UFF (hoje pelo ENARE) não serve de modelo."
+   },
+   {
+    "banca": "FMP/UNIFASE (Petrópolis)",
+    "referencia": "HCE",
+    "provas": "Gabaritos da pós em Dermatologia e Alergia 2020–2026; sem caderno",
+    "estilo": "4 alternativas; 30 de Clínica Médica e 10 de Inglês na pós. Pistas não conferidas sugerem perguntas diretas com EXCETO.",
+    "dermatologia": "A prova do HCE não tem Dermatologia.",
+    "repete": "Não dá para afirmar sem caderno.",
+    "para_a_prova": "Treinar Clínica Médica em formato de 4 alternativas; o CEDER (Recife, só Clínica Médica, banca IAUPE) serve de treino de formato."
+   },
+   {
+    "banca": "Instituto Carlos Chagas (ICC)",
+    "referencia": "HCAP",
+    "provas": "Nenhum caderno ou gabarito público",
+    "estilo": "Sem base. O edital lista Dermatologia, Clínica Médica, Pediatria, Cirurgia e Ginecologia e Obstetrícia, sem dizer quantas de cada.",
+    "dermatologia": "—",
+    "repete": "—",
+    "para_a_prova": "Usar as provas de pós (UEPA, UNITAU, UFF) para a Dermatologia e o acesso direto para as outras áreas."
+   },
+   {
+    "banca": "Azulay e Policlínica (bancas próprias)",
+    "referencia": "Azulay, Policlínica",
+    "provas": "Só gabaritos (Azulay) ou nada (Policlínica)",
+    "estilo": "Pelos relatos: Dermatologia aprofundada, prova difícil; Azulay com 25 de Clínica (peso 2) e 25 de Dermatologia, Policlínica com 25 de Dermatologia e 5 de Clínica.",
+    "dermatologia": "Temas relatados: epônimos e sinais, buloses com imunofluorescência, lúpus e autoanticorpos, hanseníase (reações e efeitos da poliquimioterapia), micoses (esporotricose, paracoccidioidomicose), farmacodermias.",
+    "repete": "Sem caderno para conferir.",
+    "para_a_prova": "O estilo esperado fica mais perto da pós UFF, do concurso COSEAC 2025, da UEPA e da UNITAU do que das residências."
+   },
+   {
+    "banca": "UEPA (pós em Dermatologia, banca própria)",
+    "referencia": null,
+    "provas": "Pós 2023 (caderno) e 2024 (só gabarito)",
+    "estilo": "Só Dermatologia, 4 alternativas, sem imagem, casos curtos e muito 'analise as afirmativas I a IV' e 'assinale a incorreta'. Bibliografia Azulay e Belda.",
+    "dermatologia": "Nível fácil a médio; pesa infecciosa e tropical (hanseníase, micoses, IST) e epônimos clássicos (Wood, Brocq, Nikolsky, Koebner, roda de leme).",
+    "repete": "Um caderno só.",
+    "para_a_prova": "A prova mais parecida achada: 50 questões, todas classificáveis, gabarito definitivo."
+   },
+   {
+    "banca": "UNITAU (aperfeiçoamento em Dermatologia, banca própria)",
+    "referencia": null,
+    "provas": "2022 e 2023 (caderno); 2025 e 2026 (só gabarito)",
+    "estilo": "4 dissertativas e 30 objetivas de 5 alternativas, sem imagem; perguntas curtas, associação de colunas, epônimos, um pouco de cosmiatria.",
+    "dermatologia": "2023 mais difícil que 2022 (Stewart-Treves, GLUT-1, tricoptilose, colarete de Biett).",
+    "repete": "Sim: drogas acneiformes, escabiose do lactente, dermatomiosite, lúpus cutâneo, unhas e paracoccidioidomicose nos dois anos (e na UFF).",
+    "para_a_prova": "Bom treino de epônimos e associações. A de 2023 não tem gabarito publicado."
+   },
+   {
+    "banca": "Comissão de Título da SBD (TED)",
+    "referencia": null,
+    "provas": "TED 2022, 2025, 2026 classificados; 2020, 2021, 2023, 2024 só listados",
+    "estilo": "80 questões de 4 alternativas; só um quarto em caso clínico curto; muito V/F, I-II-III, associação e asserção-razão. Detalhe de livro-texto: percentuais, genes, epônimos, latência.",
+    "dermatologia": "Manifestações sistêmicas, terapêutica e cirurgia, cosmiatria, unhas, colagenoses e genodermatoses pesam muito.",
+    "repete": "Sim: lúpus induzido por droga, IgA linear por vancomicina, histiocitoses, dermatoses da gestação, carcinoma basocelular de alto risco, porfirias, sinais ungueais e lasers e peelings voltam entre anos.",
+    "para_a_prova": "Bom para buloses, imunofluorescência, histopatologia típica e farmacodermias. Fundo demais para pós: cirurgia reconstrutiva, física de lasers, genética molecular, escores e síndromes raríssimas."
+   },
+   {
+    "banca": "COREME HCFMRP (USP-RP)",
+    "referencia": null,
+    "provas": "Residência 2026 e 2027",
+    "estilo": "Quase sempre com foto, espalhada por todas as áreas.",
+    "dermatologia": "A que mais cobra entre as residências (média 7,5 por prova) e a mais perto da cobrança de especialista: teste de contato, KOH, histologia da hanseníase, úlcera de Marjolin, eritema nodoso hansênico.",
+    "repete": "Dois anos só.",
+    "para_a_prova": "Melhor prova de residência para treinar Dermatologia."
+   },
+   {
+    "banca": "UEPA (PSU-PA, residência)",
+    "referencia": null,
+    "provas": "Residência 2025 e 2026",
+    "estilo": "Médio; alternativas com epônimos (Auspitz, Zileri, Brocq).",
+    "dermatologia": "A residência mais 'dermatológica': hanseníase em detalhe, DRESS × SSJ/NET, angioedema por IECA.",
+    "repete": "Hanseníase nos dois anos.",
+    "para_a_prova": "Bom treino de hanseníase e farmacodermias."
+   },
+   {
+    "banca": "Outras bancas de residência",
+    "referencia": null,
+    "provas": "Instituto Verbena/UFG, Strix, Instituto AOCP, FGV, FUVEST, UNICAMP, FUNDMED, Nucvest, COREME UNIFESP, FUNDATEC, VUNESP, INEP",
+    "estilo": "Dermatologia de clínico geral e pediatra, quase sempre fácil; FUVEST é a mais difícil; FGV e Verbena descrevem quadros clássicos.",
+    "dermatologia": "2 a 7 questões por prova. Temas que todas cobram: sífilis (10 bancas), exantemas da infância (11), hanseníase (6), piodermites e escarlatina (6), outras IST (8), melanoma (6), herpes e zóster (6), dermatite de contato (5), urticária e angioedema (5), escabiose (6), farmacodermia grave (4), Henoch-Schönlein (4), Kawasaki (4).",
+    "repete": "Sífilis e hanseníase voltam todo ano na PUC-SP; DRESS/SSJ por carbamazepina em dois anos seguidos na UNIFESP.",
+    "para_a_prova": "Base obrigatória: são os temas que qualquer banca acha essenciais."
+   }
+  ],
+  "despercebidos": [
+   {
+    "assunto": "Discromias",
+    "provas": 5,
+    "n": 7
+   }
+  ]
+ },
  "avisos": [
   "HCAP / Instituto Carlos Chagas: divisão por disciplina desconhecida; a prova não entra no peso combinado"
  ]

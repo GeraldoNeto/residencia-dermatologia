@@ -1,0 +1,44 @@
+{
+ "id": "acesso-uerj-2027",
+ "frente": "acesso",
+ "instituicao": "Universidade do Estado do Rio de Janeiro (UERJ), Residência Médica 2027, acesso direto",
+ "uf": "RJ",
+ "banca": "CEPUERJ (Centro de Produção da UERJ)",
+ "ano": 2027,
+ "tipo": "residencia-acesso-direto",
+ "especialidade": "Acesso direto",
+ "total_questoes": 100,
+ "fonte_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/de0518ce168ce8827997a6636781110af3707e4a5e90b8b8a4026d5858f39cd6.pdf",
+ "fonte_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/320b3f8712a8dcd0542a9f4f3dfbd775914fa262ed5fc890ea8a8158e62b6cc7.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2027/49fdcbb3b0ca6379082a63f39faff7d68dd5973aca68391b8b0e01f8e69d8e9a.pdf",
+ "selo": "oficial",
+ "onde_achou": "site do CEPUERJ (link já guardado em dados/fase3)",
+ "conferencia_gabarito": "Documento intitulado só 'Gabarito' (prova de 01/11/2026), sem anuladas e sem indicação de preliminar ou definitivo.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/acesso-uerj-2027/prova.pdf",
+  "estudo-rj/provas-similares/acesso-uerj-2027/gabarito.pdf"
+ ],
+ "questoes_derm": [
+  {
+   "n": 64,
+   "assunto": "Colagenoses e Vasculites cutâneas",
+   "subassunto": "Dermatomiosite com pneumopatia: sinal do xale fotossensível e CPK elevada",
+   "cobranca": "semiologia-epônimo",
+   "imagem": false,
+   "nivel": "medio",
+   "gabarito": "A",
+   "anulada": false,
+   "igual_uff": 31
+  }
+ ],
+ "outras_disciplinas": {
+  "Medicina de Família e Comunidade": 20,
+  "Ginecologia e Obstetrícia": 20,
+  "Cirurgia": 20,
+  "Clínica Médica": 19,
+  "Pediatria": 20
+ },
+ "estilo": "Banca CEPUERJ: 20 questões por área, 4 alternativas, casos clínicos médios e alternativas longas que combinam dois itens (diagnóstico e conduta, sinal e exame). Dermatologia quase ausente; só aparece como sinal cutâneo dentro de doença sistêmica (dermatomiosite).",
+ "obs": "Divisão por área impressa (MFC 1–20, GO 21–40, Cirurgia 41–60, Clínica 61–80, Pediatria 81–100). Mesma banca (CEPUERJ) da especialização em Dermatologia da UERJ, prova de referência. Não incluídas: Q12 (suspeita de sarampo: prazos de notificação, bloqueio e vitamina A), Q90 (síndrome de Alagille com prurido colestático), Q99 (vacinação de bloqueio do sarampo). Gabarito pós-recurso (frente bancas): anulou Q10 e Q18 e trocou a Q91; a questão de Dermatologia (Q64, dermatomiosite) não mudou."
+}

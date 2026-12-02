@@ -1,0 +1,79 @@
+{
+  "id": "acesso-pucsp-2026",
+  "frente": "acesso",
+  "instituicao": "Pontifícia Universidade Católica de São Paulo (PUC-SP), Residência Médica 2026 (Sorocaba)",
+  "uf": "SP",
+  "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2026/abad/gabarito-e-prova/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2026-A4-v3-direito-autoral-dig.pdf",
+  "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2026/abad/gabarito-e-prova/Gabarito-Geral-Acesso-Direto-e-Area-Basica_RM-PUCSP2026_Publicacao_28112025.pdf",
+  "gabarito_tipo": "sem indicação",
+  "gabarito_definitivo_url": null,
+  "selo": "oficial",
+  "onde_achou": "site do Nucvest (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito republicado em 28/11/2025 (correção de erro de digitação em Clínica Médica) e já com anuladas Q2, Q48 e Q92, o que indica versão após recursos; o documento não usa a palavra 'definitivo'. A questão de hanseníase (Q2) foi ANULADA.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-pucsp-2026/prova.pdf",
+    "estudo-rj/provas-similares/acesso-pucsp-2026/gabarito.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 2,
+      "assunto": "Hanseníase",
+      "subassunto": "Hanseníase por foto: valor de baciloscopia, anti-PGL1 e histologia",
+      "cobranca": "exame-complementar",
+      "imagem": true,
+      "nivel": "medio",
+      "gabarito": null,
+      "anulada": true,
+      "igual_uff": 12,
+      "obs": "questão anulada no gabarito oficial; foto de máculas hipocrômicas no dorso com teste de sensibilidade"
+    },
+    {
+      "n": 17,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Púrpura palpável com vasculite leucocitoclástica e c-ANCA: granulomatose com poliangeíte",
+      "cobranca": "diagnostico-diferencial",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 44,
+      "obs": "fronteira com Reumatologia"
+    },
+    {
+      "n": 44,
+      "assunto": "Colagenoses e Vasculites cutâneas",
+      "subassunto": "Doença de Kawasaki: sinais diagnósticos (EXCETO)",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "fronteira com Pediatria"
+    },
+    {
+      "n": 46,
+      "assunto": "Infecções bacterianas",
+      "subassunto": "Escarlatina: exantema puntiforme em dobras e palidez perioral",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 18,
+    "Cirurgia": 20,
+    "Pediatria": 18,
+    "Medicina Preventiva e Social": 20,
+    "Ginecologia e Obstetrícia": 20
+  },
+  "estilo": "Prova da PUC-SP (Sorocaba) com 20 questões por área, 4 alternativas, misturando casos curtos e perguntas diretas de memorização (pedem o EXCETO, a correlação, o tratamento padrão). Dermatologia entra por foto clínica em Clínica Médica (hanseníase) e por exantemas e vasculites em Pediatria e Clínica.",
+  "obs": "Divisão por área impressa no caderno e no gabarito (Clínica 1–20, Cirurgia 21–40, Pediatria 41–60, Preventiva 61–80, GO 81–100). Não incluídas: Q42 (correlação doença exantemática × agente, sem padrão de exantema), Q45 (tratamento de Kawasaki com imunoglobulina), Q70 (esporotricose como agravo de notificação semanal, só legislação)."
+}

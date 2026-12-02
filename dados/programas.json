@@ -13668,15 +13668,15 @@
     },
     {
      "ano": 2026,
-     "descricao": "UERJ 2026, acesso direto: gabarito pós-recurso (caderno não está mais publicado)",
-     "link_prova": null,
+     "descricao": "UERJ 2026, acesso direto: caderno e gabarito pós-recurso",
+     "link_prova": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/79562cc62095e2ad3e2e7234cbae5148f5f003dc9edb0874c3cf5acaa504a1d1.pdf",
      "link_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/S04597_2026/ff8c5d9122e1b1e2c1e607802372101232687c89c72ded205740da5a8859db66.pdf",
      "selo": "oficial"
     },
     {
      "ano": 2025,
-     "descricao": "UERJ 2025, acesso direto: gabarito pós-recurso (caderno não está mais publicado)",
-     "link_prova": null,
+     "descricao": "UERJ 2025, acesso direto: caderno e gabarito pós-recurso",
+     "link_prova": "https://www.cepuerj.uerj.br/uploads/concursos/173301965438690794d0b8391f5e5029ba80cbee78e7ee39a/766307404.pdf",
      "link_gabarito": "https://www.cepuerj.uerj.br/uploads/concursos/173446515942074584d0b8391f5e5029ba80cbee78e7ee39a/706086236.pdf",
      "selo": "oficial"
     }

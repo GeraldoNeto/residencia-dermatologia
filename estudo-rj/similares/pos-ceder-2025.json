@@ -1,0 +1,35 @@
+{
+ "id": "pos-ceder-2025",
+ "frente": "pos",
+ "instituicao": "Centro de Estudos Dermatológicos do Recife (CEDER): Processo Seletivo do Curso de Especialização em Dermatologia credenciado pela SBD, ingresso 2025",
+ "uf": "PE",
+ "banca": "IAUPE Concursos / UPENET (Instituto de Apoio à Fundação Universidade de Pernambuco)",
+ "ano": 2025,
+ "data_prova": "início de fevereiro de 2025 (gabarito preliminar de 03/02/2025; definitivo de 10/02/2025)",
+ "ingresso": 2025,
+ "tipo": "pos-dermatologia",
+ "especialidade": "Dermatologia (pós credenciada SBD)",
+ "total_questoes": 50,
+ "fonte_prova": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/PROVA_CLINICA_MEDICA.pdf",
+ "fonte_gabarito": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
+ "gabarito_tipo": "definitivo",
+ "gabarito_definitivo_url": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO%20DEFINITIV.pdf",
+ "gabarito_preliminar_url": "http://www.upenet.com.br/concursos/25_CEDER/Provas%20e%20gabaritos/GABARITO_PRELIMINAR_03022025.pdf",
+ "selo": "oficial",
+ "onde_achou": "Página do concurso na UPENET (http://www.upenet.com.br/concursos/25_CEDER/), listada em http://www.upenet.com.br/concluido/2025/",
+ "conferencia_gabarito": "Preliminar x definitivo: só a questão 17 mudou (C → B, pneumonia comunitária); nenhuma anulada. Nenhuma questão de Dermatologia alterada.",
+ "arquivos_locais": [
+  "estudo-rj/provas-similares/pos-ceder-2025/prova-clinica-medica_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2025/gabarito-preliminar_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2025/gabarito-definitivo_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2025/edital_upenet.pdf",
+  "estudo-rj/provas-similares/pos-ceder-2025/comunicado-02-conteudo_upenet.pdf"
+ ],
+ "questoes_derm": [
+  {"n": 19, "assunto": "Colagenoses e Vasculites cutâneas", "subassunto": "LES, critérios EULAR/ACR 2019: domínio mucocutâneo (lúpus agudo x discoide)", "cobranca": "diagnostico", "imagem": false, "nivel": "medio", "gabarito": "E", "anulada": false, "obs": "Questão de Reumatologia; incluída porque a alternativa correta (a INCORRETA) depende de saber que lesões cutâneas do mesmo domínio não se somam. Na dúvida, incluída."},
+  {"n": 21, "assunto": "Colagenoses e Vasculites cutâneas", "subassunto": "Dermatomiosite: Gottron, heliotropo, forma amiopática, anti-MDA5, neoplasia", "cobranca": "diagnostico", "imagem": false, "nivel": "facil", "gabarito": "D", "anulada": false, "igual_uff": 31, "obs": "UFF 31 cobra a clínica da dermatomiosite; aqui o ponto é que a ausência de pele não exclui (e há forma amiopática)."}
+ ],
+ "outras_disciplinas": {"Clínica Médica": 48},
+ "estilo": "Prova só de Clínica Médica (o comunicado nº 02 tirou o conteúdo de SUS), 50 questões de 5 alternativas (A–E), sem imagem. Casos clínicos curtos ambientados em Recife e no interior de PE, perguntando conduta inicial, exame confirmatório ou diagnóstico, e muitas questões 'é INCORRETO afirmar'. Cobra diretrizes recentes (EULAR/ACR 2019, ACLS, rastreamento de câncer colorretal) em nível de residência; quase nada de Dermatologia.",
+ "obs": "Formato parecido com a prova do HCE/UNIFASE (só Clínica Médica). Fora da contagem de Dermatologia: Q4 (anafilaxia por picada de abelha, conduta de emergência), Q23 (dengue com exantema), Q26 (mononucleose com exantema) e Q30 (eritema nodoso como manifestação de DII, só como alternativa). Edital: etapa única, 4 horas, 3 vagas, curso de 3 anos. A UPENET só tem as seleções de 2025 e 2026 do CEDER; edições anteriores não aparecem no portal."
+}

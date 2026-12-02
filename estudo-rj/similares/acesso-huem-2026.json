@@ -1,0 +1,99 @@
+{
+  "id": "acesso-huem-2026",
+  "frente": "acesso",
+  "instituicao": "Hospital Universitário Evangélico Mackenzie (HUEM, Curitiba), Residência Médica 2026",
+  "uf": "PR",
+  "banca": "FGV Conhecimento",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://conhecimento.fgv.br/sites/default/files/concursos/101-prova-geral-nsc101-tipo-1.pdf",
+  "fonte_gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-huem-resisdencia-medica.pdf",
+  "selo": "oficial",
+  "onde_achou": "site da FGV Conhecimento (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito definitivo das provas de 14/12/2025; o bloco 'Acesso Direto - 1' (igual para todas as especialidades de acesso direto) foi conferido com respostas óbvias (Q1 sarcoidose = D, Q56 mão-pé-boca = D). Anuladas Q21 e Q88, nenhuma de Dermatologia.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-huem-2026/prova-tipo1.pdf",
+    "estudo-rj/provas-similares/acesso-huem-2026/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 1,
+      "assunto": "Manifestações cutâneas de doenças sistêmicas",
+      "subassunto": "Lúpus pérnio e granuloma não caseoso: sarcoidose",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "obs": "lesão cutânea é uma das pistas; questão de Pneumologia"
+    },
+    {
+      "n": 8,
+      "assunto": "Manifestações cutâneas de doenças sistêmicas",
+      "subassunto": "Livedo reticular e dedo azul após cirurgia de aorta: ateroembolismo",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "obs": "fronteira com Nefrologia/Vascular"
+    },
+    {
+      "n": 37,
+      "assunto": "Melanoma",
+      "subassunto": "Melanoma plantar Breslow 1,8 mm: margem de 2 cm e linfonodo sentinela",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "E",
+      "anulada": false,
+      "igual_uff": 24
+    },
+    {
+      "n": 55,
+      "assunto": "Genodermatoses e Dermatologia pediátrica",
+      "subassunto": "Melanose pustulosa transitória neonatal: características",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "B",
+      "anulada": false
+    },
+    {
+      "n": 56,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Doença mão-pé-boca: diagnóstico pela distribuição das vesículas",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    },
+    {
+      "n": 60,
+      "assunto": "Dermatozoonoses",
+      "subassunto": "Escabiose: pápulas pruriginosas em dobras com contato familiar",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 41
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 18,
+    "Cirurgia": 19,
+    "Pediatria": 17,
+    "Ginecologia e Obstetrícia": 20,
+    "Medicina Preventiva e Social": 20
+  },
+  "estilo": "FGV: 20 questões por área, 5 alternativas, casos curtos e objetivos; usa afirmativas I/II/III e 'está correto o que se afirma em'. Dermatologia concentrada em Pediatria (dermatoses do recém-nascido, exantemas, escabiose) e Cirurgia (margem do melanoma), com sinais cutâneos como pista em Clínica.",
+  "obs": "Caderno com divisão impressa por área (Clínica 1–20, Cirurgia 21–40, Pediatria 41–60, GO 61–80, Preventiva 81–100). Cabeçalho do caderno diz 'Processo seletivo 2025', aplicado em 14/12/2025 para ingresso em 2026. Não incluídas: Q16 (LES, só serosite/hematológico/renal), Q43 (glomerulonefrite pós-impetigo, Nefrologia), Q74 (tricomoníase)."
+}

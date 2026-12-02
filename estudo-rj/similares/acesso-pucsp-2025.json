@@ -1,0 +1,90 @@
+{
+  "id": "acesso-pucsp-2025",
+  "frente": "acesso",
+  "instituicao": "Pontifícia Universidade Católica de São Paulo (PUC-SP), Residência Médica 2025 (Sorocaba)",
+  "uf": "SP",
+  "banca": "Nucvest (Núcleo de Vestibulares e Concursos da PUC-SP / Fundação São Paulo)",
+  "ano": 2025,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 100,
+  "fonte_prova": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/AREAS-BASICAS-ACESSO-DIRETO-ResidenciaPuc-2025-A4-DIREITO-AUTORAL.pdf",
+  "fonte_gabarito": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://www.nucvest.com.br/downloads/pucsp/residencia-medica/2025/abad/gabarito-e-provas/Gabarito-Geral-Acesso-Direto-e-Area-Bassica-RM-PUCSP2025-Pos-Recurso.pdf",
+  "selo": "oficial",
+  "onde_achou": "site do Nucvest (link já guardado em dados/fase3)",
+  "conferencia_gabarito": "Gabarito pós-recurso: anuladas Q11, Q19, Q52, Q55 e Q79; nenhuma é de Dermatologia.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-pucsp-2025/prova.pdf",
+    "estudo-rj/provas-similares/acesso-pucsp-2025/gabarito-pos-recurso.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 17,
+      "assunto": "Hanseníase",
+      "subassunto": "Hanseníase com áreas dormentes: tratamento, reações e forma neural pura",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "D",
+      "anulada": false,
+      "igual_uff": 12
+    },
+    {
+      "n": 47,
+      "assunto": "Genodermatoses e Dermatologia pediátrica",
+      "subassunto": "Wiskott-Aldrich: eczema, infecções e plaquetas pequenas",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 33,
+      "obs": "imunodeficiência primária com eczema; fronteira com Imunologia/Pediatria"
+    },
+    {
+      "n": 53,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Eritema infeccioso: face esbofeteada e exantema rendilhado",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false,
+      "obs": "exantema infeccioso pediátrico, fronteira com Pediatria"
+    },
+    {
+      "n": 54,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Eritema infeccioso: agente (parvovírus B19)",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "C",
+      "anulada": false,
+      "obs": "questão encadeada à Q53"
+    },
+    {
+      "n": 86,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis: teste rápido reagente com VDRL não reagente, conduta",
+      "cobranca": "exame-complementar",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "A",
+      "anulada": false,
+      "igual_uff": 7,
+      "obs": "questão do bloco de GO, cenário de atenção primária"
+    }
+  ],
+  "outras_disciplinas": {
+    "Clínica Médica": 19,
+    "Cirurgia": 20,
+    "Pediatria": 17,
+    "Medicina Preventiva e Social": 20,
+    "Ginecologia e Obstetrícia": 19
+  },
+  "estilo": "Mesmo formato Nucvest: 20 por área, 4 alternativas, enunciados curtos e perguntas de memorização, às vezes em par (diagnóstico numa questão e agente na seguinte). Dermatologia cobrada no nível do generalista: hanseníase em afirmativas, exantemas clássicos, sífilis com testes discordantes.",
+  "obs": "Divisão por área impressa no caderno (Clínica 1–20, Cirurgia 21–40, Pediatria 41–60, Preventiva 61–80, GO 81–100). Não incluídas: Q30 (hiperpigmentação na doença de Addison, Endocrinologia), Q46 (síndrome hemolítico-urêmica com púrpura)."
+}

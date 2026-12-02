@@ -1,0 +1,104 @@
+{
+  "id": "acesso-psuba-2026",
+  "frente": "acesso",
+  "instituicao": "Processo Seletivo Unificado de Residência Médica da Bahia (PSU-BA / ABAEM) 2026",
+  "uf": "BA",
+  "banca": "Strix Educação para a ABAEM",
+  "ano": 2026,
+  "tipo": "residencia-acesso-direto",
+  "especialidade": "Acesso direto",
+  "total_questoes": 75,
+  "fonte_prova": "https://strixeducacao.com.br/wp-content/uploads/2025/11/ABAEM_2026_ACESSO-DIRETO.pdf",
+  "fonte_gabarito": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://strixeducacao.com.br/wp-content/uploads/2026/01/GABARITO-DEFINITIVO_AD_PADRAO-DE-RESPOSTAS-2026.1.pdf",
+  "selo": "oficial",
+  "onde_achou": "site da Strix; link já guardado em dados/fase3",
+  "conferencia_gabarito": "Gabarito definitivo das objetivas 1–45 e padrão de respostas definitivo das questões de resposta curta 46–75 (publicado em 28/01/2026). Nas de resposta curta, 'gabarito' traz o resumo do padrão oficial.",
+  "arquivos_locais": [
+    "estudo-rj/provas-similares/acesso-psuba-2026/prova.pdf",
+    "estudo-rj/provas-similares/acesso-psuba-2026/gabarito-definitivo.pdf"
+  ],
+  "questoes_derm": [
+    {
+      "n": 31,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Urticária aguda alimentar na criança: mecanismo IgE/mastócito",
+      "cobranca": "fisiopatologia-imunologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "A",
+      "anulada": false
+    },
+    {
+      "n": 32,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Urticária aguda sem sinal sistêmico: anti-histamínico de 2ª geração",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "B",
+      "anulada": false
+    },
+    {
+      "n": 33,
+      "assunto": "Urticária, Reações a drogas e Farmacodermias",
+      "subassunto": "Urticária aguda na infância: epidemiologia e gatilhos alimentares e virais",
+      "cobranca": "epidemiologia",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "D",
+      "anulada": false
+    },
+    {
+      "n": 61,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis recente na gestação: esquema de penicilina benzatina (resposta curta)",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "Penicilina benzatina 2,4 milhões UI IM, dose única",
+      "anulada": false,
+      "obs": "resposta curta discursiva; fronteira com Obstetrícia"
+    },
+    {
+      "n": 62,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Gestante com sífilis e alergia à penicilina: dessensibilização (resposta curta)",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "medio",
+      "gabarito": "Dessensibilização hospitalar à penicilina",
+      "anulada": false,
+      "obs": "resposta curta discursiva"
+    },
+    {
+      "n": 63,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sífilis na gestação: tratar parcerias para evitar reinfecção (resposta curta)",
+      "cobranca": "conduta-tratamento",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "Rastrear e tratar parceiros sexuais",
+      "anulada": false,
+      "obs": "resposta curta discursiva"
+    },
+    {
+      "n": 64,
+      "assunto": "Infecções virais e IST",
+      "subassunto": "Sarampo: agente pelo exantema retroauricular e manchas de Koplik (resposta curta)",
+      "cobranca": "diagnostico",
+      "imagem": false,
+      "nivel": "facil",
+      "gabarito": "Vírus do sarampo (Morbillivirus)",
+      "anulada": false,
+      "igual_uff": 42,
+      "obs": "resposta curta; exantema infeccioso pediátrico, fronteira Pediatria"
+    }
+  ],
+  "outras_disciplinas": {
+    "Não discriminado (25 situações-problema de 3 questões cada, áreas básicas misturadas; 45 de múltipla escolha e 30 de resposta curta)": 68
+  },
+  "estilo": "Formato próprio: situações-problema com 3 questões encadeadas; 1–45 de múltipla escolha (4 alternativas) e 46–75 de resposta curta escrita, corrigida por padrão de resposta. Dermatologia aparece como bloco inteiro de um caso (urticária aguda, sífilis na gestação, sarampo), cobrando mecanismo, conduta e protocolo do Ministério da Saúde.",
+  "obs": "Não incluídas: Q65 e Q66 (isolamento e vigilância do sarampo), Q57–60 (acne e acantose como dados da síndrome dos ovários policísticos)."
+}
