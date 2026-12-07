@@ -47,7 +47,7 @@ async function visita(a) {
     const tipo = r.headers.get('content-type') || '';
     const buf = Buffer.from(await r.arrayBuffer());
     if (!/html|text/i.test(tipo)) return {hash: crypto.createHash('sha1').update(buf).digest('hex'), docs: [], tipo};
-    const cs = (tipo.match(/charset=([w-]+)/i) || buf.slice(0, 2000).toString('latin1').match(/charset=["']?([w-]+)/i) || [])[1] || 'utf-8';
+    const cs = (tipo.match(/charset=([\w-]+)/i) || buf.slice(0, 2000).toString('latin1').match(/charset=["']?([\w-]+)/i) || [])[1] || 'utf-8';
     let h; try { h = new TextDecoder(cs.toLowerCase()).decode(buf); } catch { h = buf.toString('utf8'); }
     const tt = titulos(h, r.url), ts = {}; for (const [u, x] of Object.entries(tt)) ts[semNome(u)] = semNome(x);
     return {hash: crypto.createHash('sha1').update(texto(h)).digest('hex'), docs: [...new Set(docs(h, r.url).map(semNome))], titulos: ts, tipo};

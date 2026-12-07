@@ -313,24 +313,61 @@
       "endereco": "Rua Marquês de Paraná, 303, 7º andar, Centro, Niterói/RJ, CEP 24033-900",
       "natureza": "federal",
       "processo": "Pós Dermato UFF (Especialização HUAP) 2027",
-      "banca": null,
+      "banca": "Faculdade de Medicina da UFF (Comissão de seleção, Edital Unificado CMM)",
       "ciclo_2027": {
-        "vagas": null,
-        "inscricao_inicio": null,
-        "inscricao_fim": null,
-        "prova_1a_fase": null,
-        "resultado_previsto": null,
-        "taxa_reais": null,
-        "etapas_descricao": null,
-        "link_edital": null,
-        "link_inscricao": null,
-        "link_processo": null,
-        "fonte": null,
-        "selo": null,
-        "outras_etapas": []
+        "vagas": 2,
+        "inscricao_inicio": "2027-01-01",
+        "inscricao_fim": "2027-01-22",
+        "prova_1a_fase": "2027-01-31",
+        "resultado_previsto": "2027-03-01",
+        "taxa_reais": 400,
+        "etapas_descricao": "1ª etapa (peso 4): prova escrita objetiva de 50 questões de múltipla escolha só de Dermatologia, 31/01/2027 das 10h às 13h, aprovação com nota ≥ 7,0 (0-10); vão à 2ª etapa os candidatos mais bem classificados até 3× o número de vagas. 2ª etapa (peso 1): análise curricular. Sem entrevista.",
+        "link_edital": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf",
+        "link_inscricao": "https://app.uff.br/pasuff",
+        "link_processo": "https://editais.uff.br/11855",
+        "fonte": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf",
+        "selo": "oficial",
+        "outras_etapas": [
+          {
+            "etapa": "Pedido de isenção da taxa (até 11/12/2026)",
+            "data": "2026-12-07"
+          },
+          {
+            "etapa": "Resultado da isenção",
+            "data": "2026-12-16"
+          },
+          {
+            "etapa": "Homologação das inscrições",
+            "data": "2027-01-26"
+          },
+          {
+            "etapa": "Resultado da prova escrita (recurso até 05/02)",
+            "data": "2027-02-04"
+          },
+          {
+            "etapa": "Convocação para a análise curricular",
+            "data": "2027-02-12"
+          },
+          {
+            "etapa": "Entrega dos comprovantes do currículo (até 17/02)",
+            "data": "2027-02-15"
+          },
+          {
+            "etapa": "Resultado da análise curricular",
+            "data": "2027-02-25"
+          },
+          {
+            "etapa": "Resultado final e matrícula (até 04/03)",
+            "data": "2027-03-01"
+          },
+          {
+            "etapa": "Início das aulas",
+            "data": "2027-03-08"
+          }
+        ]
       },
       "historico": [],
-      "observacoes": "Credenciado pela SBD (consta como 'Hospital Universitário Antonio Pedro - UFF' em https://www.sbd.org.br/centros-de-servicos-credenciados/). Fica em Niterói, não na capital. A UFF seleciona pelo Edital Unificado dos Cursos de Especialização da Faculdade de Medicina; o da turma 2027 ainda não estava publicado em 01/12/2026. Referência do ciclo anterior (fonte oficial): turma 2026 teve 2 vagas em Dermatologia, taxa de R$ 400, inscrições de 05/01/2026 a 02/02/2026, prova objetiva de 50 questões só de Dermatologia em 24/02/2026 (peso 4) e análise curricular (peso 1), sem entrevista: https://www.editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20dos%20Cursos%20de%20Especializa%C3%A7%C3%A3o%20-%20CMM%2001.2025-%20%28%20Vagas%202026%29.pdf . Acompanhar editais.uff.br. A prova e o gabarito de 2026 estão no servidor oficial: https://www.editais.uff.br/sites/default/files/arquivos/Prova%20de%20Dermatologia%20%28%20Concurso%20Unificado-2026%29%20%281%29.pdf . A UFF libera prova e gabarito por poucos dias, junto com o resultado da 1ª etapa."
+      "observacoes": "Credenciado pela SBD (consta como 'Hospital Universitário Antonio Pedro - UFF' em https://www.sbd.org.br/centros-de-servicos-credenciados/). Fica em Niterói, não na capital. A UFF seleciona pelo Edital Unificado dos Cursos de Especialização da Faculdade de Medicina; o da turma 2027 é o Edital Unificado CMM nº 1/2026 (achado em 07/12/2026 em editais.uff.br/11855): 2 vagas, R$ 400, isenção de 07 a 11/12/2026, inscrições pelo PASUFF de 01/01/2027 (11h) a 22/01/2027 (16h), prova em 31/01/2027, curso de 3 anos (8.190 h) a partir de 08/03/2027. O quadro 5.2 sai desalinhado no pdftotext -layout (parece 20 questões); no modo -raw lê-se Dermatologia, objetiva, 50 questões de múltipla escolha, análise curricular. Conteúdo programático no Anexo III (33 temas; referências: Dermatologia Tropical, Belda Jr. et al., 2022, e Rook 10ª ed., 2024). Referência do ciclo anterior (fonte oficial): turma 2026 teve 2 vagas em Dermatologia, taxa de R$ 400, inscrições de 05/01/2026 a 02/02/2026, prova objetiva de 50 questões só de Dermatologia em 24/02/2026 (peso 4) e análise curricular (peso 1), sem entrevista: https://www.editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20dos%20Cursos%20de%20Especializa%C3%A7%C3%A3o%20-%20CMM%2001.2025-%20%28%20Vagas%202026%29.pdf . Acompanhar editais.uff.br. A prova e o gabarito de 2026 estão no servidor oficial: https://www.editais.uff.br/sites/default/files/arquivos/Prova%20de%20Dermatologia%20%28%20Concurso%20Unificado-2026%29%20%281%29.pdf . A UFF libera prova e gabarito por poucos dias, junto com o resultado da 1ª etapa."
     }
   ],
   "lacunas": [

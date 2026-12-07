@@ -1006,6 +1006,16 @@
   },
   {
    "processo": "PSURM / CERMAM-AREMAM Amazonas (Dermatologia)",
+   "ano_ingresso": 2027,
+   "vagas": null,
+   "inscritos": 57,
+   "candidatos_por_vaga": null,
+   "fonte": "https://cermam.com.br/wp-content/uploads/2026/12/Relacao-Preliminar-Inscritos-PSURM-2027.pdf",
+   "selo": "oficial",
+   "obs": "Relação PRELIMINAR dos inscritos (AREMAM, 04/12/2026): 57 inscritos em Dermatologia (1153 inscrições no total). O quantitativo definitivo ainda não saiu. c/v não calculado: o total de vagas de Dermatologia do PSURM 2027 não está confirmado (brutos: 2 FUHAM + 2 FMT-HVD; a tabela da retificação de vagas sai desalinhada no PDF)."
+  },
+  {
+   "processo": "PSURM / CERMAM-AREMAM Amazonas (Dermatologia)",
    "ano_ingresso": 2026,
    "vagas": 6,
    "inscritos": 66,

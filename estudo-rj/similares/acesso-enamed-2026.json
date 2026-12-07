@@ -9,15 +9,16 @@
   "especialidade": "Acesso direto",
   "total_questoes": 100,
   "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
-  "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
-  "gabarito_tipo": "preliminar",
-  "gabarito_definitivo_url": null,
+  "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1.pdf",
+  "gabarito_tipo": "definitivo",
+  "gabarito_definitivo_url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1.pdf",
   "selo": "oficial",
   "onde_achou": "site do INEP (link já guardado em dados/fase3)",
-  "conferencia_gabarito": "Gabarito preliminar do caderno 1; definitivo previsto para 04/12/2026 (ainda não publicado em 02/12/2026).",
+  "conferencia_gabarito": "Gabarito definitivo do caderno 1 conferido em 07/12/2026 (o INEP trocou o preliminar, que saiu do ar, pelo definitivo no endereço 2026_gabarito_caderno_1.pdf). Só as questões 26 e 60 foram anuladas; as 3 de Dermatologia (16, 52, 65) não mudaram.",
   "arquivos_locais": [
     "estudo-rj/provas-similares/acesso-enamed-2026/prova-caderno1.pdf",
-    "estudo-rj/provas-similares/acesso-enamed-2026/gabarito-caderno1-preliminar.pdf"
+    "estudo-rj/provas-similares/acesso-enamed-2026/gabarito-caderno1-preliminar.pdf",
+    "estudo-rj/provas-similares/acesso-enamed-2026/gabarito-caderno1-definitivo.pdf"
   ],
   "questoes_derm": [
     {

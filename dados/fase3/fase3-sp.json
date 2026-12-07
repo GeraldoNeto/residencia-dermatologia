@@ -367,7 +367,15 @@
     "fonte": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/3c4a1c9b-cdc7-41e1-bc9d-8beb8599d121.pdf",
     "selo": "oficial"
    },
-   "provas_anteriores": [],
+   "provas_anteriores": [
+    {
+     "ano": 2027,
+     "descricao": "IAMSPE 2027, prova de acesso direto (Instituto Avança SP, 28/11/2026); gabarito PRELIMINAR de 30/11/2026 (arquivo único com todas as provas)",
+     "link_prova": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/90bc1151-f818-4f24-8fc8-1813ce366817.pdf",
+     "link_gabarito": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/24ead592-9462-4cca-bb90-50971a7037a4.pdf",
+     "selo": "oficial"
+    }
+   ],
    "documentos": {
     "inscricao": [
      "Inscrição on-line no site do Instituto Avança SP",

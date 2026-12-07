@@ -114,5 +114,74 @@
   "campos": [],
   "det": [],
   "fonte": null
+ },
+ {
+  "id": "uff-pos-rj",
+  "grupo": "Pós Dermato UFF (Especialização HUAP) 2027",
+  "data": "2026-12-07",
+  "tipo": "alterado",
+  "campos": [
+   "vagas",
+   "início das inscrições",
+   "fim das inscrições",
+   "data da prova",
+   "resultado previsto",
+   "taxa",
+   "edital",
+   "outras etapas"
+  ],
+  "det": [
+   {
+    "campo": "vagas",
+    "antes": null,
+    "depois": 2
+   },
+   {
+    "campo": "inscricao_inicio",
+    "antes": null,
+    "depois": "2027-01-01"
+   },
+   {
+    "campo": "inscricao_fim",
+    "antes": null,
+    "depois": "2027-01-22"
+   },
+   {
+    "campo": "prova_1a_fase",
+    "antes": null,
+    "depois": "2027-01-31"
+   },
+   {
+    "campo": "resultado_previsto",
+    "antes": null,
+    "depois": "2027-03-01"
+   },
+   {
+    "campo": "taxa_reais",
+    "antes": null,
+    "depois": 400
+   },
+   {
+    "campo": "link_edital",
+    "antes": null,
+    "depois": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf"
+   },
+   {
+    "campo": "outras_etapas",
+    "antes": [],
+    "depois": [
+     "Pedido de isenção da taxa (até 11/12/2026) (2026-12-07)",
+     "Resultado da isenção (2026-12-16)",
+     "Homologação das inscrições (2027-01-26)",
+     "Resultado da prova escrita (recurso até 05/02) (2027-02-04)",
+     "Convocação para a análise curricular (2027-02-12)",
+     "Entrega dos comprovantes do currículo (até 17/02) (2027-02-15)",
+     "Resultado da análise curricular (2027-02-25)",
+     "Resultado final e matrícula (até 04/03) (2027-03-01)",
+     "Início das aulas (2027-03-08)"
+    ]
+   }
+  ],
+  "fonte": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf"
  }
 ]

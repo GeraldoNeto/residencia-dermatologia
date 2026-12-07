@@ -28,9 +28,9 @@
    "provas_anteriores": [
     {
      "ano": 2026,
-     "descricao": "Enamed 2026, caderno 1 (gabarito preliminar; definitivo previsto para 04/12/2026)",
+     "descricao": "Enamed 2026, caderno 1 (gabarito definitivo; questões 26 e 60 anuladas)",
      "link_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
-     "link_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
+     "link_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1.pdf",
      "selo": "oficial"
     },
     {
@@ -160,6 +160,13 @@
     "selo": "oficial"
    },
    "provas_anteriores": [
+    {
+     "ano": 2027,
+     "descricao": "PSU-BA 2027, prova de acesso direto (Strix/ABAEM, 29/11/2026), caderno tipo 1; gabarito e padrão de respostas PRELIMINARES de 02/12/2026",
+     "link_prova": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_2027_ACESSO-DIRETO_TIPO1.pdf",
+     "link_gabarito": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_2027_ACESSO_DIRETO_GABARITO_E_PADRAO_PRELIMINAR_PUBLICACAO.pdf",
+     "selo": "oficial"
+    },
     {
      "ano": 2026,
      "descricao": "PSU-BA 2026, prova de acesso direto (Strix/ABAEM); gabarito definitivo e padrão de respostas de 28/01/2026",
@@ -422,9 +429,9 @@
    "provas_anteriores": [
     {
      "ano": 2026,
-     "descricao": "Enamed 2026, caderno 1 (1ª etapa; gabarito preliminar)",
+     "descricao": "Enamed 2026, caderno 1 (1ª etapa; gabarito definitivo)",
      "link_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
-     "link_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
+     "link_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1.pdf",
      "selo": "oficial"
     }
    ],

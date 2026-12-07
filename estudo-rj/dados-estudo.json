@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02",
+ "gerado_em": "2026-12-07",
  "provas": [
   {
    "inst": "uerj",
@@ -2684,7 +2684,7 @@
   }
  ],
  "similares": {
-  "gerado_em": "2026-12-02",
+  "gerado_em": "2026-12-07",
   "pesos": {
    "tipo": 0.3,
    "semelhanca": 0.2,
@@ -3469,6 +3469,34 @@
     "estilo": "Prova só de Clínica Médica (o comunicado nº 02 tirou o conteúdo de SUS), 50 questões de 5 alternativas (A–E), sem imagem. Casos clínicos curtos ambientados em Recife e no interior de PE, perguntando conduta inicial, exame confirmatório ou diagnóstico, e muitas questões 'é INCORRETO afirmar'. Cobra diretrizes recentes (EULAR/ACR 2019, ACLS, rastreamento de câncer colorretal) em nível de residência; quase nada de Dermatologia."
    },
    {
+    "id": "acesso-enamed-2026",
+    "instituicao": "Enamed (INEP)",
+    "uf": null,
+    "banca": "INEP (Ministério da Educação), prova usada pelo ENARE e por vários PSU como 1ª etapa",
+    "ano": 2026,
+    "tipo": "residencia-acesso-direto",
+    "tipo_rot": "Residência, acesso direto",
+    "total": 100,
+    "n": 3,
+    "anuladas": 0,
+    "temas": [
+     "Infecções virais e IST (1)",
+     "Infecções bacterianas (1)",
+     "Micoses superficiais e profundas (1)"
+    ],
+    "semelUff": null,
+    "cobertura": 1,
+    "iguais": 2,
+    "grau": "baixa",
+    "pontuacao": 0.415,
+    "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
+    "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1.pdf",
+    "gabarito_preliminar": null,
+    "gabarito_tipo": "definitivo",
+    "selo": "oficial",
+    "estilo": "Casos clínicos curtos ambientados na atenção primária (UBS), 4 alternativas. Dermatologia aparece como diagnóstico de lesão comum com foto (impetigo) ou conduta de primeira linha (tinha). Cobra o básico do médico generalista, sem epônimos nem detalhe de livro-texto."
+   },
+   {
     "id": "acesso-enare-2024",
     "instituicao": "ENARE, residência",
     "uf": "BR",
@@ -3690,34 +3718,6 @@
     "gabarito_tipo": "sem gabarito",
     "selo": "secundaria",
     "estilo": "Casos clínicos com foto em grande parte das questões de Dermatologia, 4 alternativas. A banca do HCFMRP põe Dermatologia em todas as áreas (Clínica, Cirurgia, Pediatria, MFC) e cobra o passo seguinte ao diagnóstico visual: exame complementar (patch test, KOH, Wood, histologia), conduta ou complicação. É a prova de acesso direto com mais Dermatologia e mais imagem entre as de SP."
-   },
-   {
-    "id": "acesso-enamed-2026",
-    "instituicao": "Enamed (INEP)",
-    "uf": null,
-    "banca": "INEP (Ministério da Educação), prova usada pelo ENARE e por vários PSU como 1ª etapa",
-    "ano": 2026,
-    "tipo": "residencia-acesso-direto",
-    "tipo_rot": "Residência, acesso direto",
-    "total": 100,
-    "n": 3,
-    "anuladas": 0,
-    "temas": [
-     "Infecções virais e IST (1)",
-     "Infecções bacterianas (1)",
-     "Micoses superficiais e profundas (1)"
-    ],
-    "semelUff": null,
-    "cobertura": 1,
-    "iguais": 2,
-    "grau": "baixa",
-    "pontuacao": 0.395,
-    "fonte_prova": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_caderno_1.pdf",
-    "fonte_gabarito": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2026_gabarito_caderno_1_preliminar.pdf",
-    "gabarito_preliminar": null,
-    "gabarito_tipo": "preliminar",
-    "selo": "oficial",
-    "estilo": "Casos clínicos curtos ambientados na atenção primária (UBS), 4 alternativas. Dermatologia aparece como diagnóstico de lesão comum com foto (impetigo) ou conduta de primeira linha (tinha). Cobra o básico do médico generalista, sem epônimos nem detalhe de livro-texto."
    },
    {
     "id": "acesso-famema-2026",

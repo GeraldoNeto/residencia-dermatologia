@@ -1,6 +1,6 @@
 # Incidência dos assuntos nas provas anteriores
 
-Especializações em Dermatologia do RJ (pós-graduação credenciada pela SBD). Gerado em 02/12/2026 a partir de 5 provas (198 questões válidas, anuladas fora).
+Especializações em Dermatologia do RJ (pós-graduação credenciada pela SBD). Gerado em 07/12/2026 a partir de 5 provas (198 questões válidas, anuladas fora).
 
 ## Provas analisadas
 
