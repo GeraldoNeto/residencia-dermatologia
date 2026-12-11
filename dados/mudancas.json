@@ -183,5 +183,44 @@
    }
   ],
   "fonte": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf"
+ },
+ {
+  "id": "ses-df-rm1-2027",
+  "grupo": "SES-DF 2027",
+  "data": "2026-12-11",
+  "tipo": "alterado",
+  "campos": [
+   "série histórica"
+  ],
+  "det": [
+   {
+    "campo": "inscritos (ingresso 2027)",
+    "antes": null,
+    "depois": 135
+   },
+   {
+    "campo": "candidatos por vaga (ingresso 2027)",
+    "antes": null,
+    "depois": 33.75
+   }
+  ],
+  "fonte": "https://www.iades.com.br/inscricao/upload/1375/2026120918732594.pdf"
+ },
+ {
+  "id": "hu-uel-londrina",
+  "grupo": "HU/UEL 2027",
+  "data": "2026-12-11",
+  "tipo": "alterado",
+  "campos": [
+   "série histórica"
+  ],
+  "det": [
+   {
+    "campo": "nota de corte (ingresso 2027, nota final provisória, 0-100)",
+    "antes": null,
+    "depois": 84.35
+   }
+  ],
+  "fonte": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/MEDICINA-NOTAS-E-CLASSIFICACAO-PROVISORIA.pdf"
  }
 ]

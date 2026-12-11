@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07",
+ "gerado_em": "2026-12-11",
  "programas": [
   {
    "id": "enare-ufal",
@@ -1091,6 +1091,18 @@
     "selo": "oficial"
    },
    "historico": [
+    {
+     "ano_ingresso": 2027,
+     "vagas": 4,
+     "inscritos": 135,
+     "candidatos_por_vaga": 33.75,
+     "nota_corte": null,
+     "nota_corte_escala": null,
+     "nota_corte_etapa": null,
+     "fonte": "https://www.iades.com.br/inscricao/upload/1375/2026120918732594.pdf",
+     "selo": "oficial",
+     "obs": "\"Quantidade de inscrições homologadas\" (IADES, RM-1/SES/DF/2027, publicado em 09/12/2026): Dermatologia (código 405) 118 ampla concorrência + 11 negros + 6 PcD + 0 hipossuficiente = 135 inscrições homologadas; c/v calculado = 135/4 (2 ampla + 1 PcD + 1 negros). Prova objetiva em 12/12/2026."
+    },
     {
      "ano_ingresso": 2026,
      "vagas": 4,
@@ -5234,11 +5246,12 @@
      "vagas": 3,
      "inscritos": 137,
      "candidatos_por_vaga": 45.67,
-     "nota_corte": null,
-     "nota_corte_escala": null,
-     "nota_corte_etapa": null,
-     "fonte": "https://sites.uel.br/proppg/wp-content/uploads/2026/10/anexo_I_edital_025_2026-INSCRICOES-RESIDENCIA-MEDICA.pdf",
-     "selo": "oficial"
+     "nota_corte": 84.35,
+     "nota_corte_escala": "0-100 (prova objetiva peso 9 + análise de currículo peso 1)",
+     "nota_corte_etapa": "nota final provisória (objetiva + currículo), 2ª colocada na ampla concorrência (2 vagas de ampla + 1 indígena)",
+     "fonte": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/MEDICINA-NOTAS-E-CLASSIFICACAO-PROVISORIA.pdf",
+     "selo": "oficial",
+     "obs": "\"Pontuação e classificação final provisória\" do Processo Seletivo de Residência 2027/1 (COREME HU/UEL, dez/2026, CPF mascarado). Dermatologia: 3 vagas (2 ampla + 1 indígena). Ampla: 85,55 e 84,35 nas vagas, 10 suplentes (1º suplente 82,59). Vaga indígena: 67,85 (única candidata). Escala mudou em relação a 2026 (0-10 lá, 0-100 aqui). Sujeito a recurso; conferir o resultado definitivo. Inscritos 2027 não localizados em fonte oficial."
     },
     {
      "ano_ingresso": 2026,
@@ -11564,7 +11577,7 @@
   "Perfil de prova · HU/UEL 2027: prova e gabarito na COPS/UEL exigem login do candidato (CPF e senha); provas de anos anteriores não localizadas em acesso público.",
   "Perfil de prova · HUEM Mackenzie 2027: só a prova de 2026 (FGV) está publicada; HUEM 2024 e 2025 não localizados na FGV.",
   "Perfil de prova · HNMD (Marinha) 2027: sites do SSPM/Marinha bloqueiam acesso automatizado; provas e gabaritos anteriores oficiais não obtidos; nº de alternativas não consta no edital.",
-  "Perfil de prova · Instituto IMS 2027: provas anteriores não localizadas (banca ACCESS só publica o ciclo 2027).",
+  "Perfil de prova · Instituto IMS 2027: provas de anos anteriores não localizadas (banca ACCESS só publica o ciclo 2027; a prova de 06/12/2026 está em provas_anteriores).",
   "Perfil de prova · UERJ 2027: lista completa de documentos de matrícula depende do Edital Complementar (não publicado até a consulta); UERJ 2024 sem prova/gabarito no Cepuerj.",
   "Perfil de prova · AMP 2026 · HNSG e AMP 2026 · UNIOESTE: editais escaneados, lidos por OCR; alguns trechos ilegíveis.",
   "Perfil de prova · AMP 2026 (4 grupos): edital AMP diz só 'número igual' por área; 20 por área vem do edital UNIOESTE. Provas AMP 2024 e 2025 não estão mais no site da UCAMP.",
@@ -13657,7 +13670,15 @@
     "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/b9df3440-c13f-405e-97b5-eb9cdcfe790b.pdf",
     "selo": "oficial"
    },
-   "provas_anteriores": [],
+   "provas_anteriores": [
+    {
+     "ano": 2027,
+     "descricao": "Instituto IMS 2027, prova objetiva de acesso direto para Dermatologia (Instituto ACCESS, 06/12/2026; 100 questões, 20 por área); caderno tipo 1 (branco), há outros 3 tipos na página; gabarito PRELIMINAR publicado em 07/12/2026 (arquivo único com os 4 tipos)",
+     "link_prova": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/47bdf5cf-3c1a-457c-ace4-a2ab3d7af337.pdf",
+     "link_gabarito": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/e14ec6c4-0128-486b-8afa-5d58b781b1b0.pdf",
+     "selo": "oficial"
+    }
+   ],
    "documentos": {
     "inscricao": [
      "Cadastro com CPF e formulário no site do Instituto ACCESS",
@@ -14237,6 +14258,45 @@
     }
    ],
    "fonte": "https://editais.uff.br/sites/default/files/arquivos/Edital%20Unificado%20CMM%20n%C2%BA%201-2026_0.pdf"
+  },
+  {
+   "id": "ses-df-rm1-2027",
+   "grupo": "SES-DF 2027",
+   "data": "2026-12-11",
+   "tipo": "alterado",
+   "campos": [
+    "série histórica"
+   ],
+   "det": [
+    {
+     "campo": "inscritos (ingresso 2027)",
+     "antes": null,
+     "depois": 135
+    },
+    {
+     "campo": "candidatos por vaga (ingresso 2027)",
+     "antes": null,
+     "depois": 33.75
+    }
+   ],
+   "fonte": "https://www.iades.com.br/inscricao/upload/1375/2026120918732594.pdf"
+  },
+  {
+   "id": "hu-uel-londrina",
+   "grupo": "HU/UEL 2027",
+   "data": "2026-12-11",
+   "tipo": "alterado",
+   "campos": [
+    "série histórica"
+   ],
+   "det": [
+    {
+     "campo": "nota de corte (ingresso 2027, nota final provisória, 0-100)",
+     "antes": null,
+     "depois": 84.35
+    }
+   ],
+   "fonte": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/MEDICINA-NOTAS-E-CLASSIFICACAO-PROVISORIA.pdf"
   }
  ],
  "comunicados": [
@@ -15337,18 +15397,360 @@
    ],
    "pagina": "https://www.fuvest.br/residencia-medica/",
    "url": "https://www.fuvest.br/wp-content/uploads/provao2027-resolucao.pdf",
-   "titulo": "Instrução Normativa &#8211; USP &#8211; Publicado no DOE de 03/12/2026"
+   "titulo": "Instrução Normativa – USP – Publicado no DOE de 03/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "HU/UEL 2027",
+   "programas": [
+    "hu-uel-londrina"
+   ],
+   "pagina": "https://sites.uel.br/proppg/residencias/",
+   "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/MEDICINA-NOTAS-E-CLASSIFICACAO-PROVISORIA.pdf",
+   "titulo": "NOTAS E CLASSIFICAÇÃO – PROVISÓRIA"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "HU/UEL 2027",
+   "programas": [
+    "hu-uel-londrina"
+   ],
+   "pagina": "https://sites.uel.br/proppg/residencias/",
+   "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/notas-da-prova-objetiva-anexo-u%C2%B4nico-do-edital_028_2026.pdf",
+   "titulo": "NOTAS DA PROVA OBJETIVA – ANEXO ÚNIDO DO EDITAL COREME RM28/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "HU/UEL 2027",
+   "programas": [
+    "hu-uel-londrina"
+   ],
+   "pagina": "https://sites.uel.br/proppg/residencias/",
+   "url": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/EDITAL-28-2026.pdf",
+   "titulo": "EDITAL COREME 028/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/cb818950-93a4-4afc-9703-ced6db62faf8.pdf",
+   "titulo": "PROVA OBJETIVA - DERMATOLOGIA - TIPO 4 - AZUL 07/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/eb7226f3-99dc-4d7d-97e1-e856c6922a37.pdf",
+   "titulo": "PROVA OBJETIVA - DERMATOLOGIA - TIPO 3 - ROSA 07/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/4c322c74-c8f5-4986-a95c-8b2f0c44aa5c.pdf",
+   "titulo": "PROVA OBJETIVA - DERMATOLOGIA - TIPO 2 - AMARELO 07/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/47bdf5cf-3c1a-457c-ace4-a2ab3d7af337.pdf",
+   "titulo": "PROVA OBJETIVA - DERMATOLOGIA - TIPO 1 - BRANCO 07/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "Instituto IMS 2027",
+   "programas": [
+    "ims-rj"
+   ],
+   "pagina": "https://concursos.access.org.br/informacoes/181/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/e14ec6c4-0128-486b-8afa-5d58b781b1b0.pdf",
+   "titulo": "GABARITOS PRELIMINARES DAS PROVAS OBJETIVAS 07/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/2026120918732594.pdf",
+   "titulo": "08/12/2026 - Quantidade de Inscrições Homologadas"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/2026120816347405.pdf",
+   "titulo": "08/12/2026 - COMUNICADO - Local, horário e instruções de Aplicação da Provas Objetivas."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/202612081559993.pdf",
+   "titulo": "07/12/2026 - Resultado Final das Solicitações para Concorrer às Vagas Destinadas às Pessoas Negras (pretas ou pardas)."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/2026120715154171.pdf",
+   "titulo": "07/12/2026 - Resultado Final das Solicitações para Concorrer às Vagas Destinadas às Pessoas com Deficiência (PcD)."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/2026120817012199.pdf",
+   "titulo": "07/12/2026 - Relação final de candidatos que solicitaram concorrer como hipossuficiente."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/20261207163958374.pdf",
+   "titulo": "07/12/2026 - Resultado final das inscrições deferidas e indeferidas."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/20261208154752807.pdf",
+   "titulo": "07/12/2026 - Resultado final das Solicitações de Atendimento Especial."
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_29-2026_NotasPreliminares_TO-PrA-requisito_Combinado_6b1b072d737a0.pdf?idpub=511429",
+   "titulo": "Edital nº 29/2026  Divulgação das Notas Preliminares das Provas Teórico-Objetivas  Pré-Requisito"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_28-2026_GabaritosDefinitivosdasProvasTO-PrA-requisito_6b19df3fbda46.pdf?idpub=511421",
+   "titulo": "Edital Nº 28/2026  Divulgação dos Gabaritos Definitivos e das Justificativas para Manutenção/Alteração dos Gabaritos Preliminares das Provas Teórico-Objetivas "
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111-Edital27-2026_Retificativo-Cronograma_6b19ae81b6369.pdf?idpub=511419",
+   "titulo": "Edital n° 27/2026 - Retificação do Cronograma de Execução"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_26-2026_NotasPreliminares_TO-AcessoDiretoeAutoavaliaAAo_COMBINADO_REV2_6b19a9fd87ee6.pdf",
+   "titulo": "Edital nº 26/2026  Divulgação das Notas Preliminares das Provas Teórico-Objetivas  Acesso Direto e Autoavaliação (Atualizado as 16:15)"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_25-2026_resultado_recurso_programa_governo_6b18431b0ddc8.pdf?idpub=511396",
+   "titulo": "Edital n° 25/2026 - Resultado Definitivo dos Documentos de Participação do Programa do Governo"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/1111_Edital_24-2026_GabaritosDefinitivosdasProvasTO-AcessoDiretoeAutoavaliaAAo_6b1713771fabd.pdf?idpub=511372",
+   "titulo": "Edital Nº 24/2026  Divulgação dos Gabaritos Definitivos e das Justificativas para Manutenção/Alteração dos Gabaritos Preliminares das Provas Teórico-Objetivas "
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "AMRIGS/ACM 2026",
+   "programas": [
+    "hsvp-passofundo-uffs-amrigs",
+    "ghc-conceicao-amrigs",
+    "hsl-pucrs-amrigs",
+    "husm-ufsm-amrigs",
+    "hu-ufsc-florianopolis-amrigs",
+    "univali-itajai-amrigs",
+    "hst-saopedrodealcantara-amrigs"
+   ],
+   "pagina": "https://www.amrigs.org.br/prova/",
+   "url": "https://concursos-publicacoes.s3.amazonaws.com/1111/publico/Anexo_edital09.12.2026_6b19daeb6aa27.pdf",
+   "titulo": "Anexo VI - Tabelas de Instituições Participantes e Especialidades (PRM) - Especialidades com Acesso Direto - Vagas em Primeira Oportunidade; e Anexo VII - Tabel"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/4408cc2c-230e-4be3-9458-933e89e0454c.pdf",
+   "titulo": "INCLUSÃO DE CANDIDATO(A) PARA USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL - JUAREZ DUARTE DE CARVALHO NETO 08/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/d802b743-d5cd-4a92-85c0-3af9885b0f1c.pdf",
+   "titulo": "INCLUSÃO DE CANDIDATO(A) PARA USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL - RENAN SOUZA LIMA 09/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "IAMSPE 2027",
+   "programas": [
+    "iamspe-hspe-sp"
+   ],
+   "pagina": "https://www.avancasp.org.br/informacoes/283/",
+   "url": "https://anexos-r2.selecao.net.br/uploads/301/concursos/283/anexos/3256d5f6-e1ab-4091-bbc0-0202b53d9a83.pdf",
+   "titulo": "INCLUSÃO DE CANDIDATO(A) PARA USO DA NOTA DIFERENCIADA POR RESPONSABILIDADE SOCIAL - CAIO HENRIQUE WTHEN GAMBACORTA GERANUTTI 11/12/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-GO 2027",
+   "programas": [
+    "hdt-ses-go-2027"
+   ],
+   "pagina": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/",
+   "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/editais/EDITAL_DE_ABERTURA_COREME_SES_2027_CONSOLIDADO_PELO_EDITAL_COMPLEMENTAR_02_26.pdf",
+   "titulo": "Edital de Abertura Nº 24/2026 - Consolidado pelo Edital Complementar Nº 02/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "SES-GO 2027",
+   "programas": [
+    "hdt-ses-go-2027"
+   ],
+   "pagina": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/",
+   "url": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/sistema/arquivos/editais/EDITAL_COMPLEMENTAR_COREME_SES_EC2_2027.pdf",
+   "titulo": "Edital Complementar Nº 02/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "PSU-PA 2027",
+   "programas": [
+    "uepa-pa-psu"
+   ],
+   "pagina": "https://prosel.uepa.br/rm2027/",
+   "url": "https://prosel.uepa.br/wp-content/uploads/PSU2027_preliminar_bonificacao.pdf",
+   "titulo": "Clique Aqui"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "PSU-PA 2027",
+   "programas": [
+    "uepa-pa-psu"
+   ],
+   "pagina": "https://prosel.uepa.br/rm2027/",
+   "url": "https://prosel.uepa.br/wp-content/uploads/PSU2027_atespecial_preliminar.pdf",
+   "titulo": "Clique Aqui"
+  },
+  {
+   "data": "2026-12-11",
+   "processo": "PSU-BA 2027",
+   "programas": [
+    "santa-izabel-psu-ba"
+   ],
+   "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
+   "url": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_20271-ANEXO_II_20261209_0958.pdf",
+   "titulo": "2.2 - ANEXO II - ACESSO DIRETO - QUADRO DE VAGAS POR INSTITUIÇÃO - Republicado 09/12/2026"
   }
  ],
  "monitor": {
-  "data": "2026-12-07",
-  "visitados": 40,
+  "data": "2026-12-11",
+  "visitados": 41,
   "erros": [
-   "HU/UEL 2027",
    "HNMD (Marinha) 2027",
    "UERJ 2027",
    "Pós Dermato UERJ (Especialização FCM/HUPE) 2027",
-   "PUC-Campinas 2027"
+   "PUC-Campinas 2027",
+   "FMUSP 2027"
   ]
  },
  "previstos": [],

@@ -444,6 +444,18 @@
   ],
   "hu-uel-londrina": [
    {
+   "ano_ingresso": 2027,
+   "vagas": 3,
+   "inscritos": null,
+   "candidatos_por_vaga": null,
+   "nota_corte": 84.35,
+   "nota_corte_escala": "0-100 (prova objetiva peso 9 + análise de currículo peso 1)",
+   "nota_corte_etapa": "nota final provisória (objetiva + currículo), 2ª colocada na ampla concorrência (2 vagas de ampla + 1 indígena)",
+   "fonte": "https://sites.uel.br/proppg/wp-content/uploads/2026/12/MEDICINA-NOTAS-E-CLASSIFICACAO-PROVISORIA.pdf",
+   "selo": "oficial",
+   "obs": "\"Pontuação e classificação final provisória\" do Processo Seletivo de Residência 2027/1 (COREME HU/UEL, dez/2026, CPF mascarado). Dermatologia: 3 vagas (2 ampla + 1 indígena). Ampla: 85,55 e 84,35 nas vagas, 10 suplentes (1º suplente 82,59). Vaga indígena: 67,85 (única candidata). Escala mudou em relação a 2026 (0-10 lá, 0-100 aqui). Sujeito a recurso; conferir o resultado definitivo. Inscritos 2027 não localizados em fonte oficial."
+   },
+   {
     "ano_ingresso": 2026,
     "vagas": 3,
     "inscritos": 133,

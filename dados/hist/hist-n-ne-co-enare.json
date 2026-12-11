@@ -70,6 +70,18 @@
   ],
   "ses-df-rm1-2027": [
    {
+    "ano_ingresso": 2027,
+    "vagas": 4,
+    "inscritos": 135,
+    "candidatos_por_vaga": 33.75,
+    "nota_corte": null,
+    "nota_corte_escala": null,
+    "nota_corte_etapa": null,
+    "fonte": "https://www.iades.com.br/inscricao/upload/1375/2026120918732594.pdf",
+    "selo": "oficial",
+    "obs": "\"Quantidade de inscrições homologadas\" (IADES, RM-1/SES/DF/2027, publicado em 09/12/2026): Dermatologia (código 405) 118 ampla concorrência + 11 negros + 6 PcD + 0 hipossuficiente = 135 inscrições homologadas; c/v calculado = 135/4 (2 ampla + 1 PcD + 1 negros). Prova objetiva em 12/12/2026."
+   },
+   {
     "ano_ingresso": 2026,
     "vagas": 4,
     "inscritos": 230,

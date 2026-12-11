@@ -589,7 +589,15 @@
         "fonte": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/b9df3440-c13f-405e-97b5-eb9cdcfe790b.pdf",
         "selo": "oficial"
       },
-      "provas_anteriores": [],
+      "provas_anteriores": [
+        {
+          "ano": 2027,
+          "descricao": "Instituto IMS 2027, prova objetiva de acesso direto para Dermatologia (Instituto ACCESS, 06/12/2026; 100 questões, 20 por área); caderno tipo 1 (branco), há outros 3 tipos na página; gabarito PRELIMINAR publicado em 07/12/2026 (arquivo único com os 4 tipos)",
+          "link_prova": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/47bdf5cf-3c1a-457c-ace4-a2ab3d7af337.pdf",
+          "link_gabarito": "https://anexos-r2.selecao.net.br/uploads/422/concursos/181/anexos/e14ec6c4-0128-486b-8afa-5d58b781b1b0.pdf",
+          "selo": "oficial"
+        }
+      ],
       "documentos": {
         "inscricao": [
           "Cadastro com CPF e formulário no site do Instituto ACCESS",
@@ -991,7 +999,7 @@
     "HU/UEL 2027: prova e gabarito na COPS/UEL exigem login do candidato (CPF e senha); provas de anos anteriores não localizadas em acesso público.",
     "HUEM Mackenzie 2027: só a prova de 2026 (FGV) está publicada; HUEM 2024 e 2025 não localizados na FGV.",
     "HNMD (Marinha) 2027: sites do SSPM/Marinha bloqueiam acesso automatizado; provas e gabaritos anteriores oficiais não obtidos; nº de alternativas não consta no edital.",
-    "Instituto IMS 2027: provas anteriores não localizadas (banca ACCESS só publica o ciclo 2027).",
+    "Instituto IMS 2027: provas de anos anteriores não localizadas (banca ACCESS só publica o ciclo 2027; a prova de 06/12/2026 está em provas_anteriores).",
     "UERJ 2027: lista completa de documentos de matrícula depende do Edital Complementar (não publicado até a consulta); UERJ 2024 sem prova/gabarito no Cepuerj.",
     "AMP 2026 · HNSG e AMP 2026 · UNIOESTE: editais escaneados, lidos por OCR; alguns trechos ilegíveis.",
     "AMP 2026 (4 grupos): edital AMP diz só 'número igual' por área; 20 por área vem do edital UNIOESTE. Provas AMP 2024 e 2025 não estão mais no site da UCAMP.",
