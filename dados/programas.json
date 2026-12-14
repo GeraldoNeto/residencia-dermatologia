@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11",
+ "gerado_em": "2026-12-14",
  "programas": [
   {
    "id": "enare-ufal",
@@ -11815,6 +11815,13 @@
    },
    "provas_anteriores": [
     {
+     "ano": 2027,
+     "descricao": "RM SES-DF 2027 (prova de 12/12/2026): gabarito PRELIMINAR de todas as provas objetivas, divulgado em 13/12/2026 (Dermatologia no Grupo 001); o caderno fica só no Ambiente do Candidato do IADES (login), sem cópia pública",
+     "link_prova": null,
+     "link_gabarito": "https://www.iades.com.br/inscricao/upload/1375/20261213105748813.pdf",
+     "selo": "oficial"
+    },
+    {
      "ano": 2026,
      "descricao": "RM SES-DF 2026 (prova de 21/12/2025): gabarito definitivo de todas as provas objetivas",
      "link_prova": null,
@@ -15740,10 +15747,53 @@
    "pagina": "https://strixeducacao.com.br/evento/abaem-processo-seletivo-unificado-de-residencia-medica-bahia-2027-1/",
    "url": "https://strixeducacao.com.br/wp-content/uploads/2026/12/ABAEM_20271-ANEXO_II_20261209_0958.pdf",
    "titulo": "2.2 - ANEXO II - ACESSO DIRETO - QUADRO DE VAGAS POR INSTITUIÇÃO - Republicado 09/12/2026"
+  },
+  {
+   "data": "2026-12-14",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/20261213101851673.pdf",
+   "titulo": "13/12/2026 - Comunicado - Interposição de recursos contra o gabarito preliminar"
+  },
+  {
+   "data": "2026-12-14",
+   "processo": "SES-DF 2027",
+   "programas": [
+    "ses-df-rm1-2027"
+   ],
+   "pagina": "https://www.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=9f948e958f",
+   "url": "https://www.iades.com.br/inscricao/upload/1375/20261213105748813.pdf",
+   "titulo": "13/12/2026 - Gabarito Preliminar da Prova Objetiva"
+  },
+  {
+   "data": "2026-12-14",
+   "processo": "PSURM Amazonas 2027",
+   "programas": [
+    "fmt-hvd-am-psurm",
+    "fuham-am-psurm"
+   ],
+   "pagina": "https://cermam.com.br/acompanhamento-editais/",
+   "url": "https://cermam.com.br/wp-content/uploads/2026/12/Relacao-Definitiva-Inscritos-PSURM-2027.docx-1.pdf",
+   "titulo": "11/12/2026 - Relação Definitiva de Inscritos PSURM 2027"
+  },
+  {
+   "data": "2026-12-14",
+   "processo": "SUS-PE 2027",
+   "programas": [
+    "upe-huoc-sus-pe",
+    "hof-sus-pe",
+    "imip-sus-pe"
+   ],
+   "pagina": "https://www.upenet.com.br/concursos/2027/27_RED_MED/?concurso=27_resid_Med",
+   "url": "https://www.upenet.com.br/concursos/2027/27_RED_MED/NotaInformat/NOTAINFORMATIVAN001-RESIDeNCIA%20MeDICA.pdf",
+   "titulo": "NOTA INFORMATIVA Nº 001/2026 11/12/2026"
   }
  ],
  "monitor": {
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "visitados": 41,
   "erros": [
    "HNMD (Marinha) 2027",
@@ -15822,9 +15872,9 @@
    "vagas": null,
    "inscritos": 57,
    "candidatos_por_vaga": null,
-   "fonte": "https://cermam.com.br/wp-content/uploads/2026/12/Relacao-Preliminar-Inscritos-PSURM-2027.pdf",
+   "fonte": "https://cermam.com.br/wp-content/uploads/2026/12/Relacao-Definitiva-Inscritos-PSURM-2027.docx-1.pdf",
    "selo": "oficial",
-   "obs": "Relação PRELIMINAR dos inscritos (AREMAM, 04/12/2026): 57 inscritos em Dermatologia (1153 inscrições no total). O quantitativo definitivo ainda não saiu. c/v não calculado: o total de vagas de Dermatologia do PSURM 2027 não está confirmado (brutos: 2 FUHAM + 2 FMT-HVD; a tabela da retificação de vagas sai desalinhada no PDF)."
+   "obs": "Relação DEFINITIVA dos inscritos (AREMAM, dez/2026, vista em 14/12/2026): 57 inscritos em Dermatologia (1156 inscrições no total); igual à preliminar de 04/12/2026. c/v não calculado: o total de vagas de Dermatologia do PSURM 2027 não está confirmado (brutos: 2 FUHAM + 2 FMT-HVD; a tabela da retificação de vagas sai desalinhada no PDF)."
   },
   {
    "processo": "PSURM / CERMAM-AREMAM Amazonas (Dermatologia)",

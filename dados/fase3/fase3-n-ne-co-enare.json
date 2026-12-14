@@ -229,6 +229,13 @@
    },
    "provas_anteriores": [
     {
+     "ano": 2027,
+     "descricao": "RM SES-DF 2027 (prova de 12/12/2026): gabarito PRELIMINAR de todas as provas objetivas, divulgado em 13/12/2026 (Dermatologia no Grupo 001); o caderno fica só no Ambiente do Candidato do IADES (login), sem cópia pública",
+     "link_prova": null,
+     "link_gabarito": "https://www.iades.com.br/inscricao/upload/1375/20261213105748813.pdf",
+     "selo": "oficial"
+    },
+    {
      "ano": 2026,
      "descricao": "RM SES-DF 2026 (prova de 21/12/2025): gabarito definitivo de todas as provas objetivas",
      "link_prova": null,
